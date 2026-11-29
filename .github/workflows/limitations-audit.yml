@@ -13,6 +13,8 @@ on:
       - 'tests/test_engineering_assurance.py'
       - 'tests/test_repository_inventory.py'
       - 'tools/repository_inventory.py'
+      - 'tools/architecture_map.py'
+      - 'tests/test_architecture_map.py'
       - 'tools/limitation_triage.py'
       - 'tests/test_limitation_triage.py'
       - 'tests/test_validate_b2_review.py'
@@ -72,6 +74,11 @@ jobs:
       - run: python -m unittest discover -s tests -p test_outbound_ci_inventory.py -v
       - name: Inventory historical outbound paths and dependencies
         run: python -m tools.outbound_ci_inventory --ref b3b6cdfbed02866fce73fb0d207926e222a6c869 --output outbound-ci-inventory.json
+      - name: Static architecture map of pinned reconciled baseline
+        if: github.ref == 'refs/heads/integration/reconciliation-20261129'
+        run: |
+          python -m unittest discover -s tests -p test_architecture_map.py -v
+          python -m tools.architecture_map --ref 99bd3f652e1ed9ebec7165a4912cee967ee772d9 --output architecture-map.json
       - name: Combined regression on reconciliation branch
         if: github.ref == 'refs/heads/integration/reconciliation-20261129'
         run: python -m unittest discover -s tests -v
@@ -92,6 +99,7 @@ jobs:
         with:
           name: limitations-audit
           path: |
+            architecture-map.json
             outbound-ci-inventory.json
             security-triage.json
             requirements-matrix.json
