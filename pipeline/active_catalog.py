@@ -4,7 +4,7 @@ from pathlib import Path
 from decimal import Decimal
 from . import data_observatory as obs, semantic_v4 as v4
 from .data_vault import ROOT,checked_hash
-from .explorer import LazyExplorer,Explorer,LABELS
+from .explorer_read import LazyExplorer,Explorer,LABELS
 
 class ActiveCatalog:
     def __init__(self,directory):

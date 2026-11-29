@@ -1,6 +1,6 @@
 """Inverse native relations only; no occupation equivalence or inferred exposure."""
 from collections import defaultdict
-from .work_explorer import norm,bounded
+from .work_query import norm,bounded
 class ReverseIndex:
     def __init__(self,work):
         self.work=work

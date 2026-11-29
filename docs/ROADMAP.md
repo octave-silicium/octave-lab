@@ -237,3 +237,6 @@ Preserve the complete scientific roadmap and PRODUCT-FIRST priority; integrate t
 
 ## ARCH-SW-001-A — Architecture review (29 November 2026)
 Technical mapping and targeted review; no change to scientific models or priority. [Architecture findings](ARCH-SW-001-A.md), [administrative POSTLAB receipt](../audits/postlab_milestones/ARCH-SW-001-A.json). ARCH-SW-001-B addresses contracts and selected boundaries; no gate promoted.
+
+## ARCH-SW-001-B — Logical modular boundaries (29 November 2026)
+[Decision and contracts](ARCH-SW-001-B.md), [administrative POSTLAB receipt](../audits/postlab_milestones/ARCH-SW-001-B.json). Selected modular monolith, targeted compatibility-preserving separation and static dependency guard. No new gate or priority; QA-001 next, V3e remains critical path.

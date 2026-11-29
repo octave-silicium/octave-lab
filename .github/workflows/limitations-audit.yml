@@ -14,6 +14,8 @@ on:
       - 'tests/test_repository_inventory.py'
       - 'tools/repository_inventory.py'
       - 'tools/architecture_map.py'
+      - 'tools/architecture_guard.py'
+      - 'tests/test_architecture_boundaries.py'
       - 'tests/test_architecture_map.py'
       - 'tools/limitation_triage.py'
       - 'tests/test_limitation_triage.py'
@@ -79,6 +81,11 @@ jobs:
         run: |
           python -m unittest discover -s tests -p test_architecture_map.py -v
           python -m tools.architecture_map --ref 99bd3f652e1ed9ebec7165a4912cee967ee772d9 --output architecture-map.json
+      - name: Validate actual architecture boundaries
+        if: github.ref == 'refs/heads/integration/reconciliation-20261129'
+        run: |
+          python -m unittest discover -s tests -p test_architecture_boundaries.py -v
+          python -m tools.architecture_guard --ref HEAD --output architecture-guard.json
       - name: Combined regression on reconciliation branch
         if: github.ref == 'refs/heads/integration/reconciliation-20261129'
         run: python -m unittest discover -s tests -v
@@ -87,6 +94,7 @@ jobs:
         run: |
           python -m pipeline.economic_postlab_governance --historical-baseline ee222cd1198e473002ce4cf6e90e9472b1a5d0cd --diff-base 17d248610dc7fa1ed23ea97fcad29aaa0f5ae5fc
           python -m pipeline.economic_postlab_governance --receipt audits/postlab_milestones/RECONCILIATION-20261129.json
+          python -m pipeline.economic_postlab_governance --receipt audits/postlab_milestones/ARCH-SW-001-B.json
       - name: Confirm unqualified release blocked
         run: |
           set +e
@@ -99,6 +107,7 @@ jobs:
         with:
           name: limitations-audit
           path: |
+            architecture-guard.json
             architecture-map.json
             outbound-ci-inventory.json
             security-triage.json
