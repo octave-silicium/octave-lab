@@ -113,7 +113,10 @@ def scan(files):
                     symbol=qualified[len(dest)+1:].split(".")[0] if qualified.startswith(dest+".") else ""
                     if symbol in defs[dest]:calls.append({"from":mod,"to":dest,"symbol":symbol,"line":n.lineno})
                 for k,patterns in indicators.items():
-                    match=any(qualified.endswith(x) for x in patterns) if k.endswith("_suffix") else any(qualified.startswith(x) for x in patterns)
+                    # Qualified library indicators require a unique syntactic import binding.
+                    # A local variable named requests is not an HTTP client.
+                    match=(any(qualified.endswith(x) for x in patterns) if k.endswith("_suffix")
+                           else (len(options)==1 or raw=="__import__") and any(qualified.startswith(x) for x in patterns))
                     if match:flags[k].append(n.lineno)
                 if raw=="open":flags["open_mode_unresolved"].append(n.lineno)
             if isinstance(n,(ast.FunctionDef,ast.AsyncFunctionDef)):

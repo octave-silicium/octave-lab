@@ -234,3 +234,6 @@ Décision utilisateur : NETWORK v1.1, radar personnel, observations positives/n�
 
 ## Reconciliation — 29 November 2026
 Preserve the complete scientific roadmap and PRODUCT-FIRST priority; integrate the engineering assurance controls without activating staged acquisition holds. Administrative continuity receipt: [RECONCILIATION-20261129](../audits/postlab_milestones/RECONCILIATION-20261129.json). No scientific, commercial or publication gate promoted. See [EVOLUTION-001](EVOLUTION-001.md).
+
+## ARCH-SW-001-A — Architecture review (29 November 2026)
+Technical mapping and targeted review; no change to scientific models or priority. [Architecture findings](ARCH-SW-001-A.md), [administrative POSTLAB receipt](../audits/postlab_milestones/ARCH-SW-001-A.json). ARCH-SW-001-B addresses contracts and selected boundaries; no gate promoted.

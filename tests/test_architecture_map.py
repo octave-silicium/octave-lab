@@ -29,3 +29,10 @@ class ArchitectureMapTest(unittest.TestCase):
     def test_ambiguous_alias(self):
         r=scan({"pipeline/a.py":b"from .b import f as g\nfrom .c import f as g\ng()\n","pipeline/b.py":b"def f(): pass\n","pipeline/c.py":b"def f(): pass\n"})
         self.assertEqual(r["summary"]["syntactic_call_sites"],0)
+
+    def test_local_requests_dict_not_network(self):
+        r=scan({"pipeline/a.py":b"def f(requests):\n    return requests.items()\n"})
+        self.assertNotIn("network",r["nodes"][0]["indicators"])
+    def test_imported_requests_detected(self):
+        r=scan({"pipeline/a.py":b"import requests as rq\nrq.get('fixture')\n"})
+        self.assertIn("network",r["nodes"][0]["indicators"])
