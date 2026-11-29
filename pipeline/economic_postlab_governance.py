@@ -11,6 +11,7 @@ ROOT=Path(__file__).resolve().parents[1]
 MAIN="governance/postlab_contradictory_v1.json"
 DETAIL="governance/postlab_contradictory_detail_v1.json"
 LEDGER="governance/postlab_followup_v1.json"
+GAP="governance/postlab_gap_002_v1.json"
 
 def read(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
@@ -22,7 +23,7 @@ def require(ok, reason):
 def present(value):
     return isinstance(value,str) and bool(value.strip())
 
-def expected(main, detail):
+def expected(main, detail, gap=None):
     out={}
     def add(i,k,l):
         require(i not in out,"DUPLICATE_SOURCE:"+i)
@@ -38,13 +39,19 @@ def expected(main, detail):
     for field,kind,key in (("axes","axis","concept"),("entries","objection","concept"),("scenarios","scenario","name")):
         for x in main[field]:
             add(x["id"],kind,x[key])
+    if gap is not None:
+        require(gap.get('id')=='POSTLAB-GAP-002','GAP_REGISTER')
+        for entry in gap['entries']:
+            add(entry['id'],entry['kind'],entry['label'])
     return out
 
 def evidence_ok(e):
     return isinstance(e,dict) and all(present(e.get(k)) for k in ("ref","criterion","date","reviewer"))
 
-def validate(main,detail,ledger):
-    exp=expected(main,detail)
+def validate(main,detail,ledger,gap=None):
+    if gap is None and GAP in ledger.get('source_registers',[]):
+        gap=read(ROOT/GAP)
+    exp=expected(main,detail,gap)
     entries=ledger["entries"]
     by={e["id"]:e for e in entries}
     require(len(by)==len(entries),"DUPLICATE_LEDGER")

@@ -1,0 +1,1288 @@
+{
+  "id": "POSTLAB-GAP-002",
+  "version": "1.0",
+  "date": "2026-11-29",
+  "baseline_commit": "b55607009584ffdaa0c3f05712fc8e17ad233d60",
+  "status": "USER_APPROVED_REQUIREMENTS_IMPLEMENTATION_AND_QUALIFICATION_OPEN",
+  "policy": "Aucun nouveau moteur ou couche, aucun gate promu, aucun remplacement des exigences. Les 54 entrées sont une grille d'approfondissement, pas 54 mécanismes nouveaux. Rattachements candidats à réconcilier individuellement M/SH/AC/LIM/POSTLAB; couverture, publications originales, revue, données, contrat calculatoire, calibration, validation et réfutation obligatoires selon pertinence. VERTICAL-001 V3e reste prioritaire ; reports motivés avant/après chaque jalon. Aucune conclusion post-travail imposée.",
+  "entries": [
+    {
+      "id": "GAP02-PH01",
+      "kind": "phenomenon",
+      "label": "Automatisation récursive de la R&D",
+      "description": "L'IA accélère la conception des IA, des robots et des infrastructures qui permettent la prochaine vague d'automatisation.",
+      "priority": "P0",
+      "refs": [
+        "M005",
+        "M004",
+        "AC10",
+        "HA11",
+        "A2"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH02",
+      "kind": "phenomenon",
+      "label": "Rendements décroissants de l'intelligence",
+      "description": "Une intelligence supérieure ne garantit pas des découvertes proportionnellement plus nombreuses.",
+      "priority": "P1",
+      "refs": [
+        "M005",
+        "M041",
+        "AC10",
+        "HA11"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH03",
+      "kind": "phenomenon",
+      "label": "Loi du maillon faible",
+      "description": "Une activité presque entièrement automatisée reste contrainte par ses étapes les moins automatisables.",
+      "priority": "P0",
+      "refs": [
+        "M014",
+        "M016",
+        "M045",
+        "SH09"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH04",
+      "kind": "phenomenon",
+      "label": "Obsolescence accélérée du capital",
+      "description": "Un équipement ou un logiciel devient économiquement obsolète avant sa fin de vie physique.",
+      "priority": "P1",
+      "refs": [
+        "M028",
+        "M030",
+        "M055",
+        "AC14",
+        "HA11"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH05",
+      "kind": "phenomenon",
+      "label": "Anticipation de l'obsolescence",
+      "description": "Les entreprises reportent leurs investissements parce qu'elles anticipent une technologie supérieure à court terme.",
+      "priority": "P1",
+      "refs": [
+        "M028",
+        "M029",
+        "M055",
+        "SH03",
+        "AC14"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH06",
+      "kind": "phenomenon",
+      "label": "Vitesse de saturation technologique",
+      "description": "Décalage entre capacités théoriques, diffusion effective et saturation de l'adoption.",
+      "priority": "P1",
+      "refs": [
+        "M001",
+        "M029",
+        "AC10"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH07",
+      "kind": "phenomenon",
+      "label": "Cannibalisation technologique",
+      "description": "Une nouvelle génération d'IA détruit le marché des solutions construites sur la génération précédente.",
+      "priority": "P1",
+      "refs": [
+        "M005",
+        "M038",
+        "M041",
+        "AC16"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH08",
+      "kind": "phenomenon",
+      "label": "Saturation endogène",
+      "description": "Le plafond de demande évolue avec les revenus, les usages, les préférences et la démographie.",
+      "priority": "P0",
+      "refs": [
+        "M036",
+        "M041",
+        "M053",
+        "SH08",
+        "B3-PH06"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH09",
+      "kind": "phenomenon",
+      "label": "Élasticité dynamique",
+      "description": "Un produit très élastique aujourd'hui devient progressivement inélastique.",
+      "priority": "P0",
+      "refs": [
+        "M036",
+        "SH08",
+        "B4-MO01"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH10",
+      "kind": "phenomenon",
+      "label": "Effets rebond indirects",
+      "description": "Les économies réalisées dans un secteur financent la consommation dans d'autres.",
+      "priority": "P0",
+      "refs": [
+        "M036",
+        "M043",
+        "M053",
+        "SH08",
+        "B3-MO03"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH11",
+      "kind": "phenomenon",
+      "label": "Effet de substitution entre marchés",
+      "description": "L'explosion d'un nouveau marché peut simplement cannibaliser un marché existant.",
+      "priority": "P0",
+      "refs": [
+        "M036",
+        "M041",
+        "AC16",
+        "B3-MO03"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH12",
+      "kind": "phenomenon",
+      "label": "Budget temporel humain",
+      "description": "Le temps libéré par l'automatisation modifie les arbitrages de consommation, mais une journée conserve 24 heures.",
+      "priority": "P1",
+      "refs": [
+        "M013",
+        "M051",
+        "M056",
+        "AC22",
+        "D1"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH13",
+      "kind": "phenomenon",
+      "label": "Production domestique autonome",
+      "description": "Les particuliers produisent eux-mêmes des services auparavant achetés à des entreprises.",
+      "priority": "P1",
+      "refs": [
+        "M022",
+        "M041",
+        "M053",
+        "AC22"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH14",
+      "kind": "phenomenon",
+      "label": "Décommercialisation",
+      "description": "Des activités marchandes deviennent gratuites ou presque, sans disparaître en tant que services rendus.",
+      "priority": "P1",
+      "refs": [
+        "M038",
+        "M041",
+        "M054",
+        "AC22"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH15",
+      "kind": "phenomenon",
+      "label": "Biens positionnels",
+      "description": "La valeur dépend de leur rareté relative et du statut qu'ils procurent.",
+      "priority": "P2",
+      "refs": [
+        "M047",
+        "M051",
+        "SH19",
+        "HA12"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH16",
+      "kind": "phenomenon",
+      "label": "Demande intermédiaire des agents IA",
+      "description": "Distinguer transactions machine-à-machine, investissement productif et satisfaction des besoins finaux.",
+      "priority": "P0",
+      "refs": [
+        "M004",
+        "M043",
+        "M044",
+        "M053",
+        "SH07"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH17",
+      "kind": "phenomenon",
+      "label": "Saturation qualitative",
+      "description": "Une fois la qualité jugée suffisante, son amélioration supplémentaire ne génère plus nécessairement de consentement à payer.",
+      "priority": "P1",
+      "refs": [
+        "M019",
+        "M036",
+        "SH05",
+        "SH08"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH18",
+      "kind": "phenomenon",
+      "label": "Destruction créatrice accélérée",
+      "description": "Durée de vie des entreprises, produits et avantages concurrentiels.",
+      "priority": "P1",
+      "refs": [
+        "M039",
+        "M041",
+        "AC17"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH19",
+      "kind": "phenomenon",
+      "label": "Arbitrage construire ou acheter",
+      "description": "Disparition de marchés fournisseurs par internalisation automatisée.",
+      "priority": "P1",
+      "refs": [
+        "M022",
+        "M044",
+        "SH07"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH20",
+      "kind": "phenomenon",
+      "label": "Dévalorisation du capital immatériel",
+      "description": "Perte de valeur des logiciels, brevets, bases de connaissances et expertises propriétaires.",
+      "priority": "P1",
+      "refs": [
+        "M024",
+        "M028",
+        "M038",
+        "AC14"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH21",
+      "kind": "phenomenon",
+      "label": "Course à l'automatisation",
+      "description": "Investissements imposés par la concurrence, même lorsque leur rentabilité collective est faible.",
+      "priority": "P1",
+      "refs": [
+        "M028",
+        "M029",
+        "M037",
+        "M055",
+        "AC15"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH22",
+      "kind": "phenomenon",
+      "label": "Concurrence à somme négative",
+      "description": "Tous les acteurs investissent pour défendre leurs parts de marché, sans création proportionnelle de valeur.",
+      "priority": "P1",
+      "refs": [
+        "M028",
+        "M037",
+        "M039",
+        "AC15"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH23",
+      "kind": "phenomenon",
+      "label": "Désintermédiation algorithmique",
+      "description": "Suppression des intermédiaires commerciaux, administratifs et informationnels.",
+      "priority": "P1",
+      "refs": [
+        "M018",
+        "M022",
+        "M040",
+        "M044"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH24",
+      "kind": "phenomenon",
+      "label": "Manipulation de la demande",
+      "description": "Course entre agents commerciaux et agents d'achat chargés de filtrer leurs sollicitations.",
+      "priority": "P1",
+      "refs": [
+        "M023",
+        "M036",
+        "M040",
+        "AC13"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH25",
+      "kind": "phenomenon",
+      "label": "Déplacement des rentes",
+      "description": "Transfert des profits vers les infrastructures, l'énergie, les données exclusives, le foncier ou la distribution.",
+      "priority": "P1",
+      "refs": [
+        "M037",
+        "M042",
+        "M047",
+        "M048",
+        "SH11",
+        "B2"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH26",
+      "kind": "phenomenon",
+      "label": "Demi-vie économique des compétences",
+      "description": "Durée pendant laquelle une compétence reste économiquement valorisable.",
+      "priority": "P0",
+      "refs": [
+        "M012",
+        "M050",
+        "A2",
+        "A3"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH27",
+      "kind": "phenomenon",
+      "label": "Automatisation plus rapide que la reconversion",
+      "description": "Une qualification devient obsolète avant même la fin de la formation.",
+      "priority": "P0",
+      "refs": [
+        "M012",
+        "M050",
+        "A2",
+        "A3"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH28",
+      "kind": "phenomenon",
+      "label": "Déqualification sans destruction d'emploi",
+      "description": "Maintien du poste mais effondrement de sa prime salariale ou de son contenu expert.",
+      "priority": "P0",
+      "refs": [
+        "M012",
+        "M013",
+        "M052",
+        "A3"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH29",
+      "kind": "phenomenon",
+      "label": "Chômage invisible",
+      "description": "Sous-emploi, temps partiel subi, retrait du marché du travail et indépendance contrainte.",
+      "priority": "P0",
+      "refs": [
+        "M049",
+        "M050",
+        "M056",
+        "SH02",
+        "AC08"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH30",
+      "kind": "phenomenon",
+      "label": "Rétention artificielle de main-d'œuvre",
+      "description": "Conservation temporaire de salariés devenus partiellement inutilisés.",
+      "priority": "P0",
+      "refs": [
+        "M032",
+        "M033",
+        "SH02"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH31",
+      "kind": "phenomenon",
+      "label": "Effondrement des filières d'apprentissage",
+      "description": "Disparition des tâches permettant historiquement de former les futurs experts.",
+      "priority": "P0",
+      "refs": [
+        "M012",
+        "SH04",
+        "HA13",
+        "C3"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH32",
+      "kind": "phenomenon",
+      "label": "Travail humain incorporé",
+      "description": "Emploi indirect nécessaire à la production, à l'entretien et à l'alimentation du capital automatisé.",
+      "priority": "P0",
+      "refs": [
+        "M043",
+        "M044",
+        "SH07"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH33",
+      "kind": "phenomenon",
+      "label": "Seuil minimal d'intervention humaine",
+      "description": "Travail résiduel nécessaire à une activité sous différentes hypothèses technologiques.",
+      "priority": "P0",
+      "refs": [
+        "M007",
+        "M011",
+        "M014",
+        "M025",
+        "A1"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH34",
+      "kind": "phenomenon",
+      "label": "Substitution par le travail gratuit",
+      "description": "Activités transférées aux clients ou aux ménages grâce à l'automatisation.",
+      "priority": "P1",
+      "refs": [
+        "M018",
+        "M022",
+        "M051",
+        "AC22"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH35",
+      "kind": "phenomenon",
+      "label": "Hystérèse du marché du travail",
+      "description": "Des destructions temporaires d'emploi entraînent des conséquences durables sur l'employabilité.",
+      "priority": "P1",
+      "refs": [
+        "M012",
+        "M050",
+        "M052",
+        "A3"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH36",
+      "kind": "phenomenon",
+      "label": "Déflation par la dette",
+      "description": "Les prix et revenus baissent alors que les dettes nominales subsistent.",
+      "priority": "P1",
+      "refs": [
+        "M034",
+        "M055",
+        "M058",
+        "AC02",
+        "AC20"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH37",
+      "kind": "phenomenon",
+      "label": "Spirale de contraction de la demande",
+      "description": "Baisse des revenus, consommation, chiffre d'affaires, investissement et emploi.",
+      "priority": "P0",
+      "refs": [
+        "M053",
+        "M055",
+        "SH08",
+        "B3"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH38",
+      "kind": "phenomenon",
+      "label": "Divergence entre économie réelle et financière",
+      "description": "Hausse des valorisations des actifs malgré la fragilisation des revenus du travail.",
+      "priority": "P1",
+      "refs": [
+        "M042",
+        "M051",
+        "M055",
+        "SH10"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH39",
+      "kind": "phenomenon",
+      "label": "Épargne de précaution anticipatoire",
+      "description": "Les ménages réduisent leur consommation par crainte d'une future perte d'emploi.",
+      "priority": "P1",
+      "refs": [
+        "M053",
+        "M055",
+        "AC07",
+        "B3"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH40",
+      "kind": "phenomenon",
+      "label": "Surinvestissement et surcapacités",
+      "description": "Des capacités automatisées sont construites au-delà des débouchés rentables.",
+      "priority": "P1",
+      "refs": [
+        "M028",
+        "M032",
+        "M055",
+        "AC14"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH41",
+      "kind": "phenomenon",
+      "label": "Actifs échoués",
+      "description": "Des investissements ne peuvent plus générer les revenus nécessaires à leur amortissement.",
+      "priority": "P1",
+      "refs": [
+        "M028",
+        "M034",
+        "M055",
+        "AC14"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH42",
+      "kind": "phenomenon",
+      "label": "Rigidités nominales",
+      "description": "Les salaires, loyers, contrats et dettes ne s'ajustent pas au rythme des coûts technologiques.",
+      "priority": "P1",
+      "refs": [
+        "M035",
+        "M052",
+        "M055",
+        "M058"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH43",
+      "kind": "phenomenon",
+      "label": "Découplage PIB et bien-être",
+      "description": "Des services deviennent abondants et gratuits sans augmenter proportionnellement le PIB.",
+      "priority": "P1",
+      "refs": [
+        "M054",
+        "M064",
+        "AC22"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH44",
+      "kind": "phenomenon",
+      "label": "Fuite internationale des gains",
+      "description": "Une économie consomme des technologies étrangères dont les profits sont captés hors de son territoire.",
+      "priority": "P1",
+      "refs": [
+        "M042",
+        "M046",
+        "M051",
+        "AC18",
+        "AC20"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH45",
+      "kind": "phenomenon",
+      "label": "Divergence des prix relatifs",
+      "description": "Déflation des biens automatisables et inflation des ressources rares.",
+      "priority": "P1",
+      "refs": [
+        "M035",
+        "M047",
+        "M058",
+        "SH14",
+        "SH15"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH46",
+      "kind": "phenomenon",
+      "label": "Décorrélation emploi-protection sociale",
+      "description": "Financement des retraites, de la santé et des assurances lorsque le salariat se raréfie.",
+      "priority": "P1",
+      "refs": [
+        "M052",
+        "M057",
+        "SH12",
+        "B1"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH47",
+      "kind": "phenomenon",
+      "label": "Capitalisation des transferts",
+      "description": "Une redistribution monétaire bénéficie indirectement aux propriétaires des ressources rares.",
+      "priority": "P1",
+      "refs": [
+        "M047",
+        "M053",
+        "SH12",
+        "HA04"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH48",
+      "kind": "phenomenon",
+      "label": "Concentration du pouvoir décisionnel",
+      "description": "Distinction entre propriété du capital, contrôle des infrastructures et pouvoir institutionnel.",
+      "priority": "P1",
+      "refs": [
+        "M023",
+        "M037",
+        "M042",
+        "AC06",
+        "HA09"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH49",
+      "kind": "phenomenon",
+      "label": "Allocation non marchande",
+      "description": "Quotas, files d'attente, droits d'accès et autres modes d'allocation de biens rares.",
+      "priority": "P2",
+      "refs": [
+        "M015",
+        "M047",
+        "SH19",
+        "HA03"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH50",
+      "kind": "phenomenon",
+      "label": "Économie du temps libéré",
+      "description": "Loisirs, création, recherche, bénévolat, production domestique et participation collective.",
+      "priority": "P2",
+      "refs": [
+        "M013",
+        "M056",
+        "AC22",
+        "HA05",
+        "D1"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH51",
+      "kind": "phenomenon",
+      "label": "Transformation des préférences",
+      "description": "Les aspirations évoluent avec l'abondance, la sécurité économique et les possibilités technologiques.",
+      "priority": "P2",
+      "refs": [
+        "M036",
+        "M056",
+        "D2"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH52",
+      "kind": "phenomenon",
+      "label": "Désynchronisation institutionnelle",
+      "description": "L'évolution technologique dépasse la vitesse d'adaptation des systèmes fiscaux, juridiques et sociaux.",
+      "priority": "P1",
+      "refs": [
+        "M025",
+        "M057",
+        "AC20",
+        "AC21"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH53",
+      "kind": "phenomenon",
+      "label": "Économie de la longévité",
+      "description": "Une augmentation de la durée de vie en bonne santé transforme démographie, patrimoine et consommation.",
+      "priority": "P2",
+      "refs": [
+        "M051",
+        "M056",
+        "M057",
+        "HA14"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-PH54",
+      "kind": "phenomenon",
+      "label": "Dépendance civilisationnelle aux infrastructures",
+      "description": "Capacité à maintenir une économie très automatisée lors de chocs majeurs.",
+      "priority": "P1",
+      "refs": [
+        "M020",
+        "M045",
+        "M048",
+        "HA10",
+        "C2"
+      ],
+      "coverage": "TO_RECONCILE",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ]
+    },
+    {
+      "id": "GAP02-OU01",
+      "kind": "output",
+      "label": "Seuil de compensation de l'emploi",
+      "description": "Croissance nécessaire pour absorber les gains de productivité.",
+      "priority": "P0",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "coverage": "CANDIDATE_NOT_VALIDATED"
+    },
+    {
+      "id": "GAP02-OU02",
+      "kind": "output",
+      "label": "Ratio de compensation effective",
+      "description": "Croissance observée de la production rapportée à celle de la productivité humaine.",
+      "priority": "P0",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "coverage": "CANDIDATE_NOT_VALIDATED"
+    },
+    {
+      "id": "GAP02-OU03",
+      "kind": "output",
+      "label": "Travail humain incorporé",
+      "description": "Heures directes et indirectes nécessaires par unité de service final.",
+      "priority": "P0",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "coverage": "CANDIDATE_NOT_VALIDATED"
+    },
+    {
+      "id": "GAP02-OU04",
+      "kind": "output",
+      "label": "Demi-vie économique des tâches",
+      "description": "Durée estimée avant transformation ou substitution d'une tâche.",
+      "priority": "P0",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "coverage": "CANDIDATE_NOT_VALIDATED"
+    },
+    {
+      "id": "GAP02-OU05",
+      "kind": "output",
+      "label": "Délai reconversion-obsolescence",
+      "description": "Comparaison entre vitesse de formation et vitesse de dévalorisation des compétences.",
+      "priority": "P0",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "coverage": "CANDIDATE_NOT_VALIDATED"
+    },
+    {
+      "id": "GAP02-OU06",
+      "kind": "output",
+      "label": "Écart capacité-demande",
+      "description": "Surcapacités productives potentielles ou effectives.",
+      "priority": "P1",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "coverage": "CANDIDATE_NOT_VALIDATED"
+    },
+    {
+      "id": "GAP02-OU07",
+      "kind": "output",
+      "label": "Dépendance salariale des ménages",
+      "description": "Sensibilité des revenus disponibles à une contraction du travail rémunéré.",
+      "priority": "P1",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "coverage": "CANDIDATE_NOT_VALIDATED"
+    },
+    {
+      "id": "GAP02-OU08",
+      "kind": "output",
+      "label": "Dépendance fiscale au travail",
+      "description": "Vulnérabilité des recettes publiques à la raréfaction du salariat.",
+      "priority": "P1",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "coverage": "CANDIDATE_NOT_VALIDATED"
+    },
+    {
+      "id": "GAP02-OU09",
+      "kind": "output",
+      "label": "Transmission des gains",
+      "description": "Répartition des gains entre prix, salaires, profits et fournisseurs.",
+      "priority": "P1",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "coverage": "CANDIDATE_NOT_VALIDATED"
+    },
+    {
+      "id": "GAP02-OU10",
+      "kind": "output",
+      "label": "Capture territoriale de valeur",
+      "description": "Part des bénéfices économiques effectivement conservée dans un territoire.",
+      "priority": "P1",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "coverage": "CANDIDATE_NOT_VALIDATED"
+    },
+    {
+      "id": "GAP02-OU11",
+      "kind": "output",
+      "label": "Dépendance technologique",
+      "description": "Exposition aux infrastructures et fournisseurs critiques.",
+      "priority": "P1",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "coverage": "CANDIDATE_NOT_VALIDATED"
+    },
+    {
+      "id": "GAP02-OU12",
+      "kind": "output",
+      "label": "Travail résiduel incompressible",
+      "description": "Besoin humain restant sous un régime technologique explicitement défini.",
+      "priority": "P1",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "coverage": "CANDIDATE_NOT_VALIDATED"
+    },
+    {
+      "id": "GAP02-LP01",
+      "kind": "model",
+      "label": "Accélération technologique",
+      "description": "IA → R&D → meilleures IA",
+      "priority": "P0",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "coverage": "CONDITIONAL_COUPLING_TO_QUALIFY"
+    },
+    {
+      "id": "GAP02-LP02",
+      "kind": "model",
+      "label": "Expansion de la demande",
+      "description": "Productivité ↑ → prix ↓ → demande ↑",
+      "priority": "P0",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "coverage": "CONDITIONAL_COUPLING_TO_QUALIFY"
+    },
+    {
+      "id": "GAP02-LP03",
+      "kind": "model",
+      "label": "Contraction de la demande",
+      "description": "Emploi ↓ → revenus ↓ → ventes ↓",
+      "priority": "P0",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "coverage": "CONDITIONAL_COUPLING_TO_QUALIFY"
+    },
+    {
+      "id": "GAP02-LP04",
+      "kind": "model",
+      "label": "Pression concurrentielle",
+      "description": "Adoption → concurrence → adoption",
+      "priority": "P1",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "coverage": "CONDITIONAL_COUPLING_TO_QUALIFY"
+    },
+    {
+      "id": "GAP02-LP05",
+      "kind": "model",
+      "label": "Concentration du capital",
+      "description": "Profits → capital → capacité → profits",
+      "priority": "P1",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "coverage": "CONDITIONAL_COUPLING_TO_QUALIFY"
+    },
+    {
+      "id": "GAP02-LP06",
+      "kind": "model",
+      "label": "Stabilisation institutionnelle",
+      "description": "Transferts → revenus → consommation",
+      "priority": "P1",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "coverage": "CONDITIONAL_COUPLING_TO_QUALIFY"
+    },
+    {
+      "id": "GAP02-SR01",
+      "kind": "bibliography",
+      "label": "Transformative AI and demand bottlenecks",
+      "url": "https://www.bis.org/publications/working-paper-1381-transformative-ai-and-demand-bottlenecks",
+      "description": "BRI, working paper 1381, 2026 ; modèle théorique, résultats conditionnels. Revue intégrale et droits à qualifier.",
+      "priority": "P0",
+      "target_stages": [
+        "BENCH-001/G1/G5"
+      ],
+      "coverage": "PRIMARY_LANDING_PAGE_IDENTIFIED_NOT_FULL_REVIEW_OR_ADMISSION"
+    },
+    {
+      "id": "GAP02-SR02",
+      "kind": "bibliography",
+      "label": "Past Automation and Future AI: How Weak Links Tame the Growth Explosion",
+      "url": "https://www.nber.org/papers/w36050",
+      "description": "Jones et Tonetti, NBER 36050 (2026), DOI 10.3386/w36050 ; complémentarités et maillons faibles.",
+      "priority": "P0",
+      "target_stages": [
+        "BENCH-001/G1/G5"
+      ],
+      "coverage": "PRIMARY_LANDING_PAGE_IDENTIFIED_NOT_FULL_REVIEW_OR_ADMISSION"
+    },
+    {
+      "id": "GAP02-SR03",
+      "kind": "bibliography",
+      "label": "AI and Jobs: the role of demand",
+      "url": "https://www.nber.org/papers/w24235",
+      "description": "James Bessen, NBER 24235 (2018), DOI 10.3386/w24235 ; élasticité, saturation, emploi.",
+      "priority": "P0",
+      "target_stages": [
+        "BENCH-001/G1/G5"
+      ],
+      "coverage": "PRIMARY_LANDING_PAGE_IDENTIFIED_NOT_FULL_REVIEW_OR_ADMISSION"
+    },
+    {
+      "id": "GAP02-SR04",
+      "kind": "bibliography",
+      "label": "GDP-B: Accounting for the Value of New and Free Goods in the Digital Economy",
+      "url": "https://www.nber.org/papers/w25695",
+      "description": "Brynjolfsson et al., NBER 25695 (2019), DOI 10.3386/w25695 ; bien-être et biens gratuits, distinct du PIB.",
+      "priority": "P0",
+      "target_stages": [
+        "BENCH-001/G1/G5"
+      ],
+      "coverage": "PRIMARY_LANDING_PAGE_IDENTIFIED_NOT_FULL_REVIEW_OR_ADMISSION"
+    },
+    {
+      "id": "GAP02-SR05",
+      "kind": "bibliography",
+      "label": "Global Economic and Financial Implications of Artificial Intelligence: Lessons from a Scenario Planning Exercise",
+      "url": "https://www.imf.org/en/publications/imf-notes/issues/2026/04/03/global-economic-and-financial-implications-of-artificial-intelligence-lessons-from-a-574924",
+      "description": "FMI, 3 avril 2026 ; synthèse de scénarios d'atelier, pas validation empirique.",
+      "priority": "P0",
+      "target_stages": [
+        "BENCH-001/G1/G5"
+      ],
+      "coverage": "PRIMARY_LANDING_PAGE_IDENTIFIED_NOT_FULL_REVIEW_OR_ADMISSION"
+    },
+    {
+      "id": "GAP02-SR06",
+      "kind": "data",
+      "label": "Trade in Employment (TiM) de l'OCDE",
+      "url": "https://data-explorer.oecd.org/vis?df%5Bag%5D=OECD.STI.PIE&df%5Bds%5D=dsDisseminateFinalDMZ&df%5Bid%5D=DSD_TIM_2025%40DF_TIM_2025&df%5Bvs%5D=1.0&fc=Topic&fs%5B0%5D=Topic%2C0%7CIndustry%252C+business+and+entrepreneurship%23STI%23&pg=0&snb=74&tm=industry",
+      "description": "Édition 2025, ICIO et statistiques emploi/rémunération ; vérifier heures vs personnes, unités, périmètres, droits et millésime avant admission.",
+      "priority": "P0",
+      "target_stages": [
+        "BENCH-001/G1/G5"
+      ],
+      "coverage": "PRIMARY_LANDING_PAGE_IDENTIFIED_NOT_FULL_REVIEW_OR_ADMISSION"
+    },
+    {
+      "id": "GAP02-AX01",
+      "kind": "axis",
+      "label": "Couplage productivité, demande, saturation, emploi et revenus.",
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "coverage": "SCHEDULING_REQUIREMENT"
+    },
+    {
+      "id": "GAP02-AX02",
+      "kind": "axis",
+      "label": "Confrontation aux modèles économiques récents de la BRI, du NBER et du FMI.",
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "coverage": "SCHEDULING_REQUIREMENT"
+    },
+    {
+      "id": "GAP02-AX03",
+      "kind": "axis",
+      "label": "Qualification empirique des paramètres et des indicateurs.",
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "coverage": "SCHEDULING_REQUIREMENT"
+    },
+    {
+      "id": "GAP02-AX04",
+      "kind": "axis",
+      "label": "Automatisation récursive et vitesse de création/destruction des tâches.",
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "coverage": "SCHEDULING_REQUIREMENT"
+    },
+    {
+      "id": "GAP02-AX05",
+      "kind": "axis",
+      "label": "Décommercialisation, production domestique et valeur non marchande.",
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "coverage": "SCHEDULING_REQUIREMENT"
+    },
+    {
+      "id": "GAP02-AX06",
+      "kind": "axis",
+      "label": "Boucles d'innovation, surinvestissement et obsolescence du capital.",
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "coverage": "SCHEDULING_REQUIREMENT"
+    },
+    {
+      "id": "GAP02-AX07",
+      "kind": "axis",
+      "label": "Déflation, dette, rigidités nominales et économie ouverte.",
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "coverage": "SCHEDULING_REQUIREMENT"
+    },
+    {
+      "id": "GAP02-AX08",
+      "kind": "axis",
+      "label": "Temps libéré, longévité, évolution des préférences et institutions post-travail.",
+      "priority": "P2",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "coverage": "SCHEDULING_REQUIREMENT"
+    }
+  ]
+}

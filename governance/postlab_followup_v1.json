@@ -1,12 +1,13 @@
 {
   "id": "POSTLAB-FOLLOWUP-001",
-  "version": "1.0",
+  "version": "1.1",
   "date": "2026-11-27",
   "status": "USER_MANDATED_PER_MILESTONE",
   "baseline_commit": "57f9d225f353dae06826ef70beb60ec82abfa8c9",
   "source_registers": [
     "governance/postlab_contradictory_v1.json",
-    "governance/postlab_contradictory_detail_v1.json"
+    "governance/postlab_contradictory_detail_v1.json",
+    "governance/postlab_gap_002_v1.json"
   ],
   "policy": "Every milestone pre/post review, no silent deletion or evidence-free closure, no gate promotion; PRODUCT-FIRST preserved. All initial entries OPEN for this register; prior proofs may be reused only after scoped verification.",
   "steps_by_kind": {
@@ -10868,6 +10869,3032 @@
           "evidence": []
         },
         "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH01",
+      "kind": "phenomenon",
+      "label": "Automatisation récursive de la R&D",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH02",
+      "kind": "phenomenon",
+      "label": "Rendements décroissants de l'intelligence",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH03",
+      "kind": "phenomenon",
+      "label": "Loi du maillon faible",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH04",
+      "kind": "phenomenon",
+      "label": "Obsolescence accélérée du capital",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH05",
+      "kind": "phenomenon",
+      "label": "Anticipation de l'obsolescence",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH06",
+      "kind": "phenomenon",
+      "label": "Vitesse de saturation technologique",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH07",
+      "kind": "phenomenon",
+      "label": "Cannibalisation technologique",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH08",
+      "kind": "phenomenon",
+      "label": "Saturation endogène",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH09",
+      "kind": "phenomenon",
+      "label": "Élasticité dynamique",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH10",
+      "kind": "phenomenon",
+      "label": "Effets rebond indirects",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH11",
+      "kind": "phenomenon",
+      "label": "Effet de substitution entre marchés",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH12",
+      "kind": "phenomenon",
+      "label": "Budget temporel humain",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH13",
+      "kind": "phenomenon",
+      "label": "Production domestique autonome",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH14",
+      "kind": "phenomenon",
+      "label": "Décommercialisation",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH15",
+      "kind": "phenomenon",
+      "label": "Biens positionnels",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P2",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH16",
+      "kind": "phenomenon",
+      "label": "Demande intermédiaire des agents IA",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH17",
+      "kind": "phenomenon",
+      "label": "Saturation qualitative",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH18",
+      "kind": "phenomenon",
+      "label": "Destruction créatrice accélérée",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH19",
+      "kind": "phenomenon",
+      "label": "Arbitrage construire ou acheter",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH20",
+      "kind": "phenomenon",
+      "label": "Dévalorisation du capital immatériel",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH21",
+      "kind": "phenomenon",
+      "label": "Course à l'automatisation",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH22",
+      "kind": "phenomenon",
+      "label": "Concurrence à somme négative",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH23",
+      "kind": "phenomenon",
+      "label": "Désintermédiation algorithmique",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH24",
+      "kind": "phenomenon",
+      "label": "Manipulation de la demande",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH25",
+      "kind": "phenomenon",
+      "label": "Déplacement des rentes",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH26",
+      "kind": "phenomenon",
+      "label": "Demi-vie économique des compétences",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH27",
+      "kind": "phenomenon",
+      "label": "Automatisation plus rapide que la reconversion",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH28",
+      "kind": "phenomenon",
+      "label": "Déqualification sans destruction d'emploi",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH29",
+      "kind": "phenomenon",
+      "label": "Chômage invisible",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH30",
+      "kind": "phenomenon",
+      "label": "Rétention artificielle de main-d'œuvre",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH31",
+      "kind": "phenomenon",
+      "label": "Effondrement des filières d'apprentissage",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH32",
+      "kind": "phenomenon",
+      "label": "Travail humain incorporé",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH33",
+      "kind": "phenomenon",
+      "label": "Seuil minimal d'intervention humaine",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH34",
+      "kind": "phenomenon",
+      "label": "Substitution par le travail gratuit",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH35",
+      "kind": "phenomenon",
+      "label": "Hystérèse du marché du travail",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH36",
+      "kind": "phenomenon",
+      "label": "Déflation par la dette",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH37",
+      "kind": "phenomenon",
+      "label": "Spirale de contraction de la demande",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH38",
+      "kind": "phenomenon",
+      "label": "Divergence entre économie réelle et financière",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH39",
+      "kind": "phenomenon",
+      "label": "Épargne de précaution anticipatoire",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH40",
+      "kind": "phenomenon",
+      "label": "Surinvestissement et surcapacités",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH41",
+      "kind": "phenomenon",
+      "label": "Actifs échoués",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH42",
+      "kind": "phenomenon",
+      "label": "Rigidités nominales",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH43",
+      "kind": "phenomenon",
+      "label": "Découplage PIB et bien-être",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH44",
+      "kind": "phenomenon",
+      "label": "Fuite internationale des gains",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH45",
+      "kind": "phenomenon",
+      "label": "Divergence des prix relatifs",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH46",
+      "kind": "phenomenon",
+      "label": "Décorrélation emploi-protection sociale",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH47",
+      "kind": "phenomenon",
+      "label": "Capitalisation des transferts",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH48",
+      "kind": "phenomenon",
+      "label": "Concentration du pouvoir décisionnel",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH49",
+      "kind": "phenomenon",
+      "label": "Allocation non marchande",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P2",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH50",
+      "kind": "phenomenon",
+      "label": "Économie du temps libéré",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P2",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH51",
+      "kind": "phenomenon",
+      "label": "Transformation des préférences",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P2",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH52",
+      "kind": "phenomenon",
+      "label": "Désynchronisation institutionnelle",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH53",
+      "kind": "phenomenon",
+      "label": "Économie de la longévité",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P2",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-PH54",
+      "kind": "phenomenon",
+      "label": "Dépendance civilisationnelle aux infrastructures",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "formalization": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "empirical_test": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-OU01",
+      "kind": "output",
+      "label": "Seuil de compensation de l'emploi",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "specification",
+      "steps": {
+        "specification": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "implementation": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-OU02",
+      "kind": "output",
+      "label": "Ratio de compensation effective",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "specification",
+      "steps": {
+        "specification": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "implementation": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-OU03",
+      "kind": "output",
+      "label": "Travail humain incorporé",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "specification",
+      "steps": {
+        "specification": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "implementation": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-OU04",
+      "kind": "output",
+      "label": "Demi-vie économique des tâches",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "specification",
+      "steps": {
+        "specification": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "implementation": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-OU05",
+      "kind": "output",
+      "label": "Délai reconversion-obsolescence",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "specification",
+      "steps": {
+        "specification": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "implementation": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-OU06",
+      "kind": "output",
+      "label": "Écart capacité-demande",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "specification",
+      "steps": {
+        "specification": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "implementation": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-OU07",
+      "kind": "output",
+      "label": "Dépendance salariale des ménages",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "specification",
+      "steps": {
+        "specification": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "implementation": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-OU08",
+      "kind": "output",
+      "label": "Dépendance fiscale au travail",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "specification",
+      "steps": {
+        "specification": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "implementation": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-OU09",
+      "kind": "output",
+      "label": "Transmission des gains",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "specification",
+      "steps": {
+        "specification": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "implementation": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-OU10",
+      "kind": "output",
+      "label": "Capture territoriale de valeur",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "specification",
+      "steps": {
+        "specification": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "implementation": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-OU11",
+      "kind": "output",
+      "label": "Dépendance technologique",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "specification",
+      "steps": {
+        "specification": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "implementation": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-OU12",
+      "kind": "output",
+      "label": "Travail résiduel incompressible",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "specification",
+      "steps": {
+        "specification": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "implementation": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-LP01",
+      "kind": "model",
+      "label": "Accélération technologique",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "specification": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "implementation": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "calibration": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-LP02",
+      "kind": "model",
+      "label": "Expansion de la demande",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "specification": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "implementation": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "calibration": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-LP03",
+      "kind": "model",
+      "label": "Contraction de la demande",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "specification": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "implementation": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "calibration": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-LP04",
+      "kind": "model",
+      "label": "Pression concurrentielle",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "specification": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "implementation": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "calibration": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-LP05",
+      "kind": "model",
+      "label": "Concentration du capital",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "specification": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "implementation": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "calibration": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-LP06",
+      "kind": "model",
+      "label": "Stabilisation institutionnelle",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_references",
+      "steps": {
+        "original_references": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "specification": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "implementation": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "calibration": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "validation": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-SR01",
+      "kind": "bibliography",
+      "label": "Transformative AI and demand bottlenecks",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "BENCH-001/G1/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_publication_selection",
+      "steps": {
+        "original_publication_selection": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "full_text_access": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "transfer_decision": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-SR02",
+      "kind": "bibliography",
+      "label": "Past Automation and Future AI: How Weak Links Tame the Growth Explosion",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "BENCH-001/G1/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_publication_selection",
+      "steps": {
+        "original_publication_selection": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "full_text_access": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "transfer_decision": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-SR03",
+      "kind": "bibliography",
+      "label": "AI and Jobs: the role of demand",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "BENCH-001/G1/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_publication_selection",
+      "steps": {
+        "original_publication_selection": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "full_text_access": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "transfer_decision": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-SR04",
+      "kind": "bibliography",
+      "label": "GDP-B: Accounting for the Value of New and Free Goods in the Digital Economy",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "BENCH-001/G1/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_publication_selection",
+      "steps": {
+        "original_publication_selection": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "full_text_access": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "transfer_decision": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-SR05",
+      "kind": "bibliography",
+      "label": "Global Economic and Financial Implications of Artificial Intelligence: Lessons from a Scenario Planning Exercise",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "BENCH-001/G1/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "original_publication_selection",
+      "steps": {
+        "original_publication_selection": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "full_text_access": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "scientific_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "transfer_decision": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-SR06",
+      "kind": "data",
+      "label": "Trade in Employment (TiM) de l'OCDE",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "BENCH-001/G1/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "dataset_identification",
+      "steps": {
+        "dataset_identification": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "access_acquisition": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "rights_qualification": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "quality_qualification": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "admission": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-AX01",
+      "kind": "axis",
+      "label": "Couplage productivité, demande, saturation, emploi et revenus.",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "coverage_review",
+      "steps": {
+        "coverage_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "dependencies": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "qualification_review": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-AX02",
+      "kind": "axis",
+      "label": "Confrontation aux modèles économiques récents de la BRI, du NBER et du FMI.",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "coverage_review",
+      "steps": {
+        "coverage_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "dependencies": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "qualification_review": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-AX03",
+      "kind": "axis",
+      "label": "Qualification empirique des paramètres et des indicateurs.",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "coverage_review",
+      "steps": {
+        "coverage_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "dependencies": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "qualification_review": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-AX04",
+      "kind": "axis",
+      "label": "Automatisation récursive et vitesse de création/destruction des tâches.",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P0",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "coverage_review",
+      "steps": {
+        "coverage_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "dependencies": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "qualification_review": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-AX05",
+      "kind": "axis",
+      "label": "Décommercialisation, production domestique et valeur non marchande.",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "coverage_review",
+      "steps": {
+        "coverage_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "dependencies": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "qualification_review": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-AX06",
+      "kind": "axis",
+      "label": "Boucles d'innovation, surinvestissement et obsolescence du capital.",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "coverage_review",
+      "steps": {
+        "coverage_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "dependencies": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "qualification_review": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-AX07",
+      "kind": "axis",
+      "label": "Déflation, dette, rigidités nominales et économie ouverte.",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P1",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "coverage_review",
+      "steps": {
+        "coverage_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "dependencies": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "qualification_review": {
+          "status": "PENDING",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "GAP02-AX08",
+      "kind": "axis",
+      "label": "Temps libéré, longévité, évolution des préférences et institutions post-travail.",
+      "axes": [
+        "GAP-002"
+      ],
+      "priority": "P2",
+      "target_stages": [
+        "G2/G3/G4/G5"
+      ],
+      "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
+      "status": "OPEN",
+      "next_action": "coverage_review",
+      "steps": {
+        "coverage_review": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "dependencies": {
+          "status": "PENDING",
+          "evidence": []
+        },
+        "qualification_review": {
           "status": "PENDING",
           "evidence": []
         }

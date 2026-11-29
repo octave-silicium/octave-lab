@@ -91,3 +91,7 @@ Prototype privé OCTAVE_LAB_V3b_interne.zip remis dans le chat et enregistré da
 
 ## Complément stratégique du 28/11/2026
 [OPERATING-001](OPERATING-001.md) et [STRATEGY-001](STRATEGY-001.md) intègrent le cycle investigation → résultats autorisés → réseau primaire → valeur professionnelle → capitalisation. [NETWORK-001](NETWORK-001.md) N0 et [COMMERCIAL-001](COMMERCIAL-001.md) B0 préparatoires en parallèle, sans déplacer V3e, promouvoir E-G5/E-G6, ni autoriser collecte réelle ou publication avant gates. Préserver intégralement ARCH-002, RESULT, PROSPECT, UX, BENCH, POSTLAB et limites. Pas d'abonnement, portail, nouvelle architecture ou automatisation avant besoin et preuve ; garder backlog motivé. Aucun résultat commercial ou scientifique nouveau.
+
+
+## POSTLAB-GAP-002 — Audit complémentaire validé (29/11/2026)
+[Décision exhaustive](POSTLAB-GAP-002.md), [registre des 86 ajouts](../governance/postlab_gap_002_v1.json), [suivi unifié](../governance/postlab_followup_v1.json) : 383 lignes, 297 historiques conservées. 54 approfondissements, 12 indicateurs, 6 boucles, 5 publications, 1 source de données, 8 chantiers. Contrats, rattachements, données, revue et réfutation à qualifier au fil des jalons ; premier calcul conditionnel SH08 et tests ajoutés. Aucun gate promu, aucune publication autorisée. V3e prioritaire, N0/B0 selon matérialité ; [reçu](../audits/postlab_milestones/POSTLAB-GAP-002.json).

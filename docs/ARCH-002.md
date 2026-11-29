@@ -162,3 +162,7 @@ Les travaux R01/R03 autorisent des mécanismes concurrents, pas le postulat de c
 
 ## Raccord organisationnel du 28/11/2026
 [STRATEGY-001](STRATEGY-001.md) et [OPERATING-001](OPERATING-001.md) : DATA/NETWORK/CORE/OBSERVATORY/INTELLIGENCE/SILICIUM sont fonctions d'exploitation, non couches ou moteurs supplémentaires. Le périmètre initial France ne supprime aucune exigence, référence internationale ni dépendance qualifiée. NETWORK fournit des observations et assertions typées, pas des effets causaux par défaut ; [DATA-ACQUISITION-001](DATA-ACQUISITION-001.md) précise les droits et admissions. Six moteurs, neuf couches, registres, interfaces, gates et règles de preuve inchangés.
+
+
+## POSTLAB-GAP-002 — Audit complémentaire validé (29/11/2026)
+[Décision exhaustive](POSTLAB-GAP-002.md), [registre des 86 ajouts](../governance/postlab_gap_002_v1.json), [suivi unifié](../governance/postlab_followup_v1.json) : 383 lignes, 297 historiques conservées. 54 approfondissements, 12 indicateurs, 6 boucles, 5 publications, 1 source de données, 8 chantiers. Contrats, rattachements, données, revue et réfutation à qualifier au fil des jalons ; premier calcul conditionnel SH08 et tests ajoutés. Aucun gate promu, aucune publication autorisée. V3e prioritaire, N0/B0 selon matérialité ; [reçu](../audits/postlab_milestones/POSTLAB-GAP-002.json).

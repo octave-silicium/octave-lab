@@ -8,7 +8,11 @@ class TestPostlabGovernance(unittest.TestCase):
         self.detail=read(ROOT/DETAIL)
         self.ledger=read(ROOT/LEDGER)
     def test_inventory(self):
-        self.assertEqual(validate(self.main,self.detail,self.ledger)["items"],297)
+        self.assertEqual(validate(self.main,self.detail,self.ledger)["items"],383)
+    def test_gap_omission(self):
+        self.ledger['entries']=[e for e in self.ledger['entries'] if e['id']!='GAP02-PH01']
+        with self.assertRaisesRegex(ValueError,'MISSING_OR_UNKNOWN'):
+            validate(self.main,self.detail,self.ledger)
     def test_missing(self):
         self.ledger["entries"].pop()
         with self.assertRaisesRegex(ValueError,"MISSING_OR_UNKNOWN"):
@@ -23,7 +27,7 @@ class TestPostlabGovernance(unittest.TestCase):
             validate(self.main,self.detail,self.ledger)
     def test_unreviewed_template(self):
         r=template(self.ledger,"V3e")
-        self.assertEqual(len(r["dispositions"]),297)
+        self.assertEqual(len(r["dispositions"]),383)
         with self.assertRaises(ValueError):
             validate_receipt(self.ledger,r)
     def test_receipt_complete_and_missing(self):
@@ -31,7 +35,7 @@ class TestPostlabGovernance(unittest.TestCase):
         r.update(status="REVIEWED",date="fixture",reviewer="fixture",scope="fixture",baseline_commit="fixture",next_milestone="fixture")
         for d in r["dispositions"]:
             d.update(status="OUT_OF_SCOPE",reason="synthetic test only",next_action="review at next scope")
-        self.assertEqual(validate_receipt(self.ledger,r)["dispositions"],297)
+        self.assertEqual(validate_receipt(self.ledger,r)["dispositions"],383)
         r["dispositions"].pop()
         with self.assertRaisesRegex(ValueError,"RECEIPT_COVERAGE"):
             validate_receipt(self.ledger,r)

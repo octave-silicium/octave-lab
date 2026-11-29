@@ -8,3 +8,7 @@ Avant toute reprise, lire également docs/OPERATING-001.md et les références S
 
 ## Complément collaboratif 28/11/2026
 Lire NETWORK-001 v1.1 et KPI-001 avant tout travail participatif. Réciprocité mesurable, restitutions légères, N0 avant collecte, N1 avant extension ; identifiants N0–N5 historiques stables, V3e prioritaire. Pas de calcul distribué, classement au volume, forum ni portail prématuré ; pas d'identité/donnée réelle dans dépôt public. L'absence de changement est une observation contextualisée et non un manque. Aucune densité de signalements assimilée à représentativité. Contrôle juridique concurrence/secret/confidentialité avant benchmarking interentreprises. Aucun gate scientifique ou commercial promu par formalisation.
+
+
+## POSTLAB-GAP-002 — complément obligatoire du 29/11/2026
+Lire docs/POSTLAB-GAP-002.md et governance/postlab_gap_002_v1.json en plus du suivi POSTLAB unifié (383 entrées, 297 historiques préservées). Avant/après chaque jalon : réconcilier tous les ajouts, rattachements M/SH/AC/LIM/POSTLAB, preuves, droits, formalisation, données, calibration, validation et réfutation; reçu exhaustif et reports motivés. Aucun nouveau moteur, aucun gate, V3e et PRODUCT-FIRST inchangés. Aucun DONE sans preuve. Les indicateurs restent candidats.
