@@ -1,0 +1,94 @@
+{
+  "id": "SEC-001-B",
+  "date": "2026-11-26",
+  "baseline_commit": "b3b6cdfbed02866fce73fb0d207926e222a6c869",
+  "publication_authorized": false,
+  "review_status": "RECONCILED_WITH_EXISTING_COLLECTIONS_UNCHANGED",
+  "flows": [
+    {
+      "workflow": "audit-lot2.yml",
+      "outputs": [
+        "audits/latest_lot2.json"
+      ],
+      "risk": "DPAE/Insee source and structural previews; manifest and failure-path review required",
+      "decision": "MIGRATION_CANDIDATE_RETAINED_NOT_ACTIVATED",
+      "activation": "DO_NOT_MERGE_BEFORE_REPLACEMENT_OR_EXPLICIT_OWNER_APPROVED_PAUSE",
+      "previous_workflow_ref": "b3b6cdfbed02866fce73fb0d207926e222a6c869",
+      "historical_candidate_decision": "QUARANTINE_CANDIDATE_STAGED",
+      "current_workflow_ref": "17d248610dc7fa1ed23ea97fcad29aaa0f5ae5fc"
+    },
+    {
+      "workflow": "audit-multisource.yml",
+      "outputs": [
+        "audits/latest_multisource.json",
+        "snapshots/dares-ft-monthly/"
+      ],
+      "risk": "Mixed source profiles and Dares originals; separate metadata from admitted raw source",
+      "decision": "MIGRATION_CANDIDATE_RETAINED_NOT_ACTIVATED",
+      "activation": "DO_NOT_MERGE_BEFORE_REPLACEMENT_OR_EXPLICIT_OWNER_APPROVED_PAUSE",
+      "previous_workflow_ref": "b3b6cdfbed02866fce73fb0d207926e222a6c869",
+      "historical_candidate_decision": "QUARANTINE_CANDIDATE_STAGED",
+      "current_workflow_ref": "17d248610dc7fa1ed23ea97fcad29aaa0f5ae5fc"
+    },
+    {
+      "workflow": "audit-semantics.yml",
+      "outputs": [
+        "audits/latest_lot3.json"
+      ],
+      "risk": "DPAE vintage diagnostics and MMO discovery; review fields and failure path",
+      "decision": "MIGRATION_CANDIDATE_RETAINED_NOT_ACTIVATED",
+      "activation": "DO_NOT_MERGE_BEFORE_REPLACEMENT_OR_EXPLICIT_OWNER_APPROVED_PAUSE",
+      "previous_workflow_ref": "b3b6cdfbed02866fce73fb0d207926e222a6c869",
+      "historical_candidate_decision": "QUARANTINE_CANDIDATE_STAGED",
+      "current_workflow_ref": "17d248610dc7fa1ed23ea97fcad29aaa0f5ae5fc"
+    },
+    {
+      "workflow": "collect-insee.yml",
+      "outputs": [
+        "data/curated/insee_employment_manifest.json",
+        "data/curated/insee_employment_sector_quarterly.csv",
+        "snapshots/insee-sector/"
+      ],
+      "risk": "Commit step always runs; validate exact current files and scoped rights before export",
+      "decision": "MIGRATION_CANDIDATE_RETAINED_NOT_ACTIVATED",
+      "activation": "DO_NOT_MERGE_BEFORE_REPLACEMENT_OR_EXPLICIT_OWNER_APPROVED_PAUSE",
+      "previous_workflow_ref": "b3b6cdfbed02866fce73fb0d207926e222a6c869",
+      "historical_candidate_decision": "QUARANTINE_CANDIDATE_STAGED",
+      "current_workflow_ref": "17d248610dc7fa1ed23ea97fcad29aaa0f5ae5fc"
+    },
+    {
+      "workflow": "collect-public-sector.yml",
+      "outputs": [
+        "archive/raw/",
+        "outputs/live/",
+        "snapshots/indeed-fr/"
+      ],
+      "risk": "Broad upload and direct main write; two approved source identifiers only",
+      "decision": "MIGRATION_CANDIDATE_RETAINED_NOT_ACTIVATED",
+      "activation": "OWNER_REVIEW_AND_PERSISTENT_ARCHIVE_MIGRATION_REQUIRED",
+      "historical_candidate_decision": "READ_ONLY_CANDIDATE_STAGED",
+      "current_workflow_ref": "17d248610dc7fa1ed23ea97fcad29aaa0f5ae5fc"
+    },
+    {
+      "workflow": "pilot-ict.yml",
+      "outputs": [
+        "research/PILOT-001/"
+      ],
+      "risk": "Derived report and manifest include observed values; pipeline prints selected values; rights/route review before new public execution",
+      "decision": "MIGRATION_CANDIDATE_RETAINED_NOT_ACTIVATED",
+      "activation": "DO_NOT_MERGE_BEFORE_REPLACEMENT_OR_EXPLICIT_OWNER_APPROVED_PAUSE",
+      "previous_workflow_ref": "b3b6cdfbed02866fce73fb0d207926e222a6c869",
+      "historical_candidate_decision": "QUARANTINE_CANDIDATE_STAGED",
+      "current_workflow_ref": "17d248610dc7fa1ed23ea97fcad29aaa0f5ae5fc"
+    }
+  ],
+  "limitations": [
+    "Quarantine candidates intentionally block five live acquisitions; main remains intact. Not a continuity-preserving migration.",
+    "Actual source and product rights, artifact content, logs and effective permissions remain pending.",
+    "No public data publication authorized by this register.",
+    "On the reconciliation branch, all six current workflow definitions are identical to the main baseline. Candidate definitions and tests remain in historical qualification branch; no production change or security qualification."
+  ],
+  "version": "1.1",
+  "reconciliation_baseline": "17d248610dc7fa1ed23ea97fcad29aaa0f5ae5fc",
+  "candidate_ref": "bb643a0134749a38f78cc0b3feb9dd3b7535e51a"
+}

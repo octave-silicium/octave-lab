@@ -166,3 +166,7 @@ Les travaux R01/R03 autorisent des mécanismes concurrents, pas le postulat de c
 
 ## POSTLAB-GAP-002 — Audit complémentaire validé (29/11/2026)
 [Décision exhaustive](POSTLAB-GAP-002.md), [registre des 86 ajouts](../governance/postlab_gap_002_v1.json), [suivi unifié](../governance/postlab_followup_v1.json) : 383 lignes, 297 historiques conservées. 54 approfondissements, 12 indicateurs, 6 boucles, 5 publications, 1 source de données, 8 chantiers. Contrats, rattachements, données, revue et réfutation à qualifier au fil des jalons ; premier calcul conditionnel SH08 et tests ajoutés. Aucun gate promu, aucune publication autorisée. V3e prioritaire, N0/B0 selon matérialité ; [reçu](../audits/postlab_milestones/POSTLAB-GAP-002.json).
+
+
+## Engineering assurance — 26 November 2026
+[Engineering assurance and controlled evolution](ENGINEERING-ASSURANCE-001.md) adds public technical requirements for audit, security, QA, controlled change and reproducibility. The existing requirements and gates remain in force; no publication or empirical qualification is promoted. Continue the existing PRODUCT-FIRST path with the applicable controls.

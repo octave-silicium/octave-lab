@@ -12,3 +12,7 @@ Lire NETWORK-001 v1.1 et KPI-001 avant tout travail participatif. Réciprocité 
 
 ## POSTLAB-GAP-002 — complément obligatoire du 29/11/2026
 Lire docs/POSTLAB-GAP-002.md et governance/postlab_gap_002_v1.json en plus du suivi POSTLAB unifié (383 entrées, 297 historiques préservées). Avant/après chaque jalon : réconcilier tous les ajouts, rattachements M/SH/AC/LIM/POSTLAB, preuves, droits, formalisation, données, calibration, validation et réfutation; reçu exhaustif et reports motivés. Aucun nouveau moteur, aucun gate, V3e et PRODUCT-FIRST inchangés. Aucun DONE sans preuve. Les indicateurs restent candidats.
+
+
+## EVOLUTION-001 — Contrôle incrémental obligatoire
+Avant reprise, comparer les SHA, PR, registres, contrats et reçus avec le dernier état effectivement examiné ; consulter les décisions privées autorisées via le référentiel maître sans copier leur contenu ici. Examiner les différences et dépendances matérielles, conserver les décisions remplacées et distinguer validation de décision, code, test, preuve scientifique et autorisation. Ne pas avancer de curseur si l'accès ou la lecture échoue. Respecter FINOPS et POSTLAB, conserver une ROADMAP unique. Voir docs/EVOLUTION-001.md. Les six workflows de collecte historiques sont maintenus jusqu'à migration qualifiée ; ne pas fusionner les holds historiques sans remplacement ou pause explicitement approuvée.

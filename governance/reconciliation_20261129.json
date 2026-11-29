@@ -1,0 +1,211 @@
+{
+  "id": "RECONCILIATION-20261129",
+  "date": "2026-11-29",
+  "main_baseline": "17d248610dc7fa1ed23ea97fcad29aaa0f5ae5fc",
+  "qualification_baseline": "bb643a0134749a38f78cc0b3feb9dd3b7535e51a",
+  "common_base": "e4f307e1edb6e190dfb097b6bcd602ffa2ce8f94",
+  "imported_exact_blobs": [
+    {
+      "path": "README.md",
+      "sha": "8c2e436790b8ec48d3dc4c8e86a89f8deac54734"
+    },
+    {
+      "path": "audits/audit_master_lot_a_verified.json",
+      "sha": "730844902c2477cccec3505909bd0bfe39be75f6"
+    },
+    {
+      "path": "audits/audit_master_lot_b1_verified.json",
+      "sha": "49726ab247c613c3dc13d1e94db40df0fa143273"
+    },
+    {
+      "path": "audits/audit_master_lot_b2_verified.json",
+      "sha": "c550c7462e1338b2a958c743e9dcea094ee4ef84"
+    },
+    {
+      "path": "audits/audit_master_lot_b3_verified.json",
+      "sha": "0f114e0144a11814721530444bf8b94fd568d2c0"
+    },
+    {
+      "path": "audits/audit_master_lot_c1_verified.json",
+      "sha": "a1b3714b5c61363b7ccde421ce3b005eab89f4d4"
+    },
+    {
+      "path": "audits/sec_001_a_verified.json",
+      "sha": "9fa5e41ae6a5e92152341b89a35c905543832b22"
+    },
+    {
+      "path": "audits/sec_001_b1_verified.json",
+      "sha": "8522c39d080f10e1a9df36666c27c4c44f937c20"
+    },
+    {
+      "path": "audits/sec_001_b2_verified.json",
+      "sha": "d8d9a53f1da6f22b055a2a8d3f701c55a30a9e73"
+    },
+    {
+      "path": "audits/sec_001_b3_verified.json",
+      "sha": "d85285afefdaa4d0ec0a0a3fad49186e01877000"
+    },
+    {
+      "path": "docs/AUDIT-MASTER-001.md",
+      "sha": "df51cebdc15749921982d6dcc8f45cbf6eca5735"
+    },
+    {
+      "path": "docs/ENGINEERING-ASSURANCE-001.md",
+      "sha": "614657565d7dad950cc90208b1f19d3a3b7125a6"
+    },
+    {
+      "path": "docs/LIMITATIONS-001.md",
+      "sha": "14843d7c59f03f0b4a28e03d0f154368e77b085d"
+    },
+    {
+      "path": "docs/SEC-001.md",
+      "sha": "d4c3bbd05d89f5b64cc3eb8d7df5ba31d61ba99d"
+    },
+    {
+      "path": "governance/audit_master_b2_review_v1.json",
+      "sha": "157960ed6fbd500d4b68e02993e7f56aad176a83"
+    },
+    {
+      "path": "governance/audit_master_b3_review_v1.json",
+      "sha": "02cdcc018cc92776c3496df937a5100f72956d8b"
+    },
+    {
+      "path": "governance/engineering_assurance_v1.json",
+      "sha": "9881c6bf5ebf9d55dee14c16c29ecdcdadf130f7"
+    },
+    {
+      "path": "tests/test_engineering_assurance.py",
+      "sha": "d71e5b8d75dc4ccea558e383c9c0a92f58010025"
+    },
+    {
+      "path": "tests/test_indeed_archive_promotion.py",
+      "sha": "d8a775bf80e5a4cd5f782ebfed0667e85b51c026"
+    },
+    {
+      "path": "tests/test_indeed_public_bundle.py",
+      "sha": "d23d476228e8f4307219791d3a120515ded658e3"
+    },
+    {
+      "path": "tests/test_limitation_triage.py",
+      "sha": "a057cd9e09d65f24ff92607dffbea31cf25ee4b8"
+    },
+    {
+      "path": "tests/test_outbound_ci_inventory.py",
+      "sha": "bf2b1f3e04a37556f4567198eb13d2111d0b63fb"
+    },
+    {
+      "path": "tests/test_repository_inventory.py",
+      "sha": "04a53fd774ccf35c0932e28629a42591781debc5"
+    },
+    {
+      "path": "tests/test_requirements_matrix.py",
+      "sha": "3ceb3d2c00b35242258034451226e190c682f519"
+    },
+    {
+      "path": "tests/test_security_triage.py",
+      "sha": "03605406ea68afe4d5c3be18eff31ab2daa9a53f"
+    },
+    {
+      "path": "tests/test_validate_b2_review.py",
+      "sha": "9bcfe0b9247a2a4a44cbb381336e07926992dda2"
+    },
+    {
+      "path": "tests/test_validate_b3_review.py",
+      "sha": "aa8608cc506724b8358a9806c1221ab5593946d5"
+    },
+    {
+      "path": "tools/indeed_archive_promotion.py",
+      "sha": "36a2acafce533a85f43df9fbb5e3e3234c1b0aef"
+    },
+    {
+      "path": "tools/indeed_public_bundle.py",
+      "sha": "a9d6adcedb5d9b136d27041b7045315643c7295c"
+    },
+    {
+      "path": "tools/limitation_triage.py",
+      "sha": "6424055a72e3f7eb1504a2de72a9e985c20310b3"
+    },
+    {
+      "path": "tools/outbound_ci_inventory.py",
+      "sha": "43facdb52d021348de4ccd96f6a96235c17e1f04"
+    },
+    {
+      "path": "tools/repository_inventory.py",
+      "sha": "1a6a138640748fb659cfdf6d38f62f8b18747c10"
+    },
+    {
+      "path": "tools/requirements_matrix.py",
+      "sha": "375e2945743bdd4d0d282e584845d56e7cb8f3a9"
+    },
+    {
+      "path": "tools/security_triage.py",
+      "sha": "cec1dbbdc7777c6c82cd8cfe8bf13d44972e03ef"
+    },
+    {
+      "path": "tools/validate_b2_review.py",
+      "sha": "a7bba058f9e8c708ec6256c8bd045746b3484f6b"
+    },
+    {
+      "path": "tools/validate_b3_review.py",
+      "sha": "7f659de56a7c36de3a0d23e8ac8c421ad00548f6"
+    }
+  ],
+  "modified_paths": [
+    "docs/ARCH-002.md",
+    "docs/PRODUCT-FIRST-001.md",
+    "docs/ROADMAP.md",
+    "AGENTS.md",
+    "docs/EVOLUTION-001.md",
+    "governance/security_write_routes_v1.json",
+    "audits/postlab_milestones/RECONCILIATION-20261129.json",
+    ".github/workflows/limitations-audit.yml"
+  ],
+  "deferred_paths": [
+    {
+      "path": ".github/workflows/audit-lot2.yml",
+      "qualification_sha": "57a312054a6f6665d3e520490270ddef51b3e670",
+      "main_sha": "85e7ac7609224dfdd74e7deb2359dfd14ebd319f",
+      "reason": "Candidate not safe to activate; preserved in qualification ancestry"
+    },
+    {
+      "path": ".github/workflows/audit-multisource.yml",
+      "qualification_sha": "1477ab14f9b357ba06ae2551a602c9b33b03a190",
+      "main_sha": "e9efa1749492b9499d8d03f22fadeda668aaf28d",
+      "reason": "Candidate not safe to activate; preserved in qualification ancestry"
+    },
+    {
+      "path": ".github/workflows/audit-semantics.yml",
+      "qualification_sha": "d758ad71108e0b7a7352207e1f7bc2e81450ff84",
+      "main_sha": "924f955731fd18bae9fabbca7fa095385894e14e",
+      "reason": "Candidate not safe to activate; preserved in qualification ancestry"
+    },
+    {
+      "path": ".github/workflows/collect-insee.yml",
+      "qualification_sha": "ddbcf4df2405821dc2e0399e4f5c48427c89b8e2",
+      "main_sha": "1129b3ad4699be446268ac1210c48eaafc71dcde",
+      "reason": "Candidate not safe to activate; preserved in qualification ancestry"
+    },
+    {
+      "path": ".github/workflows/collect-public-sector.yml",
+      "qualification_sha": "0867852c09755aeec71df5f4aef48fd0a23cb448",
+      "main_sha": "8cb8b6f0819a0ac904de06ec50c81304ecf9c341",
+      "reason": "Candidate not safe to activate; preserved in qualification ancestry"
+    },
+    {
+      "path": ".github/workflows/pilot-ict.yml",
+      "qualification_sha": "556537afba325acbceaaf3cfc680aabb91ec3afa",
+      "main_sha": "8ab8e7df36b23323e9d5ad524bf5ba3c779b6538",
+      "reason": "Candidate not safe to activate; preserved in qualification ancestry"
+    },
+    {
+      "path": "tests/test_security_route_holds.py",
+      "qualification_sha": "84b427ecbe0106f0dca6fa76a82178890ee3573c",
+      "main_sha": null,
+      "reason": "Candidate not safe to activate; preserved in qualification ancestry"
+    }
+  ],
+  "postlab_entries_preserved": 383,
+  "publication_authorized": false,
+  "scientific_qualification_promoted": false,
+  "verification": "PRE_MANIFEST_TREE_VERIFIED_CI_PENDING"
+}
