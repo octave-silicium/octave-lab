@@ -23,3 +23,7 @@ Read the new lossless-decision continuity section of docs/EVOLUTION-001.md at ev
 
 ## Primary-source retrieval and approved research continuity (30/11/2026)
 Apply the mandatory primary-source rule in EVOLUTION-001: request an indispensable missing original from the owner before dependent analysis; preserve blocker and scope, never silently substitute or claim full review. The validated Falk/Tsoukalas v4 research requirements map to existing ARCH-002/POSTLAB-GAP-002; read the authorized private DD trace and archive before relevant G4/G5 work. No new engine, premature rollout, gate or scientific closure; QA/C2/V3e remains critical path.
+
+
+## KNOWLEDGE VAULT — reference continuity (30/11/2026)
+Before each material scientific research or development task, consult the authorized private master reference index and relevant originals through EVOLUTION-001. Update it with exact version, rights, provenance, scope, canonical IDs, source locators, review, test evidence, limitations and next action, including contradictory work and Markdown analysis. Do not equate references with archived originals or scientific approval; request indispensable missing originals from the owner. Never copy private archive identifiers/content to public GitHub. Retain existing POSTLAB/DATA/BENCH registers and priorities; no new gate or parallel scientific ledger.

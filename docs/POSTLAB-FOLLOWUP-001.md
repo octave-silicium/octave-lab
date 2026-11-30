@@ -41,3 +41,7 @@ The missing-source rule in EVOLUTION-001 is mandatory: request indispensable ori
 
 ## 30/11/2026 — Reference formalization evidence (AI Layoff Trap)
 Existing [ledger](../governance/postlab_followup_v1.json) retains all 383 IDs/labels/step sets. Seven rows move OPEN to IN_PROGRESS only, primary-source review and formalization evidence attached; no step DONE. [Receipt](../audits/postlab_milestones/AI-LAYOFF-TRAP-REFERENCE-20261130.json) covers all rows. Keep original-reference and empirical obligations open; targeted local tests do not establish production or empirical validation. The 20 refinements have individual contract/limit/next-action trace in POSTLAB-GAP-002. No added gate or reprioritization.
+
+
+## 30/11/2026 — Reference materials continuity
+Use the authorized private KNOWLEDGE VAULT index as a discovery/storage layer for original publications, annexes, data documentation, replication code, reviews and contrary evidence. Retain canonical POSTLAB IDs/steps and DATA-002 admission separately; index links are not proof of access, review, implementation or validation. For each material scientific step, point to the exact original version, locator, rights and evidence, and update the index with the approved review and reproducibility artifacts. Missing indispensable originals must be requested from the owner; retain unresolved cases, review triggers and next action. Historical backfill is incremental, not a completion claim. No new gate or ledger.
