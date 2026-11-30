@@ -3010,20 +3010,47 @@
         "G3.4/G4/G5"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "next_action": "original_references",
       "steps": {
         "original_references": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "Full primary v4 selected and read; further relevant originals and adverse evidence remain open.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "scientific_review": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "P1/P6/P7/P8: symmetric fragmentation and output-share competition, restricted case only; no estimated market power. Conditional theory, no empirical validation.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "formalization": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "pipeline/economic_automation_reference.py",
+              "criterion": "P1/P6/P7/P8: symmetric fragmentation and output-share competition, restricted case only; no estimated market power.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            },
+            {
+              "ref": "tests/test_economic_automation_reference.py",
+              "criterion": "16 targeted local tests passed, including 192 scenario combinations; exact code/test blobs checked. Full integration and generalization pending.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "empirical_test": {
           "status": "PENDING",
@@ -3651,20 +3678,47 @@
         "G4/G5"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "next_action": "original_references",
       "steps": {
         "original_references": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "Full primary v4 selected and read; further relevant originals and adverse evidence remain open.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "scientific_review": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "P1/P2: conditional displaced-worker nominal income and replacement share, not headcount or disposable income. Conditional theory, no empirical validation.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "formalization": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "pipeline/economic_automation_reference.py",
+              "criterion": "P1/P2: conditional displaced-worker nominal income and replacement share, not headcount or disposable income.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            },
+            {
+              "ref": "tests/test_economic_automation_reference.py",
+              "criterion": "16 targeted local tests passed, including 192 scenario combinations; exact code/test blobs checked. Full integration and generalization pending.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "empirical_test": {
           "status": "PENDING",
@@ -3688,20 +3742,47 @@
         "G4/G5"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "next_action": "original_references",
       "steps": {
         "original_references": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "Full primary v4 selected and read; further relevant originals and adverse evidence remain open.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "scientific_review": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "P1/P3: exogenous sector spending share and conditional recycling; no estimated MPC. Conditional theory, no empirical validation.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "formalization": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "pipeline/economic_automation_reference.py",
+              "criterion": "P1/P3: exogenous sector spending share and conditional recycling; no estimated MPC.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            },
+            {
+              "ref": "tests/test_economic_automation_reference.py",
+              "criterion": "16 targeted local tests passed, including 192 scenario combinations; exact code/test blobs checked. Full integration and generalization pending.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "empirical_test": {
           "status": "PENDING",
@@ -3762,20 +3843,47 @@
         "G4/G5"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "next_action": "original_references",
       "steps": {
         "original_references": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "Full primary v4 selected and read; further relevant originals and adverse evidence remain open.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "scientific_review": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "P3–P5/P10: sharing, coalition, corrective margin and separate capital-recycling comparisons; no fiscal recommendation. Conditional theory, no empirical validation.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "formalization": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "pipeline/economic_automation_reference.py",
+              "criterion": "P3–P5/P10: sharing, coalition, corrective margin and separate capital-recycling comparisons; no fiscal recommendation.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            },
+            {
+              "ref": "tests/test_economic_automation_reference.py",
+              "criterion": "16 targeted local tests passed, including 192 scenario combinations; exact code/test blobs checked. Full integration and generalization pending.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "empirical_test": {
           "status": "PENDING",
@@ -11626,20 +11734,47 @@
         "G2/G3/G4/G5"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "next_action": "original_references",
       "steps": {
         "original_references": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "Full primary v4 selected and read; further relevant originals and adverse evidence remain open.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "scientific_review": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "P1/P6/P7/P8: individual versus coordinated automation, productivity race and entry in restricted regimes. Conditional theory, no empirical validation.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "formalization": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "pipeline/economic_automation_reference.py",
+              "criterion": "P1/P6/P7/P8: individual versus coordinated automation, productivity race and entry in restricted regimes.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            },
+            {
+              "ref": "tests/test_economic_automation_reference.py",
+              "criterion": "16 targeted local tests passed, including 192 scenario combinations; exact code/test blobs checked. Full integration and generalization pending.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "empirical_test": {
           "status": "PENDING",
@@ -11663,20 +11798,47 @@
         "G2/G3/G4/G5"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "next_action": "original_references",
       "steps": {
         "original_references": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "Full primary v4 selected and read; further relevant originals and adverse evidence remain open.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "scientific_review": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "P1/P2 and corollary 1: aggregate nominal profit gap, frictionless prisoner's dilemma and saturation versus marginal wedge. Conditional theory, no empirical validation.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "formalization": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "pipeline/economic_automation_reference.py",
+              "criterion": "P1/P2 and corollary 1: aggregate nominal profit gap, frictionless prisoner's dilemma and saturation versus marginal wedge.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            },
+            {
+              "ref": "tests/test_economic_automation_reference.py",
+              "criterion": "16 targeted local tests passed, including 192 scenario combinations; exact code/test blobs checked. Full integration and generalization pending.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "empirical_test": {
           "status": "PENDING",
@@ -12218,20 +12380,47 @@
         "G2/G3/G4/G5"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "next_action": "original_references",
       "steps": {
         "original_references": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "Full primary v4 selected and read; further relevant originals and adverse evidence remain open.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "scientific_review": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "P1 and corollary 2: static sector demand loss and sign reversal; no dynamic spiral claimed. Conditional theory, no empirical validation.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "formalization": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "pipeline/economic_automation_reference.py",
+              "criterion": "P1 and corollary 2: static sector demand loss and sign reversal; no dynamic spiral claimed.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            },
+            {
+              "ref": "tests/test_economic_automation_reference.py",
+              "criterion": "16 targeted local tests passed, including 192 scenario combinations; exact code/test blobs checked. Full integration and generalization pending.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "empirical_test": {
           "status": "PENDING",

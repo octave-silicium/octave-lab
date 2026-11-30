@@ -37,3 +37,7 @@ Apply EVOLUTION-001 source and coverage requirements to each newly validated sci
 
 ## 30/11/2026 — Primary-source and competitive externality review
 The missing-source rule in EVOLUTION-001 is mandatory: request indispensable originals from the owner before dependent review, record BLOCKED scope and concrete next action. Falk & Tsoukalas v4 full text reviewed and selected reference calculations reproduced at scoped theoretical level; requirements in ARCH-002/POSTLAB-GAP-002, detailed source/trace privately preserved. Do not equate paper reproduction with scientific validation of existing obligations. Reconcile relevant entries and references, implement only at material milestone, preserve negative/corner cases, data qualification, calibration, out-of-sample and rival hypotheses. No historical line removed or completed by mapping.
+
+
+## 30/11/2026 — Reference formalization evidence (AI Layoff Trap)
+Existing [ledger](../governance/postlab_followup_v1.json) retains all 383 IDs/labels/step sets. Seven rows move OPEN to IN_PROGRESS only, primary-source review and formalization evidence attached; no step DONE. [Receipt](../audits/postlab_milestones/AI-LAYOFF-TRAP-REFERENCE-20261130.json) covers all rows. Keep original-reference and empirical obligations open; targeted local tests do not establish production or empirical validation. The 20 refinements have individual contract/limit/next-action trace in POSTLAB-GAP-002. No added gate or reprioritization.
