@@ -249,3 +249,7 @@ Exigences validées de frontière technologique mondiale et accès utilisateur u
 
 ## 30/11/2026 — Source preservation and decision-to-proof continuity
 [EVOLUTION-001](EVOLUTION-001.md), [POSTLAB-FOLLOWUP-001](POSTLAB-FOLLOWUP-001.md) and [AGENTS.md](../AGENTS.md) now require explicit source completeness and per-requirement trace review on resumption, without a new roadmap, registry or gate. [Administrative continuity receipt](../audits/postlab_milestones/EVOLUTION-20261130-DOC.json) covers the documentary NETWORK/COMMERCIAL and L01 changes and preservation procedure; no scientific step advanced. Private archive completeness and candidate reconciliation remain open; current QA-001/C2/V3e sequence, SEC, N0/B0/B1 dependencies and all existing gates preserved.
+
+
+## 30/11/2026 — Competitive demand externality research transfer
+Validated theoretical research requirements from [The AI Layoff Trap v4](https://arxiv.org/abs/2603.20617v4) in [ARCH-002](ARCH-002.md) and [POSTLAB-GAP-002](POSTLAB-GAP-002.md); source retrieval rule in EVOLUTION-001/AGENTS/POSTLAB-FOLLOWUP. [Reviewed coverage receipt](../audits/postlab_milestones/AI-LAYOFF-TRAP-20261130.json) preserves 383 existing obligations and records documentary/scoped research evidence only. No scientific stage or release gate promoted. QA-001/C2/V3e remains the next critical path; reconcile and integrate reference models during material G4/G5 tranche with rights, empirical data, calibration and contrary regimes. Private source archive and commercial details not published.

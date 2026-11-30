@@ -19,3 +19,7 @@ Avant reprise, comparer les SHA, PR, registres, contrats et reçus avec le derni
 
 ## EVOLUTION-001 — Source preservation and coverage (30/11/2026)
 Read the new lossless-decision continuity section of docs/EVOLUTION-001.md at every resumed milestone and consult the authorized private source and DD trace sections. A summary is not a full transcript; missing original material remains explicitly open. Keep source/owner approval/canonical requirement/milestone/acceptance/evidence/limitation links and separate ARCHIVED, VALIDATED, INTEGRATED, IMPLEMENTED and VERIFIED. Inspect additions and deferrals, retain unresolved items with next action and trigger; no silent omission or blanket completion. Do not store private archives or their contents/links in public GitHub. POSTLAB-FOLLOWUP-001 and existing receipts remain canonical for scientific coverage, no parallel register/gate. Do not claim CI, empirical proof or automatic archive access without evidence.
+
+
+## Primary-source retrieval and approved research continuity (30/11/2026)
+Apply the mandatory primary-source rule in EVOLUTION-001: request an indispensable missing original from the owner before dependent analysis; preserve blocker and scope, never silently substitute or claim full review. The validated Falk/Tsoukalas v4 research requirements map to existing ARCH-002/POSTLAB-GAP-002; read the authorized private DD trace and archive before relevant G4/G5 work. No new engine, premature rollout, gate or scientific closure; QA/C2/V3e remains critical path.

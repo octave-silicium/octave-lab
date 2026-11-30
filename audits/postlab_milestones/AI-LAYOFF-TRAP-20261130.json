@@ -1,0 +1,2692 @@
+{
+  "id": "AI-LAYOFF-TRAP-20261130",
+  "status": "REVIEWED",
+  "date": "2026-11-30",
+  "reviewer": "Assistant — scoped primary-source review, documentary reconciliation; not independent empirical qualification",
+  "scope": "Falk & Tsoukalas v4, complete primary text read and private scoped numerical/algebraic reproduction. Twenty refinements mapped to existing requirements; no existing scientific step is marked DONE, no production or empirical claim; exact original transcript capture remains open.",
+  "baseline_commit": "6469d231317e18f3f2dbc1bce9f2efd085366d01",
+  "next_milestone": "QA-001/C2/V3e; material G4/G5 reconciliation, original reference review and model tests; existing gates unchanged",
+  "dispositions": [
+    {
+      "id": "A1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH01",
+      "status": "REVIEWED_OPEN",
+      "reason": "Mapped to v4 conditional research transfer in ARCH-002 and POSTLAB-GAP-002; reference calculations scoped, original reference reconciliation and empirical qualification still open.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH02",
+      "status": "REVIEWED_OPEN",
+      "reason": "Mapped to v4 conditional research transfer in ARCH-002 and POSTLAB-GAP-002; reference calculations scoped, original reference reconciliation and empirical qualification still open.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH03",
+      "status": "REVIEWED_OPEN",
+      "reason": "Mapped to v4 conditional research transfer in ARCH-002 and POSTLAB-GAP-002; reference calculations scoped, original reference reconciliation and empirical qualification still open.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH04",
+      "status": "REVIEWED_OPEN",
+      "reason": "Mapped to v4 conditional research transfer in ARCH-002 and POSTLAB-GAP-002; reference calculations scoped, original reference reconciliation and empirical qualification still open.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "PB01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB15",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB16",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB17",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB18",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB19",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB20",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB21",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB22",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB23",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB24",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB25",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "EX01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "A2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "A3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B4",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "D1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "D2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "HA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "S1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S4",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S5",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S6",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH09",
+      "status": "REVIEWED_OPEN",
+      "reason": "Mapped to v4 conditional research transfer in ARCH-002 and POSTLAB-GAP-002; reference calculations scoped, original reference reconciliation and empirical qualification still open.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH10",
+      "status": "REVIEWED_OPEN",
+      "reason": "Mapped to v4 conditional research transfer in ARCH-002 and POSTLAB-GAP-002; reference calculations scoped, original reference reconciliation and empirical qualification still open.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH15",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH16",
+      "status": "REVIEWED_OPEN",
+      "reason": "Mapped to v4 conditional research transfer in ARCH-002 and POSTLAB-GAP-002; reference calculations scoped, original reference reconciliation and empirical qualification still open.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH17",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH18",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH19",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH20",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH21",
+      "status": "REVIEWED_OPEN",
+      "reason": "Mapped to v4 conditional research transfer in ARCH-002 and POSTLAB-GAP-002; reference calculations scoped, original reference reconciliation and empirical qualification still open.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH22",
+      "status": "REVIEWED_OPEN",
+      "reason": "Mapped to v4 conditional research transfer in ARCH-002 and POSTLAB-GAP-002; reference calculations scoped, original reference reconciliation and empirical qualification still open.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH23",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH24",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH25",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH26",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH27",
+      "status": "REVIEWED_OPEN",
+      "reason": "Mapped to v4 conditional research transfer in ARCH-002 and POSTLAB-GAP-002; reference calculations scoped, original reference reconciliation and empirical qualification still open.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH28",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH29",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH30",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH31",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH32",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH33",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH34",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH35",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH36",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH37",
+      "status": "REVIEWED_OPEN",
+      "reason": "Mapped to v4 conditional research transfer in ARCH-002 and POSTLAB-GAP-002; reference calculations scoped, original reference reconciliation and empirical qualification still open.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH38",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH39",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH40",
+      "status": "REVIEWED_OPEN",
+      "reason": "Mapped to v4 conditional research transfer in ARCH-002 and POSTLAB-GAP-002; reference calculations scoped, original reference reconciliation and empirical qualification still open.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH41",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH42",
+      "status": "REVIEWED_OPEN",
+      "reason": "Mapped to v4 conditional research transfer in ARCH-002 and POSTLAB-GAP-002; reference calculations scoped, original reference reconciliation and empirical qualification still open.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH43",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH44",
+      "status": "REVIEWED_OPEN",
+      "reason": "Mapped to v4 conditional research transfer in ARCH-002 and POSTLAB-GAP-002; reference calculations scoped, original reference reconciliation and empirical qualification still open.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH45",
+      "status": "REVIEWED_OPEN",
+      "reason": "Mapped to v4 conditional research transfer in ARCH-002 and POSTLAB-GAP-002; reference calculations scoped, original reference reconciliation and empirical qualification still open.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH46",
+      "status": "REVIEWED_OPEN",
+      "reason": "Mapped to v4 conditional research transfer in ARCH-002 and POSTLAB-GAP-002; reference calculations scoped, original reference reconciliation and empirical qualification still open.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH47",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH48",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH49",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH50",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH51",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH52",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH53",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH54",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Existing obligation preserved; no change within this scoped research transfer.",
+      "next_action": "coverage_review",
+      "evidence": []
+    }
+  ]
+}
