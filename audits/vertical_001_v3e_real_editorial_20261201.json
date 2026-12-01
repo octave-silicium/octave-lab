@@ -1,0 +1,64 @@
+{
+  "id": "V3E-REAL-EDITORIAL-20261201",
+  "date": "2026-12-01",
+  "study": "VERTICAL-001",
+  "phase": "V3e",
+  "baseline_commit": "f6b5c9650e17f4bdab4179d112c6d6206a1f0ede",
+  "status": "SCOPED_PRIVATE_REAL_DATA_EDITORIAL_REVIEW",
+  "input_archive_sha256": "394a6a1be73bd6c20c02b7a8baaaf63fec718b364adb7c601c280dc29ecf384c",
+  "dossier_sha256": "152ea5dff43621becc6c228187026a71e2273ac342e51799817fd06fb3e7e7f7",
+  "archive_sha256": "89e15f2ba46f3b8dd32b977f25b68e3b96cc969458514e2b4918ae6f9be4b78e",
+  "archive_bytes": 34459,
+  "html_sha256": "484bccb1ce1f4cf7ef1e39d8e482279e099c4eff28dfd72256f3dcf416c8cf64",
+  "renderer_sha256": "259b23ed67eb78a2ae6aafa28917065951e641e4a431da2b65def0d654f60f3f",
+  "private_archive_readback_verified": true,
+  "zip_crc_passed": true,
+  "scope": {
+    "chapters": 6,
+    "source_catalog": 10,
+    "claims_preserved": 8,
+    "coverage_rows": 140,
+    "sections": 18,
+    "observed_data": true,
+    "fictional_scenarios_not_used_in_editorial_chapters": true,
+    "real_data_not_published": true
+  },
+  "tests": {
+    "local_passed": 8,
+    "local_total": 8,
+    "offline_renders_passed": 8,
+    "offline_renders_total": 8,
+    "widths": [
+      1440,
+      1280,
+      768,
+      390
+    ],
+    "schemes": [
+      "dark",
+      "light"
+    ],
+    "external_requests": 0,
+    "page_overflows": 0,
+    "initial_skip_focus": 8,
+    "details_keyboard_open_close": 8,
+    "manual_visual_selected": true
+  },
+  "checks": [
+    "Exact archive pin, canonical dossier digest and all eight rights blocks",
+    "National accounts exact growth/productivity identity",
+    "Urssaf component sum and headcount delta, DPAE native totals, missing latest headcount not imputed",
+    "Dares annual and quarterly separate; compensation share identity",
+    "Deterministic private renderer; release command always refuses"
+  ],
+  "publication_authorized": false,
+  "causal_identification": "NOT_IDENTIFIED",
+  "ux_gate_promoted": false,
+  "limits": [
+    "Editorial review, not live web service, new acquisition or raw source replay",
+    "C04 retained separately, no fictional substitution for observed investigation",
+    "No independent scientific/legal/security/design/user acceptance, complete browser HTTP E2E, manual accessibility or Web Vitals qualification",
+    "All existing claim publication blocks preserved; operator copy of private HTML not prevented",
+    "Not full architecture or deployed public product"
+  ]
+}

@@ -1,0 +1,2692 @@
+{
+  "id": "V3E-REAL-EDITORIAL-20261201",
+  "status": "REVIEWED",
+  "date": "2026-12-01",
+  "reviewer": "Assistant — private editorial rendering and scoped technical checks, not independent review",
+  "scope": "Restitution of existing real V3e evidence; no new model, data collection or empirical validation.",
+  "baseline_commit": "f6b5c9650e17f4bdab4179d112c6d6206a1f0ede",
+  "next_milestone": "V3e: user editorial acceptance, source-specific rights, independent claim review, actual public projection, interactive UX and secure hosting qualification; no publication until authorized.",
+  "dispositions": [
+    {
+      "id": "A1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'complémentarité' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'substitution' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'élasticité demande' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'productivité' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'arbitrage CAPEX/OPEX' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'réorganisation' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'déplacement et création de tâches' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'modèles par tâches Acemoglu–Restrepo' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'fonctions de production' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'optimisation sous contraintes' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'coûts complets de substitution' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'Insee' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'Dares' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'Urssaf' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'ESCO' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'O*NET' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'Eurostat' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'EU KLEMS' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'adoption technologique' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'heures économisées par activité' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'ETP résiduels' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'seuil de rentabilité' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'besoins de recrutement' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'conditions de maintien/disparition économique du poste' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'création de tâches' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'obsolescence accélérée des compétences' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'automatisation de l'orchestration et du contrôle' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'raccourcissement du cycle de vie des métiers' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'réautomatisation' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'cohortes de tâches' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'modèles de durée/survie' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'probabilités de transition' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'frontière des capacités technologiques datée' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'historiques des offres d'emploi' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'nouvelles compétences demandées' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'référentiels métiers' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'benchmarks IA' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'retours de déploiements' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'durée de vie économique des compétences' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'création/destruction des tâches' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'solde net de travail requis' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'obsolescence' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'désapprentissage' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'perte de pratique' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'dévalorisation salariale' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'transférabilité des compétences' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'stock de capital humain et taux de dépréciation différenciés' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'matrices de transition professionnelle' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'primes salariales associées aux compétences' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'PIAAC' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'Dares' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'enquêtes Formation et Emploi' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'rémunérations' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'recrutements' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'données longitudinales' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'compétences en appréciation/dépréciation' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'coût des reconversions' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'durée de pertinence économique des qualifications' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'érosion des cotisations' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'transformation des assiettes' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'dépenses sociales' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'fiscalité du capital' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'dette publique' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'retraites' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'comptabilité macroéconomique stocks-flux' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'microsimulation fiscale et sociale' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'scénarios de redistribution' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'dynamique de dette' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'Insee' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'DGFiP' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'DG Trésor' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'Drees' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'Eurostat' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'OCDE' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'TEE/TES' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'recettes par assiette' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'déficit' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'capacité de redistribution' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'financement des retraites' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'soutenabilité des revenus universels' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'compression des marges' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'pouvoir de marché' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'propriété intellectuelle' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'rente foncière' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'rareté des infrastructures' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'effets de réseau' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'décomposition de la valeur ajoutée' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'marges économiques et markups' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'élasticités' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'concurrence imparfaite' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'propagation intersectorielle' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'comptes d'entreprises' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'Ésane' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'FARE' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'comptes nationaux' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'prix de production' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'données sectorielles' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'valeur créée/détruite/transférée/capturée par acteur et secteur' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'perte de revenus salariaux' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'propension à consommer' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'épargne' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'redistribution' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'effet richesse' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'saturation des besoins' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'fonctions de consommation hétérogènes' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'courbes d'Engel' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'systèmes de demande par catégorie de biens' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'boucles macroéconomiques' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'Insee Budget de famille' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'Filosofi' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'comptes des ménages' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'patrimoine' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'consommation par décile' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'consommation par population' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'demande adressée aux entreprises' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'pouvoir d'achat réel' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'risque de contraction' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'rigidité de l'offre' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'déplacement de la demande' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'contraintes foncières, énergétiques et matérielles' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'effet rebond' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'élasticités sectorielles' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'contraintes de capacité' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'coûts marginaux' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'prix d'équilibre si fermeture qualifiée' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'paniers de consommation différenciés' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'DVF' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'indices de loyers' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'SDES' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'RTE' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'Eurostat' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'prix sectoriels' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'tableaux entrées-sorties' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'secteurs en déflation/inflation' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'coût de la vie territorial' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'déplacement des dépenses contraintes' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'économies d'échelle' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'barrières à l'entrée' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'intégration verticale' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'dépendance technologique' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'concentration patrimoniale' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'verrouillage des marchés' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'HHI' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'coefficient de Gini (variable et population explicites)' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'graphes de propriété et dépendance' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'markups' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'coûts de changement de fournisseur' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'registres d'entreprises' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'SIRENE' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'INPI' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'comptes consolidés' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'parts de marché' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'patrimoine' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'infrastructures critiques' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'concentration de la propriété productive' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'dépendances des entreprises et États' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'distribution du pouvoir économique' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'défaillances en cascade' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'dépendances communes' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'absence de substituts' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'stocks insuffisants' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'contagion financière' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'théorie des réseaux' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'matrices entrées-sorties' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'propagation de chocs' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'contraintes de capacité' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'stress tests' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'TES' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'FIGARO' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'commerce international' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'fournisseurs critiques' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'réseaux financiers' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'infrastructures énergétiques' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'points critiques' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'pertes indirectes' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'délais de rétablissement' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'valeur économique de la redondance' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'disparition des tâches juniors' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'rupture des parcours d'apprentissage' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'perte du savoir tacite' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'raréfaction de l'expertise humaine indépendante' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'stocks de compétences par expérience' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'flux de formation, départs, promotion et dépréciation' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'besoins minimaux de redondance' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'pyramides des âges' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'apprentissage' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'formations' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'recrutements par séniorité' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'certifications' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'incidents opérationnels' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'ruptures de production d'expertise' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'délai avant pénurie critique' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'coût du maintien des savoir-faire' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'motivation intrinsèque/extrinsèque' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'identité professionnelle' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'reconnaissance sociale' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'compétition positionnelle' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'sentiment d'utilité' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'adaptation hédonique' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'autonomie' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'compétence' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'appartenance' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'cadres Deci/Ryan, Jahoda, Hirsch, Festinger' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'comparaisons longitudinales et expériences si identification admissible' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'scénarios qualitatifs par défaut' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'European Social Survey (ESS)' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'World Values Survey (WVS)' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'Eurofound' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'enquêtes Emploi du temps' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'expérimentations de revenu garanti' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'usages du temps' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'participation sociale' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'bien-être' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'engagement volontaire' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'déplacement des aspirations' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'fécondité' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'sécurité économique' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'coût du logement' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'mobilité' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'structure familiale' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'vieillissement' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'évolution des préférences' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'projections par cohortes démographiques' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'scénarios de fécondité' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'modèles conditionnels de comportements' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'Insee' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'ONU' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'OCDE' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'Eurostat' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'Human Fertility Database (HFD)' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'population active' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'structure des ménages' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'besoins de consommation' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'dépenses publiques' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'rétroactions économiques' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "PB01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'Acemoglu & Restrepo — Automation and New Tasks (2019): displacement and reinstatement' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'David Autor — Polarisation et économie des compétences' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'Autor & Salomons — Is Automation Labor-Displacing?' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'William Baumol — Différentiels de productivité et maladie des coûts' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'Wassily Leontief — Modèles entrées-sorties' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'Godley & Lavoie — Cohérence macroéconomique stocks-flux' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'Acemoglu, Carvalho, Ozdaglar & Tahbaz-Salehi — The Network Origins of Aggregate Fluctuations (2012)' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'Carvalho & Tahbaz-Salehi — Production Networks: A Primer' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'Joseph Schumpeter — Innovation et destruction créatrice' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'Philippe Aghion — Innovation, concurrence et croissance' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'Fred Hirsch — Raretés et biens positionnels' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'Elinor Ostrom — Gouvernance des ressources' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'Herbert Simon — Allocation de l'attention' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'Lisanne Bainbridge — Ironies of Automation (1983)' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB15",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'Gary Becker — Capital humain et économie familiale' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB16",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'James Heckman — Formation dynamique des compétences' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB17",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'Deci & Ryan — The What and Why of Goal Pursuits (2000)' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB18",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'Marie Jahoda — Fonctions psychosociales de l'emploi' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB19",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'Leon Festinger — Comparaison sociale' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB20",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'Douglass North — Institutions et trajectoires économiques' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB21",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'Mancur Olson — Action collective et intérêts organisés' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB22",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'FMI — Broadening the Gains from Generative AI: The Role of Fiscal Policies (2024)' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB23",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'OCDE — Travaux sur concentration, marges et pouvoir de marché; corpus précis à qualifier' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB24",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'OCDE — Society at a Glance 2024: OECD Social Indicators' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB25",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'Brynjolfsson, Li & Raymond — Generative AI at Work' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "EX01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for example '100 ETP, productivité ×10, volume inchangé → 10 ETP (−90 %). H1/H0=(1+gQ)/(1+gP) sous hypothèses; ETP ≠ licenciement.' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for example 'Prix 100→20 EUR, coût complet 90→5, résultat unitaire 10→15, marge 10→75 %; tester concurrence, volume, coûts et rentes.' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for example 'Revenu 2500→1200 EUR, dépenses 2000→500, reste à vivre 500→700; tester logement, paniers et redistribution.' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for example '100 ETP, productivité ×5, volume +100 % →40 ETP; seuil maintien +400 %; aucune calibration.' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for example 'O1 tâche/qualité/travail résiduel; O2 réorganisation, paie, marge, investissement et prix; O3 concurrence, marché, fournisseurs/clients; O4 ménages, consommation, fiscalité, finance, emploi indirect; O5 concentration, reconversion, formation; O6+ institutions, redistribution, démographie; ordres relatifs et rétroactions.' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for axis 'Substitution dynamique capital-travail' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "A2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for axis 'Automatisation récursive des nouveaux métiers' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "A3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for axis 'Dépréciation du capital humain' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for axis 'Soutenabilité fiscale post-salariat' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for axis 'Formation et déplacement des rentes' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for axis 'Demande solvable et distribution des revenus' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B4",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for axis 'Raretés et inflation sectorielle' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for axis 'Concentration du capital et du pouvoir' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for axis 'Résilience des réseaux productifs' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for axis 'Transmission intergénérationnelle' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "D1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for axis 'Motivation, statut et cohésion' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "D2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for axis 'Démographie et culture' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "HA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for objection 'Raretés physiques résiduelles' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for objection 'Prix, profits et assiettes fiscales' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for objection 'Allocation des biens rares et gouvernance sans prix' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for objection 'Logement, foncier et pouvoir d'achat territorial' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for objection 'Motivations et activité non rémunérée' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for objection 'Atrophie cognitive et erreurs invisibles' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for objection 'Gouvernance, maintenance et décisions de production' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for objection 'Financement du revenu universel et ordres de grandeur' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for objection 'Concentration du capital et du contrôle' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for objection 'Fragilité systémique et défaillances communes' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for objection 'Incitations à innover et entretien long terme' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for objection 'Cohésion sociale et compétition de statut' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for objection 'Transmission intergénérationnelle du savoir' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for objection 'Démographie et dynamiques culturelles' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "S1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for scenario 'Complémentarité durable' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for scenario 'Substitution progressive' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for scenario 'Substitution accélérée' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S4",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for scenario 'Crise de demande solvable' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S5",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for scenario 'Blocage structurel' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S6",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for scenario 'Post-travail viable' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Automatisation récursive de la R&D' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Rendements décroissants de l'intelligence' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Loi du maillon faible' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Obsolescence accélérée du capital' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Anticipation de l'obsolescence' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Vitesse de saturation technologique' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Cannibalisation technologique' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Saturation endogène' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Élasticité dynamique' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Effets rebond indirects' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Effet de substitution entre marchés' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Budget temporel humain' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Production domestique autonome' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Décommercialisation' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH15",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Biens positionnels' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH16",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Demande intermédiaire des agents IA' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH17",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Saturation qualitative' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH18",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Destruction créatrice accélérée' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH19",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Arbitrage construire ou acheter' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH20",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Dévalorisation du capital immatériel' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH21",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Course à l'automatisation' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH22",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Concurrence à somme négative' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH23",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Désintermédiation algorithmique' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH24",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Manipulation de la demande' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH25",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Déplacement des rentes' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH26",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Demi-vie économique des compétences' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH27",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Automatisation plus rapide que la reconversion' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH28",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Déqualification sans destruction d'emploi' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH29",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Chômage invisible' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH30",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Rétention artificielle de main-d'œuvre' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH31",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Effondrement des filières d'apprentissage' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH32",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Travail humain incorporé' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH33",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Seuil minimal d'intervention humaine' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH34",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Substitution par le travail gratuit' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH35",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Hystérèse du marché du travail' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH36",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Déflation par la dette' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH37",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Spirale de contraction de la demande' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH38",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Divergence entre économie réelle et financière' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH39",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Épargne de précaution anticipatoire' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH40",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Surinvestissement et surcapacités' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH41",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Actifs échoués' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH42",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Rigidités nominales' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH43",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Découplage PIB et bien-être' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH44",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Fuite internationale des gains' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH45",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Divergence des prix relatifs' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH46",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Décorrélation emploi-protection sociale' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH47",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Capitalisation des transferts' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH48",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Concentration du pouvoir décisionnel' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH49",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Allocation non marchande' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH50",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Économie du temps libéré' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH51",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Transformation des préférences' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH52",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Désynchronisation institutionnelle' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH53",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Économie de la longévité' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH54",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for phenomenon 'Dépendance civilisationnelle aux infrastructures' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'Seuil de compensation de l'emploi' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'Ratio de compensation effective' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'Travail humain incorporé' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'Demi-vie économique des tâches' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'Délai reconversion-obsolescence' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'Écart capacité-demande' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'Dépendance salariale des ménages' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'Dépendance fiscale au travail' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'Transmission des gains' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'Capture territoriale de valeur' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'Dépendance technologique' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for output 'Travail résiduel incompressible' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'Accélération technologique' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'Expansion de la demande' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'Contraction de la demande' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'Pression concurrentielle' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'Concentration du capital' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for model 'Stabilisation institutionnelle' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'Transformative AI and demand bottlenecks' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'Past Automation and Future AI: How Weak Links Tame the Growth Explosion' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'AI and Jobs: the role of demand' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'GDP-B: Accounting for the Value of New and Free Goods in the Digital Economy' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for bibliography 'Global Economic and Financial Implications of Artificial Intelligence: Lessons from a Scenario Planning Exercise' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for data 'Trade in Employment (TiM) de l'OCDE' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for axis 'Couplage productivité, demande, saturation, emploi et revenus.' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for axis 'Confrontation aux modèles économiques récents de la BRI, du NBER et du FMI.' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for axis 'Qualification empirique des paramètres et des indicateurs.' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for axis 'Automatisation récursive et vitesse de création/destruction des tâches.' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for axis 'Décommercialisation, production domestique et valeur non marchande.' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for axis 'Boucles d'innovation, surinvestissement et obsolescence du capital.' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for axis 'Déflation, dette, rigidités nominales et économie ouverte.' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific validation for axis 'Temps libéré, longévité, évolution des préférences et institutions post-travail.' in real-data editorial restitution of pinned evidence; existing scientific evidence and limitations retained.",
+      "next_action": "coverage_review",
+      "evidence": []
+    }
+  ]
+}
