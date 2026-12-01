@@ -1,0 +1,532 @@
+{
+  "id": "V3E-PROCESS-MEASUREMENT-20261201",
+  "publication": "BLOCK_PUBLICATION",
+  "baseline_commit": "e4dede823eca8490d1603f7234d14ccb56ccc706",
+  "source_manifest": [
+    {
+      "scope": "early",
+      "repo": "METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs",
+      "commit": "7ff2d7670235f531dff77eff58355bd77392f396",
+      "path": "README.md",
+      "sha": "60b37cf6df948e51002afa5c727b22632d6c8552",
+      "size": 2781,
+      "sha256": "8d9ce0ac356c12606299a7f2f3a5ccad4b0ce2e344759e837bc65d4542541dd4"
+    },
+    {
+      "scope": "early",
+      "repo": "METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs",
+      "commit": "7ff2d7670235f531dff77eff58355bd77392f396",
+      "path": "data_complete.csv",
+      "sha": "b61294d8214aa723d2b15986ab050e516955004a",
+      "size": 8819,
+      "sha256": "1493fc46dc379b15d2c39273fa7a7ee98767ff0d90dea113f300d7338f165746"
+    },
+    {
+      "scope": "early",
+      "repo": "METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs",
+      "commit": "7ff2d7670235f531dff77eff58355bd77392f396",
+      "path": "regression.py",
+      "sha": "fd2cfc600b4c7e774ab50c0a03bfba823410b5c1",
+      "size": 5310,
+      "sha256": "41307fa0b2f617eb815fdaaf41ee18c04fb7332eab118e86c1556154f496afd6"
+    },
+    {
+      "scope": "late",
+      "repo": "METR/Measuring-Late-2025-AI-on-OSS-Devs",
+      "commit": "55f007216a26493f0a9b7650ab3191cad7fb9e7f",
+      "path": "README.md",
+      "sha": "37c0c0bb74aa0f7a1b2ef55ebd34dbf88b145f91",
+      "size": 3836,
+      "sha256": "9fb758a7ef2abfd880b86570dcc579bf4690ce941b030b210a1bd342a8db6f3d"
+    },
+    {
+      "scope": "late",
+      "repo": "METR/Measuring-Late-2025-AI-on-OSS-Devs",
+      "commit": "55f007216a26493f0a9b7650ab3191cad7fb9e7f",
+      "path": "data.csv",
+      "sha": "96ce351cc1bbdb3d3bfc863d4beca038754392d2",
+      "size": 136614,
+      "sha256": "fa238b373596d5c7538f4203dd1cb316f66c1b460b11485eded6bc74430b3ceb"
+    },
+    {
+      "scope": "late",
+      "repo": "METR/Measuring-Late-2025-AI-on-OSS-Devs",
+      "commit": "55f007216a26493f0a9b7650ab3191cad7fb9e7f",
+      "path": "regression.py",
+      "sha": "2b56c17779ac47eae69f1e4530a109b8e808af5a",
+      "size": 4519,
+      "sha256": "d2d02bb5ca25ae3e809c7168d05e9a17893a5656df467cd3977aac2196b7a7d0"
+    }
+  ],
+  "projection_sha256": "66aac5bb16709198649c3f02a83e989706afaa70f799f1c3f89f136a3aa3b8b8",
+  "projection_payload_sha256": "2f45692cfbf2429f54e024154dd075d86f132e57c2b6a2def9f57593aafd403f",
+  "html_sha256": "576231cab8977f6234a5aabd1537ee4d2d4c26d1ff97d11b825d9725d852ee2d",
+  "audit": {
+    "processes": 9,
+    "replayed_source_datasets": 2,
+    "replayed_regressions": 7,
+    "additional_sensitivity_regressions": 3,
+    "original_inputs_missing": 140,
+    "target_empirical_inputs_filled": 0,
+    "impact_estimates": 0
+  },
+  "measurements": [
+    {
+      "study": "METR early 2025",
+      "period": "2025-02 to 2025-06",
+      "source_sha256": "1493fc46dc379b15d2c39273fa7a7ee98767ff0d90dea113f300d7338f165746",
+      "commit": "7ff2d7670235f531dff77eff58355bd77392f396",
+      "estimand": "exp(log-time treatment coefficient)-1; completed tasks, AI allowed vs disallowed",
+      "imputation": "Missing post-review time: observed mean of assignment group",
+      "groups": [
+        {
+          "assignment": 0,
+          "n": 110,
+          "missing_post_review": 7,
+          "initial_mean_minutes": 90.9,
+          "observed_post_review_mean_minutes": 9.70873786407767,
+          "total_mean_minutes_imputed": 100.60873786407767
+        },
+        {
+          "assignment": 1,
+          "n": 136,
+          "missing_post_review": 9,
+          "initial_mean_minutes": 119.5404411764706,
+          "observed_post_review_mean_minutes": 14.94488188976378,
+          "total_mean_minutes_imputed": 134.48532306623437
+        }
+      ],
+      "regression": {
+        "n": 246,
+        "developers": 16,
+        "time_effect": 0.18839994116341754,
+        "ci95": {
+          "nonrobust": [
+            0.012559852696802617,
+            0.3947762360869613
+          ],
+          "HC3": [
+            0.013018846916311801,
+            0.39414426933548224
+          ],
+          "cluster_developer": [
+            0.016316325828000355,
+            0.38962091257031384
+          ]
+        }
+      },
+      "transfer": "CONTEXT_ONLY"
+    },
+    {
+      "study": "METR late 2025",
+      "period": "started August 2025; published 2026-02-24",
+      "source_sha256": "fa238b373596d5c7538f4203dd1cb316f66c1b460b11485eded6bc74430b3ceb",
+      "commit": "55f007216a26493f0a9b7650ab3191cad7fb9e7f",
+      "rows": 1134,
+      "developers": 57,
+      "status_counts": [
+        {
+          "assignment": "AI-allowed",
+          "status": "complete",
+          "n": 460
+        },
+        {
+          "assignment": "AI-allowed",
+          "status": "corrupted",
+          "n": 3
+        },
+        {
+          "assignment": "AI-allowed",
+          "status": "ditched",
+          "n": 28
+        },
+        {
+          "assignment": "AI-allowed",
+          "status": "incomplete",
+          "n": 120
+        },
+        {
+          "assignment": "AI-disallowed",
+          "status": "cheating",
+          "n": 2
+        },
+        {
+          "assignment": "AI-disallowed",
+          "status": "complete",
+          "n": 368
+        },
+        {
+          "assignment": "AI-disallowed",
+          "status": "ditched",
+          "n": 29
+        },
+        {
+          "assignment": "AI-disallowed",
+          "status": "incomplete",
+          "n": 124
+        }
+      ],
+      "missing_post_review_non_ditched": 223,
+      "imputation": "Source script zero-fills missing post-review time; not same method as early study",
+      "estimand": "exp(log-time treatment coefficient)-1; source started subset also uses total recorded time, not initial-only time",
+      "regressions": {
+        "complete": {
+          "all": {
+            "n": 827,
+            "developers": 53,
+            "time_effect": -0.058249417223301646,
+            "ci95": {
+              "nonrobust": [
+                -0.15847573217368535,
+                0.05391394409947117
+              ],
+              "HC3": [
+                -0.15853543901670106,
+                0.053988725471533806
+              ],
+              "cluster_developer": [
+                -0.18194554534314275,
+                0.084150517256543
+              ]
+            }
+          },
+          "panel": {
+            "n": 137,
+            "developers": 9,
+            "time_effect": -0.18104032779140233,
+            "ci95": {
+              "nonrobust": [
+                -0.3802895706963664,
+                0.08227151422588007
+              ],
+              "HC3": [
+                -0.38357447536627365,
+                0.08803889180697651
+              ],
+              "cluster_developer": [
+                -0.3697348421900376,
+                0.06414726626256202
+              ]
+            }
+          },
+          "new": {
+            "n": 690,
+            "developers": 44,
+            "time_effect": -0.03560855769033734,
+            "ci95": {
+              "nonrobust": [
+                -0.14706895978260054,
+                0.09041740791032211
+              ],
+              "HC3": [
+                -0.1466273995793462,
+                0.08985319371826622
+              ],
+              "cluster_developer": [
+                -0.179097470854464,
+                0.13296136993046678
+              ]
+            }
+          }
+        },
+        "started": {
+          "all": {
+            "n": 900,
+            "developers": 54,
+            "time_effect": -0.07794194195089513,
+            "ci95": {
+              "nonrobust": [
+                -0.17237455877078978,
+                0.027265499657141038
+              ],
+              "HC3": [
+                -0.172191675592208,
+                0.027038551492589692
+              ],
+              "cluster_developer": [
+                -0.193547031359204,
+                0.05423514510239462
+              ]
+            }
+          },
+          "panel": {
+            "n": 165,
+            "developers": 10,
+            "time_effect": -0.23973851193054374,
+            "ci95": {
+              "nonrobust": [
+                -0.40661734176461084,
+                -0.02592783557166594
+              ],
+              "HC3": [
+                -0.40801639689842634,
+                -0.023625777448416783
+              ],
+              "cluster_developer": [
+                -0.409165738355188,
+                -0.02172645060814875
+              ]
+            }
+          },
+          "new": {
+            "n": 735,
+            "developers": 44,
+            "time_effect": -0.037526554484299736,
+            "ci95": {
+              "nonrobust": [
+                -0.14649937868401824,
+                0.0853596473011937
+              ],
+              "HC3": [
+                -0.14576986273131834,
+                0.08443274582279978
+              ],
+              "cluster_developer": [
+                -0.17105761900382918,
+                0.11751450349254469
+              ]
+            }
+          }
+        }
+      },
+      "started_excluding_flagged_sensitivity": {
+        "all": {
+          "n": 895,
+          "developers": 54,
+          "time_effect": -0.07822601956670379,
+          "ci95": {
+            "nonrobust": [
+              -0.17296874816984192,
+              0.02737021016266658
+            ],
+            "HC3": [
+              -0.17280851420280163,
+              0.027171199888479904
+            ],
+            "cluster_developer": [
+              -0.19187793188374364,
+              0.05140956363737079
+            ]
+          }
+        },
+        "panel": {
+          "n": 165,
+          "developers": 10,
+          "time_effect": -0.23973851193054374,
+          "ci95": {
+            "nonrobust": [
+              -0.40661734176461084,
+              -0.02592783557166594
+            ],
+            "HC3": [
+              -0.40801639689842634,
+              -0.023625777448416783
+            ],
+            "cluster_developer": [
+              -0.409165738355188,
+              -0.02172645060814875
+            ]
+          }
+        },
+        "new": {
+          "n": 730,
+          "developers": 44,
+          "time_effect": -0.03754740582764183,
+          "ci95": {
+            "nonrobust": [
+              -0.14700933307480116,
+              0.08596146704420292
+            ],
+            "HC3": [
+              -0.14630311228959642,
+              0.08506310537626366
+            ],
+            "cluster_developer": [
+              -0.1690104009440303,
+              0.11471310481072798
+            ]
+          }
+        }
+      },
+      "flagged_rows_in_source_started": 5,
+      "selection_warning": "Recruitment, task selection, differential completion, compensation change and parallel agent time measurement; authors regard point estimate as unreliable for current uplift.",
+      "transfer": "CONTEXT_ONLY"
+    }
+  ],
+  "documentary_context": [
+    {
+      "id": "cui-2026",
+      "source": "https://doi.org/10.1287/mnsc.2025.00535",
+      "locator": "Published online 2026-02-27, abstract; June 2025 author manuscript table 3 separately",
+      "metric": "weekly completed-task relative change; pooled W-IV (LATE among adopters)",
+      "value": 26.08,
+      "se": 10.3,
+      "unit": "percent",
+      "n": 4867,
+      "scope": "Three companies; Copilot access randomization; imperfect compliance",
+      "limit": "Not elapsed time, acceptance rate, French productivity or autonomous replacement.",
+      "admission": "DOCUMENTARY_ONLY"
+    },
+    {
+      "id": "cui-2025-build",
+      "source": "https://www.mertdemirer.com/Papers/Demirer_AI_productivity.pdf",
+      "locator": "June 2025 manuscript, Table 3, p.12, pooled W-IV build success rate",
+      "metric": "relative change in build success rate",
+      "value": -5.53,
+      "se": 3.64,
+      "unit": "percent of control mean, NOT percentage points",
+      "scope": "Microsoft and Accenture measurements; no measure at anonymous company",
+      "limit": "Different outcome from completed tasks, no final delivered-output quality; manuscript version, not independently replicated.",
+      "admission": "DOCUMENTARY_ONLY"
+    },
+    {
+      "id": "koreis-2024",
+      "source": "https://doi.org/10.1108/IJLM-03-2023-0127",
+      "locator": "Publisher abstract, Findings and Design/methodology",
+      "metric": "maximum reported reduction in picking task time",
+      "value": -33.57,
+      "unit": "percent",
+      "n": 2086260,
+      "scope": "Longitudinal retail warehouse pilot; robot follows human picker; 57239 hybrid visits, 2029021 manual",
+      "limit": "Observational context, maximum effect not average; not autonomous sorting, no complete costs; full text and microdata not reviewed.",
+      "admission": "ABSTRACT_ONLY"
+    },
+    {
+      "id": "insee-2025",
+      "source": "https://www.insee.fr/fr/statistiques/9036065",
+      "locator": "Table France, 2025, published 2026-09-18; Eurostat extraction 2026-08-28",
+      "metric": "hourly labour cost",
+      "value": 44.7,
+      "unit": "EUR/hour",
+      "scope": "France, market B–N, firms >=10 employees, FTE hourly average",
+      "limit": "Not hourly cost for a specific occupation or workflow; not NACE J only. Original XLSX not recovered.",
+      "admission": "DOCUMENTARY_ONLY"
+    },
+    {
+      "id": "insee-ict-j-2026",
+      "source": "https://www.insee.fr/fr/statistiques/9050412",
+      "locator": "Detailed ICT labour cost table, Information, communication, annual change Q2 2026",
+      "metric": "nominal hourly labour cost year-on-year change",
+      "value": 3.3,
+      "unit": "percent",
+      "scope": "France, information and communication, CVS-CJO, Q2 2026",
+      "limit": "Index change, not euro level; cannot be combined with broad B–N level to infer J cost.",
+      "admission": "DOCUMENTARY_ONLY"
+    }
+  ],
+  "tests": {
+    "local_passed": 13,
+    "real_originals": true,
+    "browser": [
+      {
+        "width": 1440,
+        "theme": "light",
+        "chapter_count": 11,
+        "chapter_visible": true,
+        "details_open": true,
+        "negative_case": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      },
+      {
+        "width": 1440,
+        "theme": "dark",
+        "chapter_count": 11,
+        "chapter_visible": true,
+        "details_open": true,
+        "negative_case": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      },
+      {
+        "width": 1280,
+        "theme": "light",
+        "chapter_count": 11,
+        "chapter_visible": true,
+        "details_open": true,
+        "negative_case": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      },
+      {
+        "width": 1280,
+        "theme": "dark",
+        "chapter_count": 11,
+        "chapter_visible": true,
+        "details_open": true,
+        "negative_case": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      },
+      {
+        "width": 768,
+        "theme": "light",
+        "chapter_count": 11,
+        "chapter_visible": true,
+        "details_open": true,
+        "negative_case": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      },
+      {
+        "width": 768,
+        "theme": "dark",
+        "chapter_count": 11,
+        "chapter_visible": true,
+        "details_open": true,
+        "negative_case": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      },
+      {
+        "width": 390,
+        "theme": "light",
+        "chapter_count": 11,
+        "chapter_visible": true,
+        "details_open": true,
+        "negative_case": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      },
+      {
+        "width": 390,
+        "theme": "dark",
+        "chapter_count": 11,
+        "chapter_visible": true,
+        "details_open": true,
+        "negative_case": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      }
+    ],
+    "browser_mode": "OFFLINE_DOM_FULL_HTML",
+    "http_e2e": false,
+    "independent_review": false
+  },
+  "code_blob_sha1": {
+    "pipeline/render_process_measurement.py": "fd4a2f92c51b52a9b9af4e0ba5e3d0891b3d1556",
+    "pipeline/vertical_process_measurement.py": "12671e4a0059f2e823bda18dcc4b7d09f9c18545",
+    "tests/test_vertical_process_measurement.py": "9937e1fba05270b000be7560ae57359a3d426484",
+    "tests/test_render_process_measurement.py": "cf1acb112dd34a1c102dea8136f46216e7682538"
+  },
+  "limits": [
+    "No comparison of METR cohorts as a clean technology time trend.",
+    "All study outcomes remain native; no general conversion between completed work and time or transfer to French jobs.",
+    "No complete per-process costs, target acceptance denominator, field capacity, demand or workplace evidence; no quantitative economic propagation.",
+    "No rights admission or activation. No original PDF/XLSX archive for documentary-only sources. Canonical DATA-VAULT registration remains open."
+  ],
+  "private_archive_sha256": "bfaa43d7099f5513bd2bc231b158addd7d8dbe1991ac26ade8aedd1829c12f6a",
+  "private_archive_exact_drive_readback": true,
+  "private_archive_local_authenticated_replay": true,
+  "private_html_exact_drive_readback": true,
+  "postlab_obligations": 383,
+  "ci": "PENDING_AT_WRITE"
+}
