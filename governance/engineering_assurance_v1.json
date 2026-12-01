@@ -37,8 +37,15 @@
       "requirement": "Classify artifacts by sensitivity; no confidential content, credentials, or restricted data in public paths.",
       "acceptance": "Access and publication review; negative tests",
       "owner_ref": "SEC",
-      "status": "OPEN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "ref": "audits/vertical_001_v3e_hardening_20261201.json",
+          "criterion": "Local negative direct-file and unauthenticated access tests, preliminary rights triage; public egress and approval not qualified",
+          "date": "2026-12-01",
+          "reviewer": "Assistant local execution and archive readback; not independent review"
+        }
+      ]
     },
     {
       "id": "SEC-02",
@@ -55,8 +62,15 @@
       "requirement": "Threat model, application security, network boundaries, incident handling, restoration.",
       "acceptance": "Risk-based ASVS/SSDF checks and independent review",
       "owner_ref": "SEC",
-      "status": "OPEN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "ref": "audits/vertical_001_v3e_hardening_20261201.json",
+          "criterion": "Scoped private loopback input/session/framing/timeout and security headers; full threat model and independent production review pending",
+          "date": "2026-12-01",
+          "reviewer": "Assistant local execution and archive readback; not independent review"
+        }
+      ]
     },
     {
       "id": "REL-01",
@@ -64,8 +78,15 @@
       "requirement": "Fail closed on publication; check every output route, version releases and support rollback.",
       "acceptance": "Negative publication tests and documented approval",
       "owner_ref": "RELEASE",
-      "status": "OPEN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "ref": "audits/vertical_001_v3e_hardening_20261201.json",
+          "criterion": "Local negative direct-file and unauthenticated access tests, preliminary rights triage; public egress and approval not qualified",
+          "date": "2026-12-01",
+          "reviewer": "Assistant local execution and archive readback; not independent review"
+        }
+      ]
     },
     {
       "id": "ARC-01",
@@ -104,6 +125,12 @@
           "criterion": "841-test combined regression, five VERTICAL QA tests, architecture/POSTLAB/negative release checks; overall qualification remains partial",
           "date": "2026-12-01",
           "reviewer": "Assistant log readback; not independent review"
+        },
+        {
+          "ref": "audits/vertical_001_v3e_hardening_20261201.json",
+          "criterion": "36 local tests including 7 new and 28 offline renders; no browser HTTP E2E or independent acceptance",
+          "date": "2026-12-01",
+          "reviewer": "Assistant local execution and archive readback; not independent review"
         }
       ]
     },
@@ -120,6 +147,12 @@
           "criterion": "Actual private package replay, local tests and offline structural renders; browser E2E and acceptance remain open",
           "date": "2026-12-01",
           "reviewer": "Assistant execution/readback; not independent review"
+        },
+        {
+          "ref": "audits/vertical_001_v3e_hardening_20261201.json",
+          "criterion": "36 local tests including 7 new and 28 offline renders; no browser HTTP E2E or independent acceptance",
+          "date": "2026-12-01",
+          "reviewer": "Assistant local execution and archive readback; not independent review"
         }
       ]
     },
@@ -194,6 +227,12 @@
           "criterion": "Actual private package replay, local tests and offline structural renders; browser E2E and acceptance remain open",
           "date": "2026-12-01",
           "reviewer": "Assistant execution/readback; not independent review"
+        },
+        {
+          "ref": "audits/vertical_001_v3e_hardening_20261201.json",
+          "criterion": "36 local tests including 7 new and 28 offline renders; no browser HTTP E2E or independent acceptance",
+          "date": "2026-12-01",
+          "reviewer": "Assistant local execution and archive readback; not independent review"
         }
       ]
     },

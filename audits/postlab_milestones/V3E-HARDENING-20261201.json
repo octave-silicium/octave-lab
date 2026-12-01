@@ -1,0 +1,2692 @@
+{
+  "id": "V3E-HARDENING-20261201",
+  "status": "REVIEWED",
+  "date": "2026-12-01",
+  "reviewer": "Assistant — scoped private local implementation and source-policy triage; not independent scientific/legal review",
+  "scope": "V3e technical hardening and preliminary source/claim rights triage only; 383 scientific obligations preserved. No new empirical evaluation or scientific status promotion.",
+  "baseline_commit": "7225608816c8ccb9a1969abe40ebd1ff0021f2f6",
+  "next_milestone": "V3e: qualify actual browser journeys, manual accessibility, performance/load, source-specific rights, independent claim review and authorized public-only projection; no V4 release before applicable acceptance.",
+  "dispositions": [
+    {
+      "id": "A1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'complémentarité' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'substitution' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'élasticité demande' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'productivité' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'arbitrage CAPEX/OPEX' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'réorganisation' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'déplacement et création de tâches' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'modèles par tâches Acemoglu–Restrepo' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'fonctions de production' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'optimisation sous contraintes' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'coûts complets de substitution' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'Insee' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'Dares' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'Urssaf' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'ESCO' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'O*NET' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'Eurostat' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'EU KLEMS' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'adoption technologique' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'heures économisées par activité' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'ETP résiduels' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'seuil de rentabilité' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'besoins de recrutement' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'conditions de maintien/disparition économique du poste' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'création de tâches' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'obsolescence accélérée des compétences' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'automatisation de l'orchestration et du contrôle' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'raccourcissement du cycle de vie des métiers' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'réautomatisation' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'cohortes de tâches' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'modèles de durée/survie' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'probabilités de transition' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'frontière des capacités technologiques datée' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'historiques des offres d'emploi' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'nouvelles compétences demandées' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'référentiels métiers' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'benchmarks IA' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'retours de déploiements' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'durée de vie économique des compétences' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'création/destruction des tâches' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'solde net de travail requis' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'obsolescence' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'désapprentissage' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'perte de pratique' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'dévalorisation salariale' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'transférabilité des compétences' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'stock de capital humain et taux de dépréciation différenciés' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'matrices de transition professionnelle' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'primes salariales associées aux compétences' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'PIAAC' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'Dares' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'enquêtes Formation et Emploi' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'rémunérations' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'recrutements' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'données longitudinales' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'compétences en appréciation/dépréciation' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'coût des reconversions' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'durée de pertinence économique des qualifications' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'érosion des cotisations' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'transformation des assiettes' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'dépenses sociales' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'fiscalité du capital' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'dette publique' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'retraites' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'comptabilité macroéconomique stocks-flux' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'microsimulation fiscale et sociale' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'scénarios de redistribution' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'dynamique de dette' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'Insee' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'DGFiP' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'DG Trésor' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'Drees' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'Eurostat' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'OCDE' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'TEE/TES' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'recettes par assiette' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'déficit' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'capacité de redistribution' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'financement des retraites' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'soutenabilité des revenus universels' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'compression des marges' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'pouvoir de marché' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'propriété intellectuelle' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'rente foncière' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'rareté des infrastructures' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'effets de réseau' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'décomposition de la valeur ajoutée' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'marges économiques et markups' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'élasticités' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'concurrence imparfaite' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'propagation intersectorielle' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'comptes d'entreprises' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'Ésane' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'FARE' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'comptes nationaux' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'prix de production' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'données sectorielles' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'valeur créée/détruite/transférée/capturée par acteur et secteur' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'perte de revenus salariaux' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'propension à consommer' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'épargne' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'redistribution' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'effet richesse' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'saturation des besoins' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'fonctions de consommation hétérogènes' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'courbes d'Engel' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'systèmes de demande par catégorie de biens' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'boucles macroéconomiques' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'Insee Budget de famille' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'Filosofi' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'comptes des ménages' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'patrimoine' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'consommation par décile' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'consommation par population' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'demande adressée aux entreprises' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'pouvoir d'achat réel' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'risque de contraction' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'rigidité de l'offre' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'déplacement de la demande' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'contraintes foncières, énergétiques et matérielles' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'effet rebond' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'élasticités sectorielles' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'contraintes de capacité' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'coûts marginaux' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'prix d'équilibre si fermeture qualifiée' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'paniers de consommation différenciés' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'DVF' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'indices de loyers' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'SDES' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'RTE' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'Eurostat' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'prix sectoriels' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'tableaux entrées-sorties' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'secteurs en déflation/inflation' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'coût de la vie territorial' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'déplacement des dépenses contraintes' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'économies d'échelle' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'barrières à l'entrée' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'intégration verticale' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'dépendance technologique' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'concentration patrimoniale' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'verrouillage des marchés' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'HHI' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'coefficient de Gini (variable et population explicites)' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'graphes de propriété et dépendance' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'markups' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'coûts de changement de fournisseur' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'registres d'entreprises' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'SIRENE' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'INPI' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'comptes consolidés' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'parts de marché' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'patrimoine' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'infrastructures critiques' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'concentration de la propriété productive' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'dépendances des entreprises et États' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'distribution du pouvoir économique' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'défaillances en cascade' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'dépendances communes' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'absence de substituts' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'stocks insuffisants' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'contagion financière' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'théorie des réseaux' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'matrices entrées-sorties' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'propagation de chocs' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'contraintes de capacité' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'stress tests' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'TES' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'FIGARO' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'commerce international' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'fournisseurs critiques' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'réseaux financiers' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'infrastructures énergétiques' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'points critiques' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'pertes indirectes' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'délais de rétablissement' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'valeur économique de la redondance' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'disparition des tâches juniors' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'rupture des parcours d'apprentissage' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'perte du savoir tacite' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'raréfaction de l'expertise humaine indépendante' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'stocks de compétences par expérience' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'flux de formation, départs, promotion et dépréciation' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'besoins minimaux de redondance' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'pyramides des âges' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'apprentissage' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'formations' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'recrutements par séniorité' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'certifications' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'incidents opérationnels' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'ruptures de production d'expertise' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'délai avant pénurie critique' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'coût du maintien des savoir-faire' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'motivation intrinsèque/extrinsèque' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'identité professionnelle' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'reconnaissance sociale' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'compétition positionnelle' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'sentiment d'utilité' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'adaptation hédonique' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'autonomie' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'compétence' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'appartenance' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'cadres Deci/Ryan, Jahoda, Hirsch, Festinger' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'comparaisons longitudinales et expériences si identification admissible' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'scénarios qualitatifs par défaut' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'European Social Survey (ESS)' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'World Values Survey (WVS)' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'Eurofound' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'enquêtes Emploi du temps' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'expérimentations de revenu garanti' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'usages du temps' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'participation sociale' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'bien-être' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'engagement volontaire' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'déplacement des aspirations' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'fécondité' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'sécurité économique' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'coût du logement' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'mobilité' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'structure familiale' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'vieillissement' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'évolution des préférences' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'projections par cohortes démographiques' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'scénarios de fécondité' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'modèles conditionnels de comportements' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'Insee' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'ONU' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'OCDE' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'Eurostat' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'Human Fertility Database (HFD)' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'population active' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'structure des ménages' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'besoins de consommation' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'dépenses publiques' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'rétroactions économiques' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "PB01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'Acemoglu & Restrepo — Automation and New Tasks (2019): displacement and reinstatement' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'David Autor — Polarisation et économie des compétences' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5, G3.3/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'Autor & Salomons — Is Automation Labor-Displacing?' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5, G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'William Baumol — Différentiels de productivité et maladie des coûts' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'Wassily Leontief — Modèles entrées-sorties' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5, G3.4/G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'Godley & Lavoie — Cohérence macroéconomique stocks-flux' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'Acemoglu, Carvalho, Ozdaglar & Tahbaz-Salehi — The Network Origins of Aggregate Fluctuations (2012)' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'Carvalho & Tahbaz-Salehi — Production Networks: A Primer' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'Joseph Schumpeter — Innovation et destruction créatrice' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3.3/G5, G3.4/G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'Philippe Aghion — Innovation, concurrence et croissance' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3.3/G5, G3.4/G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'Fred Hirsch — Raretés et biens positionnels' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5, G5 exploratory.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'Elinor Ostrom — Gouvernance des ressources' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5, G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'Herbert Simon — Allocation de l'attention' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'Lisanne Bainbridge — Ironies of Automation (1983)' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5, G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB15",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'Gary Becker — Capital humain et économie familiale' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5, G4/G5 exploratory.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB16",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'James Heckman — Formation dynamique des compétences' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB17",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'Deci & Ryan — The What and Why of Goal Pursuits (2000)' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB18",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'Marie Jahoda — Fonctions psychosociales de l'emploi' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB19",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'Leon Festinger — Comparaison sociale' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB20",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'Douglass North — Institutions et trajectoires économiques' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5, G3.4/G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB21",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'Mancur Olson — Action collective et intérêts organisés' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5, G3.4/G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB22",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'FMI — Broadening the Gains from Generative AI: The Role of Fiscal Policies (2024)' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB23",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'OCDE — Travaux sur concentration, marges et pouvoir de marché; corpus précis à qualifier' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB24",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'OCDE — Society at a Glance 2024: OECD Social Indicators' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB25",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'Brynjolfsson, Li & Raymond — Generative AI at Work' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "EX01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for example '100 ETP, productivité ×10, volume inchangé → 10 ETP (−90 %). H1/H0=(1+gQ)/(1+gP) sous hypothèses; ETP ≠ licenciement.' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for example 'Prix 100→20 EUR, coût complet 90→5, résultat unitaire 10→15, marge 10→75 %; tester concurrence, volume, coûts et rentes.' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for example 'Revenu 2500→1200 EUR, dépenses 2000→500, reste à vivre 500→700; tester logement, paniers et redistribution.' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for example '100 ETP, productivité ×5, volume +100 % →40 ETP; seuil maintien +400 %; aucune calibration.' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for example 'O1 tâche/qualité/travail résiduel; O2 réorganisation, paie, marge, investissement et prix; O3 concurrence, marché, fournisseurs/clients; O4 ménages, consommation, fiscalité, finance, emploi indirect; O5 concentration, reconversion, formation; O6+ institutions, redistribution, démographie; ordres relatifs et rétroactions.' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for axis 'Substitution dynamique capital-travail' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "A2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for axis 'Automatisation récursive des nouveaux métiers' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "A3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for axis 'Dépréciation du capital humain' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for axis 'Soutenabilité fiscale post-salariat' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for axis 'Formation et déplacement des rentes' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for axis 'Demande solvable et distribution des revenus' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B4",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for axis 'Raretés et inflation sectorielle' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for axis 'Concentration du capital et du pouvoir' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for axis 'Résilience des réseaux productifs' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for axis 'Transmission intergénérationnelle' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "D1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for axis 'Motivation, statut et cohésion' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "D2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for axis 'Démographie et culture' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "HA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for objection 'Raretés physiques résiduelles' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for objection 'Prix, profits et assiettes fiscales' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5, G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for objection 'Allocation des biens rares et gouvernance sans prix' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5, G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for objection 'Logement, foncier et pouvoir d'achat territorial' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for objection 'Motivations et activité non rémunérée' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for objection 'Atrophie cognitive et erreurs invisibles' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5, G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for objection 'Gouvernance, maintenance et décisions de production' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5, G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for objection 'Financement du revenu universel et ordres de grandeur' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for objection 'Concentration du capital et du contrôle' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for objection 'Fragilité systémique et défaillances communes' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for objection 'Incitations à innover et entretien long terme' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3.3/G5, G3.4/G4/G5, G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for objection 'Cohésion sociale et compétition de statut' in local hardening/source-policy triage. Reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for objection 'Transmission intergénérationnelle du savoir' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G5, G2/G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for objection 'Démographie et dynamiques culturelles' in local hardening/source-policy triage. Reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "S1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for scenario 'Complémentarité durable' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for scenario 'Substitution progressive' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for scenario 'Substitution accélérée' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S4",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for scenario 'Crise de demande solvable' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S5",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for scenario 'Blocage structurel' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S6",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for scenario 'Post-travail viable' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Automatisation récursive de la R&D' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Rendements décroissants de l'intelligence' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Loi du maillon faible' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Obsolescence accélérée du capital' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Anticipation de l'obsolescence' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Vitesse de saturation technologique' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Cannibalisation technologique' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Saturation endogène' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Élasticité dynamique' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Effets rebond indirects' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Effet de substitution entre marchés' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Budget temporel humain' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Production domestique autonome' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Décommercialisation' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH15",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Biens positionnels' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH16",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Demande intermédiaire des agents IA' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH17",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Saturation qualitative' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH18",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Destruction créatrice accélérée' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH19",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Arbitrage construire ou acheter' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH20",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Dévalorisation du capital immatériel' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH21",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Course à l'automatisation' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH22",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Concurrence à somme négative' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH23",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Désintermédiation algorithmique' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH24",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Manipulation de la demande' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH25",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Déplacement des rentes' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH26",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Demi-vie économique des compétences' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH27",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Automatisation plus rapide que la reconversion' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH28",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Déqualification sans destruction d'emploi' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH29",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Chômage invisible' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH30",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Rétention artificielle de main-d'œuvre' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH31",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Effondrement des filières d'apprentissage' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH32",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Travail humain incorporé' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH33",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Seuil minimal d'intervention humaine' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH34",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Substitution par le travail gratuit' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH35",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Hystérèse du marché du travail' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH36",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Déflation par la dette' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH37",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Spirale de contraction de la demande' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH38",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Divergence entre économie réelle et financière' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH39",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Épargne de précaution anticipatoire' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH40",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Surinvestissement et surcapacités' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH41",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Actifs échoués' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH42",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Rigidités nominales' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH43",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Découplage PIB et bien-être' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH44",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Fuite internationale des gains' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH45",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Divergence des prix relatifs' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH46",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Décorrélation emploi-protection sociale' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH47",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Capitalisation des transferts' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH48",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Concentration du pouvoir décisionnel' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH49",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Allocation non marchande' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH50",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Économie du temps libéré' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH51",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Transformation des préférences' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH52",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Désynchronisation institutionnelle' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH53",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Économie de la longévité' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH54",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for phenomenon 'Dépendance civilisationnelle aux infrastructures' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'Seuil de compensation de l'emploi' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'Ratio de compensation effective' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'Travail humain incorporé' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'Demi-vie économique des tâches' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'Délai reconversion-obsolescence' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'Écart capacité-demande' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'Dépendance salariale des ménages' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'Dépendance fiscale au travail' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'Transmission des gains' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'Capture territoriale de valeur' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'Dépendance technologique' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for output 'Travail résiduel incompressible' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'Accélération technologique' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'Expansion de la demande' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'Contraction de la demande' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'Pression concurrentielle' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'Concentration du capital' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for model 'Stabilisation institutionnelle' in local hardening/source-policy triage. Reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'Transformative AI and demand bottlenecks' in local hardening/source-policy triage. Reopen when material to first-product claim or at BENCH-001/G1/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'Past Automation and Future AI: How Weak Links Tame the Growth Explosion' in local hardening/source-policy triage. Reopen when material to first-product claim or at BENCH-001/G1/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'AI and Jobs: the role of demand' in local hardening/source-policy triage. Reopen when material to first-product claim or at BENCH-001/G1/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'GDP-B: Accounting for the Value of New and Free Goods in the Digital Economy' in local hardening/source-policy triage. Reopen when material to first-product claim or at BENCH-001/G1/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for bibliography 'Global Economic and Financial Implications of Artificial Intelligence: Lessons from a Scenario Planning Exercise' in local hardening/source-policy triage. Reopen when material to first-product claim or at BENCH-001/G1/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for data 'Trade in Employment (TiM) de l'OCDE' in local hardening/source-policy triage. Reopen when material to first-product claim or at BENCH-001/G1/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for axis 'Couplage productivité, demande, saturation, emploi et revenus.' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for axis 'Confrontation aux modèles économiques récents de la BRI, du NBER et du FMI.' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for axis 'Qualification empirique des paramètres et des indicateurs.' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for axis 'Automatisation récursive et vitesse de création/destruction des tâches.' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for axis 'Décommercialisation, production domestique et valeur non marchande.' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for axis 'Boucles d'innovation, surinvestissement et obsolescence du capital.' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for axis 'Déflation, dette, rigidités nominales et économie ouverte.' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation for axis 'Temps libéré, longévité, évolution des préférences et institutions post-travail.' in local hardening/source-policy triage. Reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    }
+  ]
+}
