@@ -33,3 +33,6 @@ Apply the owner-approved UX-001 and PRODUCT-FIRST-001 quality requirement to eve
 
 ## Audience-first public restitution — 1 December 2026
 Apply UX-001 public comprehension correction: explain a concrete question and real qualified findings before expert machinery; keep observations, hypotheses and scenarios distinct, expose plain-language meaning and key limitations, allow progressive expert depth. A fictional example is not the public investigation. Test comprehension with non-specialists under existing acceptance criteria; successful technical tests do not establish user understanding.
+
+## V4 integrated product target — 1 December 2026
+Owner approved broader V4 and consolidation of official DATA foundation. Follow PRODUCT-FIRST, DATA-VAULT and ARCH-002 L01/L02: reuse existing components, real admitted data, broad exploration plus deep investigation, versioned contextual capability-to-action-to-task links, proof-first, no fictional showcase, no hidden restricted payload, no new gate/engine or premature migration. Distinguish approved target from implemented, empirically verified and release-authorized. Preserve all requirements and existing critical path.
