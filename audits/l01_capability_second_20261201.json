@@ -1,0 +1,118 @@
+{
+  "id": "L01-CAPABILITY-SECOND-20261201",
+  "status": "SCOPED_SECOND_ACQUISITION_AND_REPLAY",
+  "date": "2026-12-01",
+  "baseline_commit": "ab4bdfb787ac89e9f31cecadbe120bcd66be38ea",
+  "acquisition_workflow": 46594154078,
+  "originals": 9,
+  "original_bytes": 252003476,
+  "source_pins": {
+    "anthropic_claude_ai": "f974b358bce0e5a8417510c61da4342234cd0de9d9d0b62acf4c6dbcf8ec7b68",
+    "gdpval_v2_tasks": "f8422fab9b21d90c0ee5f0659842ab666d418cb8940842918f9f4b0df7ae0202",
+    "gdpval_v2_card": "1597a46f191bffd916d8140be98edcd5700cc9abb8877f022c869cc470aee2c5",
+    "robochallenge_zero_report": "c489e7947470aad5572779544915569c41b0366f88938c0feddcaad054d6f799",
+    "roboarena_paper": "0f793633ba5767b6e93f01056dcd5c3357dabcaf70844cd0a157a364fa843698",
+    "epoch_robot_capabilities": "db655ce520855209e13d1a00f52de916073a98cc5b88f2e1f9b4cb1872b02e37",
+    "metr_th2_report": "5d18c8bf3b7aa1cba8cfbb5f9cde4c46ec47e5da2ec522fb54dbee403d2a0d32",
+    "metr_th2_figure2": "d2793aa7e5761c919dd624d72b807ee653f1c5920c4bbdc1784ffadd2d328277",
+    "metr_horizon_11_runs": "609f904f4b6ae32129388da89d036e00bac511ad94223d2be1e58fc2b45b55cd"
+  },
+  "anthropic_original_rows": 1636573,
+  "usage": {
+    "FRA": {
+      "rows": 1331,
+      "matched": 1328,
+      "linked_task_ids": 775,
+      "occupations": 353,
+      "metrics": [
+        "pct"
+      ]
+    },
+    "GLOBAL": {
+      "rows": 261013,
+      "matched": 260758,
+      "linked_task_ids": 2820,
+      "occupations": 655,
+      "metric_count": 51
+    },
+    "months": [
+      "2026-04",
+      "2026-05"
+    ],
+    "channel": "Claude.ai chat/Cowork",
+    "source": "PROVIDER_SAMPLE_ONLY"
+  },
+  "gdpval_footer_rows": 220,
+  "gdpval_card_occupations": 44,
+  "robochallenge": {
+    "report_pages": 11,
+    "aggregate_cells": 66,
+    "systems": 11,
+    "tasks": 6,
+    "attempts": 330,
+    "successes": 148,
+    "failures": 182,
+    "task_success_counts": [
+      36,
+      4,
+      0,
+      49,
+      34,
+      25
+    ],
+    "attempts_per_task": 55,
+    "locators": [
+      "p.3-5",
+      "p.6 Figure 3"
+    ],
+    "scope": "Controlled real robot; aggregate counts not individual run records"
+  },
+  "metr_historical": {
+    "rows": 24008,
+    "unique_run_ids": 24008,
+    "distinct_task_ids": 228,
+    "model_labels": 21,
+    "scaffold_values_including_null": 12,
+    "fatal_error_present": 999,
+    "missing_generation_cost": 773,
+    "missing_tokens": 1829
+  },
+  "metr_th2_figure2": {
+    "points": 250,
+    "points_by_suite": [
+      169,
+      72,
+      9
+    ],
+    "distinct_task_labels_by_suite": [
+      169,
+      9,
+      4
+    ]
+  },
+  "historical_sources": 79,
+  "additional_sources": 4,
+  "total_sources": 83,
+  "catalog_assets": 440,
+  "stored_references": 436,
+  "objects": 76,
+  "catalog_sha256": "f3cde3dbba0a76c3236721e00a6dee77671368047a6a53ba67ce172dc4910026",
+  "previous_catalog_sha256": "d39246650ca1d15063384fc10ccb70ef26961d6ce40d669e137e576d10cb54f9",
+  "encrypted_delta_bytes": 40983762,
+  "encrypted_delta_sha256": "17496ba1c60be95420aa03d385f18b80d52ce4bfb57f95d7c4cf17a49ba67190",
+  "private_drive_readback_exact": true,
+  "private_drive_decrypted_exact": true,
+  "private_delta_replay_verified": true,
+  "local_new_tests": 12,
+  "active_sources": 0,
+  "postlab_obligations": 383,
+  "publication_authorized": false,
+  "limitations": [
+    "RoboChallenge matrix 66 aggregate cells, no 330 individual logs or industry reliability; no TCO, action eligibility or model-only inference.",
+    "GDPval footer 220 rows, card 44 occupations; no full row schema or linked attachments or commercial rights, no model-level performance acquired.",
+    "METR historical runs inventory and TH2 Figure 2 score points; no horizon refit, no cross-suite pooling or current whole-frontier claim.",
+    "Anthropic France only pct; no France-specific autonomy/duration or representative workforce inference.",
+    "OpenRouter terms sections 8/12 restrict automated copying/rights; no collection attempted. Artificial Analysis key and terms pending. RoboArena bulk session metadata contains evaluator identifiers; no mass collection pending privacy/rights and outcome-only source. IFR detailed database and P1/P2 candidates pending.",
+    "No independent scientific or rights review, deployment, promotion or publication."
+  ]
+}

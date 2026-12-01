@@ -764,7 +764,7 @@
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
       "status": "IN_PROGRESS",
-      "next_action": "Rights and comparability review; distinguish provider usage from firm adoption, demonstrated capability and substitution; qualify field data before calibration",
+      "next_action": "Qualify usage rights and geographic/provider selection; no France-specific autonomy/duration imputation, workforce adoption or substitution inference",
       "steps": {
         "dataset_identification": {
           "status": "IN_PROGRESS",
@@ -791,6 +791,12 @@
               "criterion": "Anthropic global first-party API aggregate exact archive; 2425 native O*NET task ID and text matches, 2 unmatched.",
               "date": "2026-12-01",
               "reviewer": "Assistant — source acquisition and scoped replay"
+            },
+            {
+              "ref": "audits/l01_capability_second_20261201.json",
+              "criterion": "Full 219174671-byte Claude.ai aggregate matches publisher SHA256; exact native usage join France/global.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped primary-source acquisition and native replay"
             }
           ]
         },
@@ -812,6 +818,12 @@
               "criterion": "218332 native rows matched by ID plus normalized text; 153 unmatched, no imputation, provider sample only.",
               "date": "2026-12-01",
               "reviewer": "Assistant — source acquisition and scoped replay"
+            },
+            {
+              "ref": "audits/l01_capability_second_20261201.json",
+              "criterion": "France 1328 of 1331 rows, 775 task IDs, 353 occupations; global 260758 of 261013 rows, 2820 IDs, 655 occupations. Geography and channel separate, France only pct.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped primary-source acquisition and native replay"
             }
           ]
         },
@@ -1287,7 +1299,7 @@
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
       "status": "IN_PROGRESS",
-      "next_action": "Review exact benchmark protocols, units, configurations, rights and current frontier coverage; then contextual capability eligibility under existing L01/L02 contracts",
+      "next_action": "Qualify complete benchmark protocols, rights, comparable configurations, baseline and uncertainty; contextual capability-to-action eligibility and G1/G2 wiring, without inferring deployment",
       "steps": {
         "original_references": {
           "status": "IN_PROGRESS",
@@ -1297,12 +1309,25 @@
               "criterion": "Eight public candidate originals acquired and exact private restore verified; METR historical and Epoch native releases distinguished; no capability calibration.",
               "date": "2026-12-01",
               "reviewer": "Assistant — source acquisition and scoped replay"
+            },
+            {
+              "ref": "audits/l01_capability_second_20261201.json",
+              "criterion": "Nine published originals acquired, native source pins and private restore verified; 66 physical benchmark aggregate cells transcribed and cross-checked, historical runs and TH2 score-point inventory.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped primary-source acquisition and native replay"
             }
           ]
         },
         "scientific_review": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/l01_capability_second_20261201.json",
+              "criterion": "RoboChallenge Zero complete 11-page report, Figure 3 and totals reconciled, scoped protocol limitations and other source inventories; no full cross-benchmark scientific review.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped primary-source acquisition and native replay"
+            }
+          ]
         },
         "specification": {
           "status": "PENDING",

@@ -4,7 +4,6 @@ on:
     paths:
       - 'pipeline/data_catalog.py'
       - 'pipeline/data_catalog_public_pins.py'
-      - 'pipeline/l01_acquire_second_once.py'
       - 'tests/test_data_catalog.py'
       - '.github/workflows/data-catalog.yml'
   workflow_dispatch:
@@ -40,36 +39,4 @@ jobs:
         with:
           name: data-catalog-existing-public-pins-sealed
           path: ${{ runner.temp }}/public-pins.cms
-          retention-days: 7
-
-  l01-second-once:
-    if: github.event_name == 'pull_request' && github.event.pull_request.head.ref == 'integration/reconciliation-20261129'
-    runs-on: ubuntu-latest
-    timeout-minutes: 18
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.event.pull_request.head.sha }}
-      - name: Check one-off authorization marker at head
-        id: once
-        run: |
-          if git log -1 --format=%s | grep -Fxq 'Acquire L01 second candidate originals once'; then echo 'run=yes' >> "$GITHUB_OUTPUT"; else echo 'run=no' >> "$GITHUB_OUTPUT"; fi
-      - uses: actions/setup-python@v5
-        if: steps.once.outputs.run == 'yes'
-        with:
-          python-version: '3.11'
-      - name: Retrieve bounded originals and seal
-        if: steps.once.outputs.run == 'yes'
-        run: |
-          set -euo pipefail
-          umask 077
-          python -m pipeline.l01_acquire_second_once --out "$RUNNER_TEMP/l01-second"
-          tar -czf "$RUNNER_TEMP/l01-second.tar.gz" -C "$RUNNER_TEMP/l01-second" .
-          openssl cms -encrypt -binary -aes-256-gcm -outform DER -in "$RUNNER_TEMP/l01-second.tar.gz" -out "$RUNNER_TEMP/l01-second.cms" governance/v3c_recipient.pem
-          sha256sum "$RUNNER_TEMP/l01-second.cms"
-      - uses: actions/upload-artifact@v4
-        if: steps.once.outputs.run == 'yes'
-        with:
-          name: l01-second-candidate-originals-sealed-once
-          path: ${{ runner.temp }}/l01-second.cms
           retention-days: 7
