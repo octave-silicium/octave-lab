@@ -117,7 +117,12 @@ def main():
         if "technology_context" in m:
             from .l01_context_bridge import ContextBridge
             technology=ContextBridge.from_manifest(onet,m["technology_context"])
-        work=WorkExplorer(onet,rome,esco,ratings,technology=technology)
+        native_context=None
+        if "native_context" in m:
+            if rome is None or esco is None:raise ValueError("NATIVE_CONTEXT_REQUIRES_ROME_ESCO")
+            from .native_work_context import NativeWorkContext
+            native_context=NativeWorkContext.from_manifest(m["native_context"],rome=rome,esco=esco)
+        work=WorkExplorer(onet,rome,esco,ratings,technology=technology,native_context=native_context)
     server=ThreadingHTTPServer(("127.0.0.1",args.port),make_handler(explorer,private,work))
     print(f"Octave Lab local : http://127.0.0.1:{server.server_port} | prêt en {time.perf_counter()-t:.2f}s",flush=True)
     try:
