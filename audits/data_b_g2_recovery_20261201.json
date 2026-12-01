@@ -1,0 +1,53 @@
+{
+  "id": "DATA-B-G2-RECOVERY-20261201",
+  "date": "2026-12-01",
+  "baseline_commit": "5807d247ef26639a09f52567f8e2e53230a90ead",
+  "status": "EXACT_HISTORICAL_G2_DATABASES_RECOVERED",
+  "archives": [
+    {
+      "version": "G2-v0.3",
+      "bytes": 52099513,
+      "sha256": "7391d2a7cac9daf433946ba592a86e769591a125e00f3a7de728913f77022e3a",
+      "zip_crc": "PASS",
+      "sqlite_bytes": 386146304,
+      "sqlite_sha256": "ce037a2277cf88452b10f4153ae66f19910cb096d45dded05951a7773ba6220c",
+      "historical_pin": "audits/user_lot_g2_v03.json",
+      "tables": 14,
+      "quick_check": "ok",
+      "foreign_key_violations": 0
+    },
+    {
+      "version": "G2-v0.4",
+      "bytes": 67851058,
+      "sha256": "248ea016b7038c9dd324918434fa53761503eaea1ac3a2e7b4e2fced1c1fcd67",
+      "zip_crc": "PASS",
+      "sqlite_bytes": 467189760,
+      "sqlite_sha256": "6dcb624b8938e58feab132a92770ab4937eb2b2eb780bb85673a014fdfc0935a",
+      "historical_pin": "audits/g2_extra_local_v04.json",
+      "tables": 19,
+      "quick_check": "ok",
+      "foreign_key_violations": 0
+    }
+  ],
+  "v04_verified_row_counts": {
+    "esco_concept": 16978,
+    "esco_relation": 126051,
+    "esco_relation_proof": 252102,
+    "esco_delta": 163559,
+    "esco_extra_node": 2518,
+    "esco_extra_edge": 60570,
+    "esco_extra_raw": 76989,
+    "fap": 515,
+    "fap_mapping": 115500,
+    "pcs_probability": 3092,
+    "fap_historic_probability": 9526,
+    "fap_extra_raw": 27399,
+    "mmo": 128010
+  },
+  "limitations": [
+    "Owner reports remaining Library originals unavailable. Exact ESCO FR/EN/delta, FAP archive and MMO method PDF not recovered in this tranche; normalized/preserved database rows are not original source bytes. Historic raw identities retained; recover exact originals via authorized channels as needed, distinguish revised versions.",
+    "No full source replay, new admission, crosswalk validation or public rights clearance.",
+    "Read-only SQLite temporary extraction deleted after checks; no new durable independent backup or production vault deployment."
+  ],
+  "publication_authorized": false
+}
