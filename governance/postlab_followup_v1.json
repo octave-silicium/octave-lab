@@ -464,7 +464,7 @@
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
       "status": "IN_PROGRESS",
-      "next_action": "Qualify target process usage meters, acceptance, human review/rework, paid labor avoidability, integration, robotic capital/maintenance and capacity; complete existing full cost model calibration, independent review and validation.",
+      "next_action": "Qualify actual digital usage and invoice reconciliation, independent review/rework and error outcomes, paid labor avoidability, integration budgets and apply to G3.3 with category reconciliation; qualify robotic capital/maintenance and capacity. Complete calibration and independent validation.",
       "steps": {
         "original_references": {
           "status": "IN_PROGRESS",
@@ -474,6 +474,12 @@
               "criterion": "Exact archived 24,008 TH1.1 runs, original source estimator replay and counter-test; extended existing cost ledger with metered charges, accepted output denominator and missingness safeguards. No target calibration or validated economics.",
               "date": "2026-12-01",
               "reviewer": "Assistant — pinned source and scoped technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_supervision_integration_20261201.json",
+              "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped documentary review and technical replay"
             }
           ]
         },
@@ -485,6 +491,12 @@
               "criterion": "Exact archived 24,008 TH1.1 runs, original source estimator replay and counter-test; extended existing cost ledger with metered charges, accepted output denominator and missingness safeguards. No target calibration or validated economics.",
               "date": "2026-12-01",
               "reviewer": "Assistant — pinned source and scoped technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_supervision_integration_20261201.json",
+              "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped documentary review and technical replay"
             }
           ]
         },
@@ -496,6 +508,12 @@
               "criterion": "Exact archived 24,008 TH1.1 runs, original source estimator replay and counter-test; extended existing cost ledger with metered charges, accepted output denominator and missingness safeguards. No target calibration or validated economics.",
               "date": "2026-12-01",
               "reviewer": "Assistant — pinned source and scoped technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_supervision_integration_20261201.json",
+              "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped documentary review and technical replay"
             }
           ]
         },
@@ -507,6 +525,12 @@
               "criterion": "Exact archived 24,008 TH1.1 runs, original source estimator replay and counter-test; extended existing cost ledger with metered charges, accepted output denominator and missingness safeguards. No target calibration or validated economics.",
               "date": "2026-12-01",
               "reviewer": "Assistant — pinned source and scoped technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_supervision_integration_20261201.json",
+              "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped documentary review and technical replay"
             }
           ]
         },
@@ -1366,6 +1390,12 @@
               "criterion": "Exact archived 24,008 TH1.1 runs, original source estimator replay and counter-test; extended existing cost ledger with metered charges, accepted output denominator and missingness safeguards. No target calibration or validated economics.",
               "date": "2026-12-01",
               "reviewer": "Assistant — pinned source and scoped technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_supervision_integration_20261201.json",
+              "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped documentary review and technical replay"
             }
           ]
         },
@@ -10489,24 +10519,52 @@
         "G4/G5"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
-      "status": "OPEN",
-      "next_action": "original_references",
+      "status": "IN_PROGRESS",
+      "next_action": "Qualify original longitudinal evidence of skill loss independently of error detection; obtain Bastani and Cachon full revised paper (SSRN 5962739) and HDSR replication materials, review incentives and counter-regimes, validate detection/false alarm and delivered quality on field data. No cognitive atrophy inferred.",
       "steps": {
         "original_references": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_supervision_integration_20261201.json",
+              "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped documentary review and technical replay"
+            }
+          ]
         },
         "scientific_review": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_supervision_integration_20261201.json",
+              "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped documentary review and technical replay"
+            }
+          ]
         },
         "formalization": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_supervision_integration_20261201.json",
+              "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped documentary review and technical replay"
+            }
+          ]
         },
         "counter_test": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_supervision_integration_20261201.json",
+              "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped documentary review and technical replay"
+            }
+          ]
         },
         "validation": {
           "status": "PENDING",

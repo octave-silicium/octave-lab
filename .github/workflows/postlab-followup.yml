@@ -21,6 +21,9 @@ on:
       - 'pipeline/render_process_cost.py'
       - 'tests/test_vertical_process_cost.py'
       - 'tests/test_render_process_cost.py'
+      - 'pipeline/render_process_supervision.py'
+      - 'tests/test_native_supervision_cost.py'
+      - 'tests/test_render_process_supervision.py'
       - '.github/workflows/postlab-followup.yml'
   workflow_dispatch:
 permissions:
@@ -57,3 +60,5 @@ jobs:
           python -m unittest discover -s tests -p test_experiment_cost.py -v
           python -m unittest discover -s tests -p test_vertical_process_cost.py -v
           python -m unittest discover -s tests -p test_render_process_cost.py -v
+          python -m unittest discover -s tests -p test_native_supervision_cost.py -v
+          python -m unittest discover -s tests -p test_render_process_supervision.py -v

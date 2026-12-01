@@ -178,3 +178,126 @@ def one_attempt_fallback(*, generation_cost, success_fraction, fallback_human_co
     total=None if any(x is None for x in (partial,v,o)) else partial+v+o
     fmt=lambda x:None if x is None else str(x)
     return {'attempt_and_fallback_cost':fmt(partial),'declared_total_cost':fmt(total),'currency':currency,'scope':scope,'basis':'CONDITIONAL_SCENARIO','full_economic_cost_established':False,'publication':'BLOCK_PUBLICATION'}
+
+# Provider-native usage reconciliation; explicit schema selection, no network.
+def native_api_usage(native, tariff, *, schema, tools, reference, basis, meter_complete):
+    """Normalize final, single-call TEXT usage; reject partial streaming and
+    unsupported aggregate/media meters. Native examples are not invoices.
+    Caller must independently match exact model, context, tier, vintage and tools.
+    """
+    if not isinstance(native,dict) or not isinstance(reference,str) or not reference.strip():
+        raise ValueError('NATIVE_USAGE_SCOPE')
+    def count(obj,key):
+        if not isinstance(obj,dict):raise ValueError('NATIVE_USAGE_OBJECT')
+        x=obj.get(key)
+        if x is not None and (type(x) is not int or not 0<=x<=10**12):raise ValueError('NATIVE_COUNT:'+key)
+        return x
+    def split(total,a,b):
+        if total is not None and a is not None and b is not None and a+b!=total:raise ValueError('NATIVE_CACHE_SPLIT')
+        # A recorded zero total proves both disjoint subcounts are zero.
+        if total==0:
+            if any(x not in (0,None) for x in (a,b)):raise ValueError('NATIVE_CACHE_SPLIT')
+            return 0,0
+        return a,b
+    # Nested per-iteration/provider media/tool usage needs its own reconciliation.
+    # The native adapter is deliberately limited to one final text usage object.
+    if native.get('iterations') is not None:raise ValueError('NATIVE_ITERATIONS_UNSUPPORTED')
+    if native.get('server_tool_use'):
+        # Do not silently drop native server tool charges; schema unqualified.
+        meter_complete=False
+    output=count(native,'output_tokens')
+    if schema=='OPENAI_RESPONSES_TEXT':
+        if tariff.get('provider')!='OpenAI':raise ValueError('NATIVE_PROVIDER')
+        total=count(native,'input_tokens');detail=native.get('input_tokens_details') or {}
+        read=count(detail,'cached_tokens');write=count(detail,'cache_write_tokens');ttl=detail.get('cache_write_tokens_details') or {}
+        short,long=split(write,count(ttl,'ttl_30m_tokens'),count(ttl,'ttl_12h_tokens'))
+        ordinary=None if None in (total,read,write) else total-read-write
+        if ordinary is not None and ordinary<0:raise ValueError('NATIVE_INPUT_OVERLAP')
+        reasoning=count(native.get('output_tokens_details') or {},'reasoning_tokens')
+        if reasoning is not None and output is not None and reasoning>output:raise ValueError('NATIVE_OUTPUT_OVERLAP')
+        all_tokens=count(native,'total_tokens')
+        if None not in (all_tokens,total,output) and all_tokens!=total+output:raise ValueError('NATIVE_TOTAL_RECONCILIATION')
+        # Reasoning is a subset of billed output; never add it again.
+    elif schema=='ANTHROPIC_MESSAGES_TEXT':
+        if tariff.get('provider')!='Anthropic':raise ValueError('NATIVE_PROVIDER')
+        ordinary=count(native,'input_tokens');read=count(native,'cache_read_input_tokens');write=count(native,'cache_creation_input_tokens')
+        ttl=native.get('cache_creation') or {}
+        short,long=split(write,count(ttl,'ephemeral_5m_input_tokens'),count(ttl,'ephemeral_1h_input_tokens'))
+        total=None if None in (ordinary,read,write) else ordinary+read+write
+        reasoning=None
+    else:raise ValueError('NATIVE_SCHEMA_UNSUPPORTED')
+    buckets={'uncached_input':ordinary,'cache_read':read,'cache_write_short':short,'cache_write_long':long,'output':output}
+    # Do not let a complete flag bypass a missing native write total.
+    complete=meter_complete is True and write is not None and all(x is not None for x in buckets.values())
+    usage={'tariff_scope':{k:tariff[k] for k in ('provider','model','service_tier','context_rule','cache_rule','as_of','source','currency')},'tokens':buckets,'total_input_tokens':total,'tools':tools,'reference':reference,'basis':basis,'meter_complete':complete}
+    return {'schema':schema,'normalized_usage':usage,'reasoning_tokens_subset':reasoning,'cost':metered_api_cost(usage,tariff)}
+
+
+def supervised_cohort_cost(case_ids, outcomes, ledger, output_contract):
+    """Review flags are not ground truth. Final independently assessed validity
+    is separate from release/acceptance. All attempted-case costs are retained.
+    No inferred quality of unreleased cases, no causal or statistical model.
+    """
+    if not isinstance(outcomes,list) or len(outcomes)!=len(case_ids) or {r.get('id') for r in outcomes}!=set(case_ids):raise ValueError('REVIEW_COVERAGE')
+    matrix={'caught_error':0,'missed_error':0,'false_alarm':0,'correct_clear':0,'unknown':0}
+    released=[];good=[];wrong=[];unknown=[];not_released=[];decision_unknown=[]
+    for r in outcomes:
+        evidence(r)
+        initial,flag,release,valid=(r.get(k) for k in ('initial_correct','flagged','released','final_correct'))
+        if any(x is not None and type(x) is not bool for x in (initial,flag,release,valid)):raise ValueError('REVIEW_OUTCOME_TYPE')
+        if (initial is not None or valid is not None) and (not isinstance(r.get('truth_reference'),str) or not r['truth_reference'].strip()):raise ValueError('TRUTH_REFERENCE')
+        if release is not True and valid is not None:raise ValueError('FINAL_NOT_RELEASED')
+        cell='unknown' if None in (initial,flag) else ('false_alarm' if flag else 'correct_clear') if initial else ('caught_error' if flag else 'missed_error')
+        matrix[cell]+=1
+        if release is True:
+            released.append(r['id']);(good if valid is True else wrong if valid is False else unknown).append(r['id'])
+        elif release is False:not_released.append(r['id'])
+        else:decision_unknown.append(r['id'])
+    alloc=accepted_cost_ledger(case_ids,None if decision_unknown else released,ledger,output_contract)
+    complete_truth=not unknown and not decision_unknown
+    errors=matrix['caught_error']+matrix['missed_error'];correct=matrix['false_alarm']+matrix['correct_clear']
+    total=alloc['ledger']['full_cost_eur']['total']
+    return {'review_matrix':matrix,'known_review_pairs':len(case_ids)-matrix['unknown'],'error_detection_rate_known_pairs':str(F(matrix['caught_error'],errors)) if errors else None,'false_alarm_rate_known_pairs':str(F(matrix['false_alarm'],correct)) if correct else None,'released':len(released),'correct_released':len(good),'incorrect_released':len(wrong),'unverified_released':len(unknown),'not_released':len(not_released),'release_unknown':len(decision_unknown),'delivered_quality':str(F(len(good),len(released))) if complete_truth and released else None,'allocated_cost_per_correct_release_eur':str(F(total)/len(good)) if complete_truth and total is not None and good else None,'accepted_cost':alloc,'scope':'DECLARED_COHORT_WITH_SEPARATE_TRUTH_NOT_AUTHENTICATED','publication':'BLOCK_PUBLICATION'}
+
+
+def integration_cost_allocation(items, *, years, annual_volume, scope):
+    """Disjoint declared integration budget. One-time transition expense and
+    capital outlay are separate from recurring fixed cash and capital allocation.
+    Straight-line capital allocation is not cash; never add both in a cash ledger.
+    Annual constant volume/cost assumption, zero residual; no tax or FX.
+    Returns parameters for existing G3.3, not a separate valuation engine.
+    """
+    classes={'transition','capital','recurring'}
+    if type(years) is not int or not 1<=years<=30 or not isinstance(scope,str) or not scope.strip() or not isinstance(items,list):raise ValueError('INTEGRATION_SCOPE')
+    volume=None if annual_volume is None else _exact_cost(annual_volume)
+    if volume==0:raise ValueError('INTEGRATION_VOLUME')
+    seen=set();totals={k:F(0) for k in classes};unknown=set();covered=set()
+    for r in items:
+        evidence(r);k=r.get('class');i=r.get('id')
+        if k not in classes or not isinstance(i,str) or not i.strip() or i in seen or r.get('currency')!='EUR' or r.get('basis') not in ('ASSUMPTION','DOCUMENTED_COST','EXPLICIT_ZERO'):raise ValueError('INTEGRATION_LINE')
+        seen.add(i);covered.add(k);v=r.get('value')
+        if r['basis']=='EXPLICIT_ZERO' and (v is None or _exact_cost(v)!=0):raise ValueError('ZERO_BASIS')
+        if v is None:unknown.add(k)
+        else:totals[k]+=_exact_cost(v)
+    t={k:totals[k] if k in covered and k not in unknown else None for k in classes}
+    c,tr,rec=t['capital'],t['transition'],t['recurring'];alloc=None if c is None or rec is None else c/years+rec
+    fmt=lambda x:None if x is None else str(x)
+    return {'scope':scope,'years':years,'annual_attempt_volume':fmt(volume),'firm_parameters_eur':{'investment_eur':fmt(c),'transition_eur':fmt(tr),'recurring_fixed_cash_annual_eur':fmt(rec)},'initial_cash_outlay_eur':fmt(None if c is None or tr is None else c+tr),'annual_capital_allocation_eur':fmt(None if c is None else c/years),'annual_recurring_plus_capital_allocation_eur':fmt(alloc),'recurring_allocated_cost_per_attempt_eur':fmt(None if alloc is None or volume is None else alloc/volume),'undiscounted_lifecycle_cash_eur':fmt(None if None in (c,tr,rec) else c+tr+rec*years),'missing_classes':sorted(classes-covered|unknown),'basis':'DECLARED_COST_ALLOCATION_NOT_ACCOUNTING_CERTIFICATION','publication':'BLOCK_PUBLICATION'}
+
+
+def integration_firm_inputs(items, *, years, annual_volume, scope, periods_per_year):
+    """Prepare G3.3 Economics fields from the *same* budget. Requires exact
+    cent representability, complete declared class coverage and identical period.
+    Caller must replace (not add to) the corresponding existing cost categories;
+    allocation/amortization is deliberately absent from the cash fields.
+    """
+    if type(periods_per_year) is not int or not 1<=periods_per_year<=10000:raise ValueError('INTEGRATION_PERIODS')
+    r=integration_cost_allocation(items,years=years,annual_volume=annual_volume,scope=scope)
+    t=r['firm_parameters_eur']
+    if any(v is None for v in t.values()):return {'firm_inputs':None,'allocation':r,'publication':'BLOCK_PUBLICATION'}
+    def cents(v):
+        x=F(v)*100
+        if x.denominator!=1 or not 0<=x<=10**12:raise ValueError('INTEGRATION_CENT_REPRESENTATION')
+        return int(x)
+    fields={'investment_cents':cents(t['investment_eur']),'transition_cents':cents(t['transition_eur']),'fixed_cash_costs':(('integration_recurring',cents(F(t['recurring_fixed_cash_annual_eur'])/periods_per_year)),),'years':years,'periods_per_year':periods_per_year,'residual_cents':0}
+    return {'firm_inputs':fields,'allocation':r,'status':'PREPARED_NOT_APPLIED_REPLACE_EXISTING_CATEGORIES','publication':'BLOCK_PUBLICATION'}
