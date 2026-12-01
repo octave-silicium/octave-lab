@@ -261,3 +261,7 @@ Validated theoretical research requirements from [The AI Layoff Trap v4](https:/
 
 ## 30/11/2026 — Knowledge material continuity
 Owner-approved private KNOWLEDGE VAULT initial storage/index established; public normative projection in EVOLUTION-001, POSTLAB-FOLLOWUP-001, BENCH-001, DATA-ACQUISITION-001 and AGENTS. [Administrative coverage receipt](../audits/postlab_milestones/KNOWLEDGE-VAULT-20261130.json) preserves all 383 obligations and their existing statuses; no new scientific completion or data admission. Historical originals and aliases to reconcile progressively; use existing source/rights/retention contracts. Full-text/semantic discovery, extraction, revision surveillance and backup/restore qualification remain open. No new engine, gate or critical-path change; QA-001/C2/V3e unchanged.
+
+
+## QA-001 — Engineering quality assurance, first-product scope (1 December 2026)
+[QA contract](QA-001.md), [383-item scoped receipt](../audits/postlab_milestones/QA-001.json). Prior CI 46557511023 verified 836 tests including four numerical QA tests; QA-01/QA-04 partial. Add VERTICAL-001 synthetic contract tests and broaden existing test-only CI trigger; execution of new increment pending. No production model or collection change, no gate promoted. QA-001 remains open pending verification and residual review; C2, V3e, V4 in existing order, independent review/rights/UX and empirical obligations retained.

@@ -84,8 +84,15 @@
       "requirement": "Static checks, unit, integration, contract, property, regression and negative tests proportionate to risk.",
       "acceptance": "CI evidence pinned to commit",
       "owner_ref": "QA",
-      "status": "OPEN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "ref": "https://github.com/octave-silicium/octave-lab/actions/runs/46557511023",
+          "criterion": "836 tests and architecture/POSTLAB/negative release checks; scope-specific full acceptance not established",
+          "date": "2026-12-01",
+          "reviewer": "Assistant log readback; not independent review"
+        }
+      ]
     },
     {
       "id": "QA-02",
@@ -111,8 +118,15 @@
       "requirement": "Test units, conservation, null shocks, stability, coupling and double counting.",
       "acceptance": "Invariant tests and sensitivity receipts",
       "owner_ref": "ARCH-002",
-      "status": "OPEN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "ref": "https://github.com/octave-silicium/octave-lab/actions/runs/46557511023",
+          "criterion": "Exact conditional rebate/automation and labor-hour invariants; broader coupling and empirical qualification remain open",
+          "date": "2026-12-01",
+          "reviewer": "Assistant log readback; not independent review"
+        }
+      ]
     },
     {
       "id": "DEV-01",

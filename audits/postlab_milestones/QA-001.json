@@ -1,0 +1,2776 @@
+{
+  "id": "QA-001",
+  "status": "REVIEWED",
+  "date": "2026-12-01",
+  "reviewer": "Assistant — scoped materiality review and CI readback; not independent scientific review",
+  "scope": "QA-001 technical increment only. Prior 836-test CI observed; new VERTICAL and CI trigger increment pending execution. Per-entry local scope disposition; no scientific status advanced or source claimed reviewed. Original archive and private inventory remain partial.",
+  "baseline_commit": "876f4d56df83ccded3026cf46b299f40e708097f",
+  "next_milestone": "QA-001 verify new CI and residual review; AUDIT-MASTER C2 then V3e/V4 under existing gates. Reopen each scientific item at material dependency or recorded target stage.",
+  "dispositions": [
+    {
+      "id": "A1-PH01",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH02",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH03",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH04",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'arbitrage CAPEX/OPEX'. Preserve canonical obligation and target G3.3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'réorganisation'. Preserve canonical obligation and target G3.3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'déplacement et création de tâches'. Preserve canonical obligation and target G3.3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'modèles par tâches Acemoglu–Restrepo'. Preserve canonical obligation and target G3.3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'fonctions de production'. Preserve canonical obligation and target G3.3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO03",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'coûts complets de substitution'. Preserve canonical obligation and target G3.3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA01",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA02",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA03",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'ESCO'. Preserve canonical obligation and target G3.3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'O*NET'. Preserve canonical obligation and target G3.3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA06",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'EU KLEMS'. Preserve canonical obligation and target G3.3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'adoption technologique'. Preserve canonical obligation and target G3.3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU01",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU02",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'seuil de rentabilité'. Preserve canonical obligation and target G3.3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'besoins de recrutement'. Preserve canonical obligation and target G3.3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'conditions de maintien/disparition économique du poste'. Preserve canonical obligation and target G3.3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'création de tâches'. Preserve canonical obligation and target G2/G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'obsolescence accélérée des compétences'. Preserve canonical obligation and target G2/G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'automatisation de l'orchestration et du contrôle'. Preserve canonical obligation and target G2/G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'raccourcissement du cycle de vie des métiers'. Preserve canonical obligation and target G2/G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'réautomatisation'. Preserve canonical obligation and target G2/G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'cohortes de tâches'. Preserve canonical obligation and target G2/G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'modèles de durée/survie'. Preserve canonical obligation and target G2/G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'probabilités de transition'. Preserve canonical obligation and target G2/G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'frontière des capacités technologiques datée'. Preserve canonical obligation and target G2/G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA01",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'nouvelles compétences demandées'. Preserve canonical obligation and target G2/G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'référentiels métiers'. Preserve canonical obligation and target G2/G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'benchmarks IA'. Preserve canonical obligation and target G2/G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'retours de déploiements'. Preserve canonical obligation and target G2/G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'durée de vie économique des compétences'. Preserve canonical obligation and target G2/G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'création/destruction des tâches'. Preserve canonical obligation and target G2/G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'solde net de travail requis'. Preserve canonical obligation and target G2/G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'obsolescence'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'désapprentissage'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'perte de pratique'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'dévalorisation salariale'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'transférabilité des compétences'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'stock de capital humain et taux de dépréciation différenciés'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'matrices de transition professionnelle'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'primes salariales associées aux compétences'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'PIAAC'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'Dares'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'enquêtes Formation et Emploi'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'rémunérations'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'recrutements'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'données longitudinales'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'compétences en appréciation/dépréciation'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'coût des reconversions'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'durée de pertinence économique des qualifications'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'érosion des cotisations'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'transformation des assiettes'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'dépenses sociales'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'fiscalité du capital'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'dette publique'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'retraites'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'comptabilité macroéconomique stocks-flux'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'microsimulation fiscale et sociale'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'scénarios de redistribution'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'dynamique de dette'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'Insee'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'DGFiP'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'DG Trésor'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'Drees'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'Eurostat'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'OCDE'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'TEE/TES'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'recettes par assiette'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'déficit'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'capacité de redistribution'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'financement des retraites'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'soutenabilité des revenus universels'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH01",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH02",
+      "status": "REVIEWED_OPEN",
+      "reason": "Related scoped synthetic QA evidence observed; no empirical qualification or full mechanism closure. Prior partial reference status preserved.",
+      "next_action": "original_references",
+      "evidence": [
+        {
+          "ref": "https://github.com/octave-silicium/octave-lab/actions/runs/46557511023",
+          "criterion": "Scoped exact-arithmetic, scale and direct payoff QA; no scientific qualification",
+          "date": "2026-12-01",
+          "reviewer": "Assistant; execution logs inspected, not independent review"
+        }
+      ]
+    },
+    {
+      "id": "B2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'propriété intellectuelle'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'rente foncière'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'rareté des infrastructures'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'effets de réseau'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'décomposition de la valeur ajoutée'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'marges économiques et markups'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'élasticités'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'concurrence imparfaite'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'propagation intersectorielle'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'comptes d'entreprises'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'Ésane'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'FARE'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'comptes nationaux'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'prix de production'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'données sectorielles'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-OU01",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH01",
+      "status": "REVIEWED_OPEN",
+      "reason": "Related scoped synthetic QA evidence observed; no empirical qualification or full mechanism closure. Prior partial reference status preserved.",
+      "next_action": "original_references",
+      "evidence": [
+        {
+          "ref": "https://github.com/octave-silicium/octave-lab/actions/runs/46557511023",
+          "criterion": "Scoped exact-arithmetic, scale and direct payoff QA; no scientific qualification",
+          "date": "2026-12-01",
+          "reviewer": "Assistant; execution logs inspected, not independent review"
+        }
+      ]
+    },
+    {
+      "id": "B3-PH02",
+      "status": "REVIEWED_OPEN",
+      "reason": "Related scoped synthetic QA evidence observed; no empirical qualification or full mechanism closure. Prior partial reference status preserved.",
+      "next_action": "original_references",
+      "evidence": [
+        {
+          "ref": "https://github.com/octave-silicium/octave-lab/actions/runs/46557511023",
+          "criterion": "Scoped exact-arithmetic, scale and direct payoff QA; no scientific qualification",
+          "date": "2026-12-01",
+          "reviewer": "Assistant; execution logs inspected, not independent review"
+        }
+      ]
+    },
+    {
+      "id": "B3-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'épargne'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH04",
+      "status": "REVIEWED_OPEN",
+      "reason": "Related scoped synthetic QA evidence observed; no empirical qualification or full mechanism closure. Prior partial reference status preserved.",
+      "next_action": "original_references",
+      "evidence": [
+        {
+          "ref": "https://github.com/octave-silicium/octave-lab/actions/runs/46557511023",
+          "criterion": "Scoped exact-arithmetic, scale and direct payoff QA; no scientific qualification",
+          "date": "2026-12-01",
+          "reviewer": "Assistant; execution logs inspected, not independent review"
+        }
+      ]
+    },
+    {
+      "id": "B3-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'effet richesse'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'saturation des besoins'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'fonctions de consommation hétérogènes'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'courbes d'Engel'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'systèmes de demande par catégorie de biens'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'boucles macroéconomiques'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'Insee Budget de famille'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'Filosofi'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'comptes des ménages'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'patrimoine'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'consommation par décile'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'consommation par population'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU02",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'pouvoir d'achat réel'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'risque de contraction'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'rigidité de l'offre'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'déplacement de la demande'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'contraintes foncières, énergétiques et matérielles'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH04",
+      "status": "REVIEWED_OPEN",
+      "reason": "Related scoped synthetic QA evidence observed; no empirical qualification or full mechanism closure.",
+      "next_action": "original_references",
+      "evidence": [
+        {
+          "ref": "https://github.com/octave-silicium/octave-lab/actions/runs/46557511023",
+          "criterion": "Scoped exact-arithmetic, scale and direct payoff QA; no scientific qualification",
+          "date": "2026-12-01",
+          "reviewer": "Assistant; execution logs inspected, not independent review"
+        }
+      ]
+    },
+    {
+      "id": "B4-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'élasticités sectorielles'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO02",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'coûts marginaux'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'prix d'équilibre si fermeture qualifiée'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'paniers de consommation différenciés'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'DVF'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'indices de loyers'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'SDES'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'RTE'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'Eurostat'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'prix sectoriels'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'tableaux entrées-sorties'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'secteurs en déflation/inflation'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'coût de la vie territorial'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'déplacement des dépenses contraintes'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'économies d'échelle'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'barrières à l'entrée'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'intégration verticale'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'dépendance technologique'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'concentration patrimoniale'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'verrouillage des marchés'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'HHI'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'coefficient de Gini (variable et population explicites)'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'graphes de propriété et dépendance'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'markups'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'coûts de changement de fournisseur'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'registres d'entreprises'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'SIRENE'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'INPI'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'comptes consolidés'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'parts de marché'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'patrimoine'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'infrastructures critiques'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'concentration de la propriété productive'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'dépendances des entreprises et États'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'distribution du pouvoir économique'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'défaillances en cascade'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'dépendances communes'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'absence de substituts'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'stocks insuffisants'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'contagion financière'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'théorie des réseaux'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'matrices entrées-sorties'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'propagation de chocs'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'contraintes de capacité'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'stress tests'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'TES'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'FIGARO'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'commerce international'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'fournisseurs critiques'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'réseaux financiers'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'infrastructures énergétiques'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'points critiques'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'pertes indirectes'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'délais de rétablissement'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'valeur économique de la redondance'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'disparition des tâches juniors'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'rupture des parcours d'apprentissage'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'perte du savoir tacite'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'raréfaction de l'expertise humaine indépendante'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'stocks de compétences par expérience'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'flux de formation, départs, promotion et dépréciation'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'besoins minimaux de redondance'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'pyramides des âges'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'apprentissage'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'formations'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'recrutements par séniorité'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'certifications'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'incidents opérationnels'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'ruptures de production d'expertise'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'délai avant pénurie critique'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'coût du maintien des savoir-faire'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'motivation intrinsèque/extrinsèque'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'identité professionnelle'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'reconnaissance sociale'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'compétition positionnelle'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'sentiment d'utilité'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'adaptation hédonique'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'autonomie'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'compétence'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'appartenance'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'cadres Deci/Ryan, Jahoda, Hirsch, Festinger'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'comparaisons longitudinales et expériences si identification admissible'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'scénarios qualitatifs par défaut'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'European Social Survey (ESS)'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'World Values Survey (WVS)'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'Eurofound'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'enquêtes Emploi du temps'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'expérimentations de revenu garanti'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'usages du temps'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'participation sociale'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'bien-être'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'engagement volontaire'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'déplacement des aspirations'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'fécondité'. Preserve canonical obligation and target G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'sécurité économique'. Preserve canonical obligation and target G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'coût du logement'. Preserve canonical obligation and target G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'mobilité'. Preserve canonical obligation and target G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'structure familiale'. Preserve canonical obligation and target G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'vieillissement'. Preserve canonical obligation and target G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'évolution des préférences'. Preserve canonical obligation and target G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'projections par cohortes démographiques'. Preserve canonical obligation and target G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'scénarios de fécondité'. Preserve canonical obligation and target G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'modèles conditionnels de comportements'. Preserve canonical obligation and target G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'Insee'. Preserve canonical obligation and target G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'ONU'. Preserve canonical obligation and target G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'OCDE'. Preserve canonical obligation and target G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'Eurostat'. Preserve canonical obligation and target G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'Human Fertility Database (HFD)'. Preserve canonical obligation and target G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'population active'. Preserve canonical obligation and target G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'structure des ménages'. Preserve canonical obligation and target G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'besoins de consommation'. Preserve canonical obligation and target G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'dépenses publiques'. Preserve canonical obligation and target G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'rétroactions économiques'. Preserve canonical obligation and target G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "PB01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'Acemoglu & Restrepo — Automation and New Tasks (2019): displacement and reinstatement'. Preserve canonical obligation and target G3.3/G4/G5, G2/G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'David Autor — Polarisation et économie des compétences'. Preserve canonical obligation and target G3.3/G4/G5, G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'Autor & Salomons — Is Automation Labor-Displacing?'. Preserve canonical obligation and target G3.3/G4/G5, G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'William Baumol — Différentiels de productivité et maladie des coûts'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'Wassily Leontief — Modèles entrées-sorties'. Preserve canonical obligation and target G4/G5, G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'Godley & Lavoie — Cohérence macroéconomique stocks-flux'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'Acemoglu, Carvalho, Ozdaglar & Tahbaz-Salehi — The Network Origins of Aggregate Fluctuations (2012)'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'Carvalho & Tahbaz-Salehi — Production Networks: A Primer'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'Joseph Schumpeter — Innovation et destruction créatrice'. Preserve canonical obligation and target G2/G3.3/G5, G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'Philippe Aghion — Innovation, concurrence et croissance'. Preserve canonical obligation and target G2/G3.3/G5, G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'Fred Hirsch — Raretés et biens positionnels'. Preserve canonical obligation and target G4/G5, G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'Elinor Ostrom — Gouvernance des ressources'. Preserve canonical obligation and target G3.4/G4/G5, G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'Herbert Simon — Allocation de l'attention'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'Lisanne Bainbridge — Ironies of Automation (1983)'. Preserve canonical obligation and target G3.3/G5, G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB15",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'Gary Becker — Capital humain et économie familiale'. Preserve canonical obligation and target G3.3/G5, G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB16",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'James Heckman — Formation dynamique des compétences'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB17",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'Deci & Ryan — The What and Why of Goal Pursuits (2000)'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB18",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'Marie Jahoda — Fonctions psychosociales de l'emploi'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB19",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'Leon Festinger — Comparaison sociale'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB20",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'Douglass North — Institutions et trajectoires économiques'. Preserve canonical obligation and target G4/G5, G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB21",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'Mancur Olson — Action collective et intérêts organisés'. Preserve canonical obligation and target G4/G5, G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB22",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'FMI — Broadening the Gains from Generative AI: The Role of Fiscal Policies (2024)'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB23",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'OCDE — Travaux sur concentration, marges et pouvoir de marché; corpus précis à qualifier'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB24",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'OCDE — Society at a Glance 2024: OECD Social Indicators'. Preserve canonical obligation and target G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB25",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'Brynjolfsson, Li & Raymond — Generative AI at Work'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "EX01",
+      "status": "REVIEWED_OPEN",
+      "reason": "Related scoped synthetic QA evidence observed; no empirical qualification or full mechanism closure.",
+      "next_action": "specification",
+      "evidence": [
+        {
+          "ref": "https://github.com/octave-silicium/octave-lab/actions/runs/46557511023",
+          "criterion": "Scoped exact-arithmetic, scale and direct payoff QA; no scientific qualification",
+          "date": "2026-12-01",
+          "reviewer": "Assistant; execution logs inspected, not independent review"
+        }
+      ]
+    },
+    {
+      "id": "EX02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: example 'Prix 100→20 EUR, coût complet 90→5, résultat unitaire 10→15, marge 10→75 %; tester concurrence, volume, coûts et rentes.'. Preserve canonical obligation and target G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: example 'Revenu 2500→1200 EUR, dépenses 2000→500, reste à vivre 500→700; tester logement, paniers et redistribution.'. Preserve canonical obligation and target G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX04",
+      "status": "REVIEWED_OPEN",
+      "reason": "Related scoped synthetic QA evidence observed; no empirical qualification or full mechanism closure.",
+      "next_action": "specification",
+      "evidence": [
+        {
+          "ref": "https://github.com/octave-silicium/octave-lab/actions/runs/46557511023",
+          "criterion": "Scoped exact-arithmetic, scale and direct payoff QA; no scientific qualification",
+          "date": "2026-12-01",
+          "reviewer": "Assistant; execution logs inspected, not independent review"
+        }
+      ]
+    },
+    {
+      "id": "EX05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: example 'O1 tâche/qualité/travail résiduel; O2 réorganisation, paie, marge, investissement et prix; O3 concurrence, marché, fournisseurs/clients; O4 ménages, consommation, fiscalité, finance, emploi indirect; O5 concentration, reconversion, formation; O6+ institutions, redistribution, démographie; ordres relatifs et rétroactions.'. Preserve canonical obligation and target G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: axis 'Substitution dynamique capital-travail'. Preserve canonical obligation and target G3.3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "A2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: axis 'Automatisation récursive des nouveaux métiers'. Preserve canonical obligation and target G2/G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "A3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: axis 'Dépréciation du capital humain'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: axis 'Soutenabilité fiscale post-salariat'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: axis 'Formation et déplacement des rentes'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: axis 'Demande solvable et distribution des revenus'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B4",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: axis 'Raretés et inflation sectorielle'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: axis 'Concentration du capital et du pouvoir'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: axis 'Résilience des réseaux productifs'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: axis 'Transmission intergénérationnelle'. Preserve canonical obligation and target G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "D1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: axis 'Motivation, statut et cohésion'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "D2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: axis 'Démographie et culture'. Preserve canonical obligation and target G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "HA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: objection 'Raretés physiques résiduelles'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: objection 'Prix, profits et assiettes fiscales'. Preserve canonical obligation and target G3.4/G4/G5, G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: objection 'Allocation des biens rares et gouvernance sans prix'. Preserve canonical obligation and target G4/G5, G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: objection 'Logement, foncier et pouvoir d'achat territorial'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: objection 'Motivations et activité non rémunérée'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: objection 'Atrophie cognitive et erreurs invisibles'. Preserve canonical obligation and target G3.3/G5, G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: objection 'Gouvernance, maintenance et décisions de production'. Preserve canonical obligation and target G3.4/G4/G5, G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: objection 'Financement du revenu universel et ordres de grandeur'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: objection 'Concentration du capital et du contrôle'. Preserve canonical obligation and target G3.4/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: objection 'Fragilité systémique et défaillances communes'. Preserve canonical obligation and target G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: objection 'Incitations à innover et entretien long terme'. Preserve canonical obligation and target G2/G3.3/G5, G3.4/G4/G5, G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: objection 'Cohésion sociale et compétition de statut'. Preserve canonical obligation and target G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: objection 'Transmission intergénérationnelle du savoir'. Preserve canonical obligation and target G3.3/G5, G2/G3.3/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: objection 'Démographie et dynamiques culturelles'. Preserve canonical obligation and target G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "S1",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S2",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S3",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S4",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S5",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: scenario 'Blocage structurel'. Preserve canonical obligation and target G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S6",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: scenario 'Post-travail viable'. Preserve canonical obligation and target G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Automatisation récursive de la R&D'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Rendements décroissants de l'intelligence'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Loi du maillon faible'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Obsolescence accélérée du capital'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Anticipation de l'obsolescence'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Vitesse de saturation technologique'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Cannibalisation technologique'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Saturation endogène'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Élasticité dynamique'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Effets rebond indirects'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Effet de substitution entre marchés'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Budget temporel humain'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Production domestique autonome'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Décommercialisation'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH15",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Biens positionnels'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH16",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Demande intermédiaire des agents IA'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH17",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Saturation qualitative'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH18",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Destruction créatrice accélérée'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH19",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Arbitrage construire ou acheter'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH20",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Dévalorisation du capital immatériel'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH21",
+      "status": "REVIEWED_OPEN",
+      "reason": "Related scoped synthetic QA evidence observed; no empirical qualification or full mechanism closure. Prior partial reference status preserved.",
+      "next_action": "original_references",
+      "evidence": [
+        {
+          "ref": "https://github.com/octave-silicium/octave-lab/actions/runs/46557511023",
+          "criterion": "Scoped exact-arithmetic, scale and direct payoff QA; no scientific qualification",
+          "date": "2026-12-01",
+          "reviewer": "Assistant; execution logs inspected, not independent review"
+        }
+      ]
+    },
+    {
+      "id": "GAP02-PH22",
+      "status": "REVIEWED_OPEN",
+      "reason": "Related scoped synthetic QA evidence observed; no empirical qualification or full mechanism closure. Prior partial reference status preserved.",
+      "next_action": "original_references",
+      "evidence": [
+        {
+          "ref": "https://github.com/octave-silicium/octave-lab/actions/runs/46557511023",
+          "criterion": "Scoped exact-arithmetic, scale and direct payoff QA; no scientific qualification",
+          "date": "2026-12-01",
+          "reviewer": "Assistant; execution logs inspected, not independent review"
+        }
+      ]
+    },
+    {
+      "id": "GAP02-PH23",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Désintermédiation algorithmique'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH24",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Manipulation de la demande'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH25",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Déplacement des rentes'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH26",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Demi-vie économique des compétences'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH27",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Automatisation plus rapide que la reconversion'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH28",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Déqualification sans destruction d'emploi'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH29",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Chômage invisible'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH30",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH31",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Effondrement des filières d'apprentissage'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH32",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Travail humain incorporé'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH33",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Seuil minimal d'intervention humaine'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH34",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Substitution par le travail gratuit'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH35",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Hystérèse du marché du travail'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH36",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Déflation par la dette'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH37",
+      "status": "REVIEWED_OPEN",
+      "reason": "Related scoped synthetic QA evidence observed; no empirical qualification or full mechanism closure. Prior partial reference status preserved.",
+      "next_action": "original_references",
+      "evidence": [
+        {
+          "ref": "https://github.com/octave-silicium/octave-lab/actions/runs/46557511023",
+          "criterion": "Scoped exact-arithmetic, scale and direct payoff QA; no scientific qualification",
+          "date": "2026-12-01",
+          "reviewer": "Assistant; execution logs inspected, not independent review"
+        }
+      ]
+    },
+    {
+      "id": "GAP02-PH38",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Divergence entre économie réelle et financière'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH39",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Épargne de précaution anticipatoire'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH40",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Surinvestissement et surcapacités'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH41",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Actifs échoués'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH42",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Rigidités nominales'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH43",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Découplage PIB et bien-être'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH44",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Fuite internationale des gains'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH45",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Divergence des prix relatifs'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH46",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Décorrélation emploi-protection sociale'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH47",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Capitalisation des transferts'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH48",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Concentration du pouvoir décisionnel'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH49",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Allocation non marchande'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH50",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Économie du temps libéré'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH51",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Transformation des préférences'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH52",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Désynchronisation institutionnelle'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH53",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Économie de la longévité'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH54",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: phenomenon 'Dépendance civilisationnelle aux infrastructures'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU01",
+      "status": "REVIEWED_OPEN",
+      "reason": "Related scoped synthetic QA evidence observed; no empirical qualification or full mechanism closure.",
+      "next_action": "specification",
+      "evidence": [
+        {
+          "ref": "https://github.com/octave-silicium/octave-lab/actions/runs/46557511023",
+          "criterion": "Scoped exact-arithmetic, scale and direct payoff QA; no scientific qualification",
+          "date": "2026-12-01",
+          "reviewer": "Assistant; execution logs inspected, not independent review"
+        }
+      ]
+    },
+    {
+      "id": "GAP02-OU02",
+      "status": "REVIEWED_OPEN",
+      "reason": "Related scoped synthetic QA evidence observed; no empirical qualification or full mechanism closure.",
+      "next_action": "specification",
+      "evidence": [
+        {
+          "ref": "https://github.com/octave-silicium/octave-lab/actions/runs/46557511023",
+          "criterion": "Scoped exact-arithmetic, scale and direct payoff QA; no scientific qualification",
+          "date": "2026-12-01",
+          "reviewer": "Assistant; execution logs inspected, not independent review"
+        }
+      ]
+    },
+    {
+      "id": "GAP02-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'Travail humain incorporé'. Preserve canonical obligation and target G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'Demi-vie économique des tâches'. Preserve canonical obligation and target G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'Délai reconversion-obsolescence'. Preserve canonical obligation and target G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU06",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'Dépendance salariale des ménages'. Preserve canonical obligation and target G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'Dépendance fiscale au travail'. Preserve canonical obligation and target G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'Transmission des gains'. Preserve canonical obligation and target G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'Capture territoriale de valeur'. Preserve canonical obligation and target G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'Dépendance technologique'. Preserve canonical obligation and target G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: output 'Travail résiduel incompressible'. Preserve canonical obligation and target G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'Accélération technologique'. Preserve canonical obligation and target G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP02",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'Contraction de la demande'. Preserve canonical obligation and target G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'Pression concurrentielle'. Preserve canonical obligation and target G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'Concentration du capital'. Preserve canonical obligation and target G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: model 'Stabilisation institutionnelle'. Preserve canonical obligation and target G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'Transformative AI and demand bottlenecks'. Preserve canonical obligation and target BENCH-001/G1/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'Past Automation and Future AI: How Weak Links Tame the Growth Explosion'. Preserve canonical obligation and target BENCH-001/G1/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'AI and Jobs: the role of demand'. Preserve canonical obligation and target BENCH-001/G1/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'GDP-B: Accounting for the Value of New and Free Goods in the Digital Economy'. Preserve canonical obligation and target BENCH-001/G1/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: bibliography 'Global Economic and Financial Implications of Artificial Intelligence: Lessons from a Scenario Planning Exercise'. Preserve canonical obligation and target BENCH-001/G1/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: data 'Trade in Employment (TiM) de l'OCDE'. Preserve canonical obligation and target BENCH-001/G1/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX01",
+      "status": "REVIEWED_OPEN",
+      "reason": "Material to first investigation or recent reference scope; test contract only, scientific work retained; new tests not yet verified.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: axis 'Confrontation aux modèles économiques récents de la BRI, du NBER et du FMI.'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: axis 'Qualification empirique des paramètres et des indicateurs.'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: axis 'Automatisation récursive et vitesse de création/destruction des tâches.'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: axis 'Décommercialisation, production domestique et valeur non marchande.'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: axis 'Boucles d'innovation, surinvestissement et obsolescence du capital.'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: axis 'Déflation, dette, rigidités nominales et économie ouverte.'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Outside this scoped numerical and delivery-contract QA increment: axis 'Temps libéré, longévité, évolution des préférences et institutions post-travail.'. Preserve canonical obligation and target G2/G3/G4/G5; reopen earlier if material to V3e or dependent claim.",
+      "next_action": "coverage_review",
+      "evidence": []
+    }
+  ]
+}
