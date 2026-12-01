@@ -40,3 +40,30 @@ jobs:
           name: data-catalog-existing-public-pins-sealed
           path: ${{ runner.temp }}/public-pins.cms
           retention-days: 7
+
+  crosswalk-once:
+    if: github.event_name == 'pull_request' && github.head_ref == 'integration/reconciliation-20261129'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate scientific continuity and fetch public crosswalk candidates once
+        run: |
+          set -euo pipefail
+          umask 077
+          python -m pipeline.economic_postlab_governance --receipt audits/postlab_milestones/V3E-FAP-MATRICES-20261201.json
+          python -m pipeline.economic_postlab_governance
+          python -m unittest discover -s tests -p 'test_fap_matrices*.py' -v
+          python -m pipeline.acquire_crosswalk_once --out "$RUNNER_TEMP/crosswalk-once"
+          tar -czf "$RUNNER_TEMP/crosswalk-once.tar.gz" -C "$RUNNER_TEMP/crosswalk-once" .
+          openssl cms -encrypt -binary -aes-256-gcm -outform DER -in "$RUNNER_TEMP/crosswalk-once.tar.gz" -out "$RUNNER_TEMP/crosswalk-once.cms" governance/v3c_recipient.pem
+          sha256sum "$RUNNER_TEMP/crosswalk-once.cms"
+          rm -rf "$RUNNER_TEMP/crosswalk-once" "$RUNNER_TEMP/crosswalk-once.tar.gz"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: crosswalk-originals-once-sealed
+          path: ${{ runner.temp }}/crosswalk-once.cms
+          retention-days: 7

@@ -12,11 +12,12 @@ def read_pinned(path,sha):
     return raw
 
 class WorkExplorer:
-    def __init__(self,onet=None,rome=None,esco=None,ratings=None,technology=None,native_context=None):
+    def __init__(self,onet=None,rome=None,esco=None,ratings=None,technology=None,native_context=None,fap_matrices=None):
         self.onet=onet;self.rome=rome;self.esco=esco;self.ratings=ratings;self.lock=threading.RLock()
         if technology is not None and technology.graph is not onet:raise ValueError("TECHNOLOGY_GRAPH_MISMATCH")
         self.technology=technology
         self.native_context=native_context
+        self.fap_matrices=fap_matrices
         from .work_reverse import ReverseIndex
         self.reverse=ReverseIndex(self)
     def close(self):
@@ -72,7 +73,10 @@ class WorkExplorer:
             return {"source":source,"id":id,"label":title,"description":desc,"total":len(rows),"rows":rows[offset:offset+limit],"next_offset":offset+limit if offset+limit<len(rows) else None,"provenance":provenance,"evidence":"REFERENCE_DESCRIPTION_ONLY","actions":[],"impact_estimates":[],"publication":"BLOCK_PUBLICATION"}
     def dispatch(self,path,q):
         if path=="/api/work/sources" and not q:
-            with self.lock:return {"sources":self.sources(),**({"technology_available":True} if self.technology is not None else {}),**({"native_context_available":True} if self.native_context is not None else {})}
+            with self.lock:return {"sources":self.sources(),**({"technology_available":True} if self.technology is not None else {}),**({"native_context_available":True} if self.native_context is not None else {}),**({"fap_matrices_available":True} if self.fap_matrices is not None else {})}
+        if path.startswith("/api/work/fap-matrix/"):
+            if self.fap_matrices is None:raise ValueError("MATRIX_UNAVAILABLE")
+            with self.lock:return self.fap_matrices.dispatch(path,q)
         if path.startswith("/api/work/native-context/"):
             if self.native_context is None:raise ValueError("NATIVE_CONTEXT_UNAVAILABLE")
             with self.lock:return self.native_context.dispatch(path,q)

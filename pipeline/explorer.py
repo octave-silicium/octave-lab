@@ -122,7 +122,12 @@ def main():
             if rome is None or esco is None:raise ValueError("NATIVE_CONTEXT_REQUIRES_ROME_ESCO")
             from .native_work_context import NativeWorkContext
             native_context=NativeWorkContext.from_manifest(m["native_context"],rome=rome,esco=esco)
-        work=WorkExplorer(onet,rome,esco,ratings,technology=technology,native_context=native_context)
+        fap_matrices=None
+        if "fap_matrices" in m:
+            if esco is None:raise ValueError("MATRIX_REQUIRES_G2_SNAPSHOT")
+            from .fap_matrices import FapMatrices
+            fap_matrices=FapMatrices.from_manifest(m["fap_matrices"],esco)
+        work=WorkExplorer(onet,rome,esco,ratings,technology=technology,native_context=native_context,fap_matrices=fap_matrices)
     server=ThreadingHTTPServer(("127.0.0.1",args.port),make_handler(explorer,private,work))
     print(f"Octave Lab local : http://127.0.0.1:{server.server_port} | prêt en {time.perf_counter()-t:.2f}s",flush=True)
     try:
