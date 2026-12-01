@@ -14,3 +14,6 @@ Coffre privé versionné et historique durable, contrôle des révisions, file d
 
 ## Extension de portée 28/11/2026
 [DATA-ACQUISITION-001](DATA-ACQUISITION-001.md) ajoute découverte par publications, analyse des asymétries, six voies d'acquisition, droits par opération et sortie, stratégies de partenariats et revue des achats. Le catalogue DATA-002, les pipelines, versions et règles de promotion restent canoniques ; aucune source nouvellement admise, aucun scraping ni workflow supplémentaire activé. Priorité aux besoins de VERTICAL-001 V3e et aux droits.
+
+## 1 December 2026 — DATA-A/B scoped recovery
+[Proof](../audits/data_ab_recovery_20261201.json). Recover prior original bytes and catalog locator/state rather than re-acquire or assume historic receipts mean present originals. 79 historical sources retained, 14 explicit associations, exact sealed V3c and MMO originals plus G4 archives and GitHub snapshot hashes. Continue source-specific rights, source-native schema/versions, remaining original retrieval and controlled vault staging. No new collector, acquisition activation, public projection or empirical admission.
