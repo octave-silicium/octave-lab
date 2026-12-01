@@ -27,3 +27,6 @@ Apply the mandatory primary-source rule in EVOLUTION-001: request an indispensab
 
 ## KNOWLEDGE VAULT — reference continuity (30/11/2026)
 Before each material scientific research or development task, consult the authorized private master reference index and relevant originals through EVOLUTION-001. Update it with exact version, rights, provenance, scope, canonical IDs, source locators, review, test evidence, limitations and next action, including contradictory work and Markdown analysis. Do not equate references with archived originals or scientific approval; request indispensable missing originals from the owner. Never copy private archive identifiers/content to public GitHub. Retain existing POSTLAB/DATA/BENCH registers and priorities; no new gate or parallel scientific ledger.
+
+## Permanent product quality — 1 December 2026
+Apply the owner-approved UX-001 and PRODUCT-FIRST-001 quality requirement to every tranche: restrict scope rather than degrade quality. V4 must be a polished professional public-only investigation, with actual visual, scientific, usability, performance, security and rights evidence under existing gates. Do not equate internal prototype completion with public readiness; no new gate, framework mandate or automatic release.
