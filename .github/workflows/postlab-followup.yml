@@ -19,6 +19,8 @@ on:
       - 'pipeline/experiment_cost.py'
       - 'pipeline/economic_contracting.py'
       - 'tests/test_economic_contracting.py'
+      - 'pipeline/robot_cell_cost.py'
+      - 'tests/test_robot_cell_cost.py'
       - 'pipeline/vertical_process_cost.py'
       - 'pipeline/render_process_cost.py'
       - 'tests/test_vertical_process_cost.py'
@@ -66,3 +68,4 @@ jobs:
           python -m unittest discover -s tests -p test_render_process_supervision.py -v
 
           python -m unittest discover -s tests -p test_economic_contracting.py -v
+          python -m unittest discover -s tests -p test_robot_cell_cost.py -v
