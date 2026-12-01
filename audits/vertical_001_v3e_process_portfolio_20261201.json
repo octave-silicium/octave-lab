@@ -1,0 +1,88 @@
+{
+  "id": "V3E-PROCESS-PORTFOLIO-20261201",
+  "date": "2026-12-01",
+  "status": "SCOPED_LOCAL_PASS",
+  "baseline_commit": "48040fbf6f5a678831ad43d27885afa8dc4e2a35",
+  "prior_ci": {
+    "run_id": 46609593061,
+    "conclusion": "success"
+  },
+  "source_replay": {
+    "context_sha256": "883116ff9bf1ac7cd503bfa2d5557ceb4e9b0d693d790cfd33adcf7877bfde08",
+    "previous_process_sha256": "09b9676b2783ec4da7bc14680bcc5c135fb2d3a451d06c611064521c6319b464",
+    "tes_sha256": "7894f90661e52c24fe9391c2b3c986e5ab8133a82206b71f24f69325a6b0bfcd",
+    "onet_tables": 4,
+    "native_tasks": 18838,
+    "native_occupations": 1016
+  },
+  "portfolio": {
+    "candidates": 9,
+    "new_candidates": 8,
+    "digital": 4,
+    "physical": 5,
+    "steps": 61,
+    "transitions": 52,
+    "distinct_native_tasks": 8,
+    "distinct_native_occupations": 6,
+    "distinct_benchmarks": 7,
+    "observed_workflows": 0,
+    "qualified_eligibility": 0,
+    "estimated_impacts": 0,
+    "original_preserved": true,
+    "sha256": "f262a537c6bcb156d93ff364f62943b60eba3e8a867eda76437e147a5405850a"
+  },
+  "tes": {
+    "products": 37,
+    "buying_industries": 37,
+    "cells": 2738,
+    "context_only": true,
+    "occupation_sector_join": false
+  },
+  "software": {
+    "local_tests_passed": 16,
+    "offline_chromium_renders_passed": 8,
+    "widths": [
+      1440,
+      1280,
+      768,
+      390
+    ],
+    "themes": 2,
+    "prior_chapters_preserved": 8,
+    "html_sha256": "8999a7df439e2d378e89e447d09d794c6d079f84bbd03183eac39b982e3fd3be",
+    "http_e2e": false,
+    "manual_accessibility": false,
+    "web_vitals": false,
+    "independent_acceptance": false
+  },
+  "vault": {
+    "sources": 83,
+    "historical_sources": 79,
+    "references": 449,
+    "stored_references": 445,
+    "objects": 85,
+    "active_sources": 0,
+    "added_references": 4,
+    "previous_head": "8fefd7ed3abbfb369f1258893daf97961feb35f25515bef965823f063c6ca28e",
+    "head": "737aad559de22c1fd303ed739ad6efb89845429232d0e2091e80db3d2aa3ada2",
+    "encrypted_delta_sha256": "437f8fdbccd519b22f93e36435cc03edc9c8994f0e989e32db9c8dccabd105e9",
+    "exact_owner_only_readback": true,
+    "authenticated_decryption": true,
+    "independent_schema_compatible_sql_replay": true,
+    "canonical_vault_implementation_retest": false,
+    "sqlite_quick_check": "ok",
+    "foreign_key_violations": 0
+  },
+  "private_receipt_sha256": "93f74857a33cb14107ae6302c429bcf10f8ca661ffb6b76dfdeec2cdd270012b",
+  "postlab": {
+    "obligations": 383,
+    "ledger_changed": false,
+    "receipt": "audits/postlab_milestones/V3E-PROCESS-PORTFOLIO-20261201.json"
+  },
+  "limits": [
+    "No observed workplace workflow, verified French occupation-sector mapping, eligibility, economic rate transfer or impact estimation.",
+    "No server route or HTTP E2E; offline Chromium only. No scientific, rights, security or product acceptance.",
+    "No new source, engine, gate, activation, merge, production or publication."
+  ],
+  "ci": "PENDING_AT_WRITE"
+}
