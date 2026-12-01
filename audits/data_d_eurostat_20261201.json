@@ -1,0 +1,49 @@
+{
+  "id": "DATA-D-EUROSTAT-20261201",
+  "status": "ALL_FIVE_DATASETS_RECOVERED_CURRENT_SCOPE_STORAGE_VERIFIED",
+  "date": "2026-12-01",
+  "sources": 79,
+  "asset_references": 325,
+  "stored_references": 321,
+  "objects": 54,
+  "eurostat_asset": "R0325",
+  "dataset": "ISOC_EB_AI",
+  "bytes": 1064729,
+  "sha256": "5c8d7f499bc36b74cbc2e8598fdff24e5c51087cffd99d0c829d2b12da95f9a7",
+  "source_updated": "2026-06-15T11:00:00+0200",
+  "native_cells": 72527,
+  "numeric_observations": 70756,
+  "geographies": 36,
+  "years": [
+    "2021",
+    "2023",
+    "2024",
+    "2025"
+  ],
+  "quality": {
+    "DESCRIPTIVE_ONLY": 69866,
+    "WITHHELD": 1771,
+    "REVIEW_REQUIRED": 861,
+    "RESTRICTED": 29
+  },
+  "historical_scope_cells": 2930,
+  "catalog_sha256": "5c973ff3da6080eb0f413b8c5c236432f8a4ec9ab0236cd579187c1c89dfbcee",
+  "encrypted_bytes": 200578676,
+  "encrypted_sha256": "506903c9a3dff980e2b58746eac5b07c2bceeb7142efa99f22c78932f8ad24d9",
+  "private_drive_parts": 5,
+  "private_drive_readback_exact": true,
+  "private_drive_authenticated_decryption_exact": true,
+  "local_restore_pass": true,
+  "historical_originals_unrecovered": [
+    "R0168",
+    "R0169"
+  ],
+  "limitations": [
+    "Historical Eurostat filtered response and historical Urssaf byte identity remain unproven; both datasets now covered by archived new exports.",
+    "Full Eurostat export native-validated but not staged under narrower registry provenance; no automatic analytical admission or publication.",
+    "ESCO Local API remains external metadata-only; FAP aggregate reference represents stored members."
+  ],
+  "active_sources": 0,
+  "publication_authorized": false,
+  "postlab_obligations": 383
+}
