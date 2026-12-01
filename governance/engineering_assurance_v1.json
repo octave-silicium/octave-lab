@@ -91,6 +91,12 @@
           "criterion": "836 tests and architecture/POSTLAB/negative release checks; scope-specific full acceptance not established",
           "date": "2026-12-01",
           "reviewer": "Assistant log readback; not independent review"
+        },
+        {
+          "ref": "https://github.com/octave-silicium/octave-lab/actions/runs/46558176023",
+          "criterion": "841-test combined regression, five VERTICAL QA tests, architecture/POSTLAB/negative release checks; overall qualification remains partial",
+          "date": "2026-12-01",
+          "reviewer": "Assistant log readback; not independent review"
         }
       ]
     },
@@ -123,6 +129,12 @@
         {
           "ref": "https://github.com/octave-silicium/octave-lab/actions/runs/46557511023",
           "criterion": "Exact conditional rebate/automation and labor-hour invariants; broader coupling and empirical qualification remain open",
+          "date": "2026-12-01",
+          "reviewer": "Assistant log readback; not independent review"
+        },
+        {
+          "ref": "https://github.com/octave-silicium/octave-lab/actions/runs/46558176023",
+          "criterion": "288 synthetic scenario configurations, direct accounting/NPV and boundary checks; broader empirical and coupling evidence remains open",
           "date": "2026-12-01",
           "reviewer": "Assistant log readback; not independent review"
         }

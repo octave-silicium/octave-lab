@@ -32,3 +32,49 @@ class MatrixTest(unittest.TestCase):
     def test_map_pointer_escaping(self):
         rows=project_document("z","g.json",{"entries":{"a/b~c":"v"}},("entries",),"abc")
         self.assertEqual(rows[0]["source"]["pointer"],"/entries/a~1b~0c")
+
+
+class C2MatrixTest(unittest.TestCase):
+    def fixtures(self):
+        main={"axes":[{"id":"A1","concept":"axis"}],"entries":[],"scenarios":[]}
+        detail={"axes":[{"id":"A1","phenomena":["effect"],"models":[],"data_sources":[],"outputs":[]}],
+                "bibliography":[],"examples":[]}
+        gap={"entries":[{"id":"GAP02-PH01","kind":"phenomenon","label":"gap","refs":["A1","M001"]}]}
+        ledger={"entries":[{"id":"A1","label":"axis","kind":"axis"},{"id":"A1-PH01","label":"effect","kind":"phenomenon"},
+                           {"id":"GAP02-PH01","label":"gap","kind":"phenomenon"}]}
+        return main,detail,gap,ledger
+    def test_exact_origins_and_refusal(self):
+        from tools.requirements_matrix import postlab_origins,bind_postlab_origins
+        main,detail,gap,ledger=self.fixtures()
+        origins=postlab_origins(main,detail,gap)
+        rows=project_document("postlab","ledger.json",ledger,("entries",),"abc")
+        bindings=bind_postlab_origins(rows,origins,"abc")
+        self.assertEqual(len(bindings),3)
+        self.assertEqual(origins["A1-PH01"]["pointer"],"/axes/0/phenomena/0")
+        self.assertEqual(origins["GAP02-PH01"]["pointer"],"/entries/0")
+        with self.assertRaisesRegex(ValueError,"coverage"): bind_postlab_origins(rows[:-1],origins,"abc")
+        rows[0]["record"]["label"]="changed"
+        with self.assertRaisesRegex(ValueError,"label/kind"): bind_postlab_origins(rows,origins,"abc")
+    def test_declared_links_avoid_alias_ambiguity(self):
+        from tools.requirements_matrix import c2_declared_links
+        main,detail,gap,ledger=self.fixtures()
+        rows=project_document("postlab","l.json",ledger,("entries",),"abc")
+        rows+=project_document("postlab_definition","d.json",main,("axes",),"abc")
+        rows+=project_document("postlab_gap","g.json",gap,("entries",),"abc")
+        rows+=project_document("architecture","a.json",{"mechanisms":[{"id":"M001"}]},("mechanisms",),"abc")
+        links,unresolved=c2_declared_links(rows)
+        self.assertFalse(unresolved)
+        self.assertEqual({x["target"] for x in links},{"postlab:entries:A1","architecture:mechanisms:M001"})
+        rows=[x for x in rows if x["namespace"]!="architecture"]
+        _,unresolved=c2_declared_links(rows)
+        self.assertEqual(unresolved[0]["declared_target"],"M001")
+    def test_reference_status_never_adjudicated(self):
+        from tools.requirements_matrix import reference_inventory
+        obj={"requirements":[{"id":"QA","evidence":[{"ref":"tests/test_x.py"},
+            {"ref":"https://example.org/source"},{"ref":"missing.py"}]}]}
+        rows=project_document("engineering","e.json",obj,("requirements",),"abc")
+        refs=reference_inventory(rows,{"tests/test_x.py":"blob123"})
+        self.assertEqual([x["reference_status"] for x in refs],[
+            "TRACKED_AT_PINNED_COMMIT","EXTERNAL_LOCATOR_NOT_FETCHED","UNRESOLVED_LOCATOR"])
+        self.assertEqual(refs[0]["git_object"],"blob123")
+        self.assertTrue(all(x["evidence_adjudicated"] is False for x in refs))

@@ -140,12 +140,157 @@ def build(ref):
                       "References and source status are not proof of implementation. Unnamed array identity changes when its content changes.",
                       "Review source revisions, evidence, runtime applicability and rights separately."]}
 
+# C2: additive current-state projection. Historical C1 build(ref) stays unchanged.
+C2_SPECS = {
+ "postlab": ("postlab_followup_v1.json", ("entries",)),
+ "postlab_gap": ("postlab_gap_002_v1.json", ("entries",)),
+ "postlab_definition": ("postlab_contradictory_v1.json", ("axes","entries","scenarios")),
+ "postlab_detail": ("postlab_contradictory_detail_v1.json", ("axes","bibliography","examples")),
+ "software": ("software_architecture_v1.json", ("contracts",)),
+}
+
+def postlab_origins(main, detail, gap):
+    """Exact source locators, following canonical POSTLAB identities."""
+    origins={}
+    def add_origin(id,path,pointer,value,label,kind):
+        if id in origins: raise ValueError("Duplicate POSTLAB origin "+id)
+        origins[id]={"path":"governance/"+path,"pointer":pointer,
+                     "sha256":digest(value),"label":label,"kind":kind}
+    for i,axis in enumerate(detail["axes"]):
+        for field,kind,code in (("phenomena","phenomenon","PH"),("models","model","MO"),
+                               ("data_sources","data","DA"),("outputs","output","OU")):
+            for n,value in enumerate(axis[field]):
+                add_origin(f'{axis["id"]}-{code}{n+1:02d}',"postlab_contradictory_detail_v1.json",
+                           f"/axes/{i}/{field}/{n}",value,value,kind)
+    for i,value in enumerate(detail["bibliography"]):
+        add_origin(value["id"],"postlab_contradictory_detail_v1.json",f"/bibliography/{i}",
+                   value,value["author"]+" — "+value["title"],"bibliography")
+    for i,value in enumerate(detail["examples"]):
+        add_origin(f"EX{i+1:02d}","postlab_contradictory_detail_v1.json",f"/examples/{i}",value,value,"example")
+    for field,kind,key in (("axes","axis","concept"),("entries","objection","concept"),("scenarios","scenario","name")):
+        for i,value in enumerate(main[field]):
+            add_origin(value["id"],"postlab_contradictory_v1.json",f"/{field}/{i}",value,value[key],kind)
+    for i,value in enumerate(gap["entries"]):
+        add_origin(value["id"],"postlab_gap_002_v1.json",f"/entries/{i}",value,value["label"],value["kind"])
+    return origins
+
+def bind_postlab_origins(rows, origins, revision):
+    by_id={r["record"]["id"]:r for r in rows if r["namespace"]=="postlab"}
+    if set(by_id)!=set(origins):
+        raise ValueError("POSTLAB origin coverage mismatch")
+    result=[]
+    for id,row in sorted(by_id.items()):
+        origin=origins[id]
+        if (row["record"]["label"],row["record"]["kind"])!=(origin["label"],origin["kind"]):
+            raise ValueError("POSTLAB origin label/kind mismatch "+id)
+        result.append({"row":row["id"],"origin":{**origin,"commit":revision},
+                       "semantic_review":"NOT_ADJUDICATED"})
+    return result
+
+def c2_declared_links(rows):
+    """Resolve explicit IDs by namespace, without asserting equivalence."""
+    lookup={}
+    for row in rows:
+        rec=row["record"]
+        if isinstance(rec,dict) and isinstance(rec.get("id"),str):
+            lookup.setdefault(rec["id"],[]).append(row)
+    links=[]; unresolved=[]
+    namespaces={"mechanisms":{"architecture"},"engines":{"architecture"},
+                "limitations":{"limitations"},"shapiro":{"shapiro"},
+                "transversal":{"transversal"},"axes":{"postlab"}}
+    for row in rows:
+        rec=row["record"]
+        if row["namespace"] not in C2_SPECS or not isinstance(rec,dict): continue
+        for field in ("mechanisms","engines","limitations","shapiro","transversal","axes","refs"):
+            values=rec.get(field,[])
+            if not isinstance(values,list): continue
+            for value in values:
+                if not isinstance(value,str): continue
+                allowed=namespaces.get(field,{"architecture","limitations","shapiro","transversal","postlab"})
+                matches=[x["id"] for x in lookup.get(value,[]) if x["namespace"] in allowed]
+                item={"source":row["id"],"field":field,"declared_target":value,
+                      "relation":"DECLARED_NOT_SEMANTICALLY_ADJUDICATED"}
+                if len(matches)==1: links.append({**item,"target":matches[0]})
+                else: unresolved.append({**item,"matches":matches})
+    return links,unresolved
+
+def reference_inventory(rows, tracked):
+    """A pinned path or external locator is not substantive proof."""
+    found=[]
+    def add_ref(row,field,ref,record):
+        if not isinstance(ref,str) or not ref.strip(): return
+        if ref.startswith(("https://","http://")):
+            status="EXTERNAL_LOCATOR_NOT_FETCHED"
+        elif ref in tracked:
+            status="TRACKED_AT_PINNED_COMMIT"
+        else:
+            status="UNRESOLVED_LOCATOR"
+        found.append({"row":row["id"],"field":field,"ref":ref,"reference_status":status,
+                      "git_object":tracked.get(ref),"declared_record":record,
+                      "evidence_adjudicated":False})
+    for row in rows:
+        rec=row["record"]
+        if not isinstance(rec,dict): continue
+        for field in ("evidence","closure_evidence"):
+            for value in rec.get(field,[]) if isinstance(rec.get(field),list) else []:
+                if isinstance(value,dict): add_ref(row,field,value.get("ref"),value)
+                elif isinstance(value,str): add_ref(row,field,value,value)
+        steps=rec.get("steps",{})
+        if isinstance(steps,dict):
+            for name,step in sorted(steps.items()):
+                for value in step.get("evidence",[]):
+                    if isinstance(value,dict): add_ref(row,"steps/"+name+"/evidence",value.get("ref"),value)
+        if row["namespace"]=="software":
+            for value in rec.get("existing",[]): add_ref(row,"existing_code_anchor",value,value)
+    return found
+
+def build_c2(ref):
+    from pipeline.economic_postlab_governance import validate as validate_postlab
+    out=build(ref)
+    revision=out["summary"]["revision"]
+    objects={}
+    for ns,(name,fields) in C2_SPECS.items():
+        path="governance/"+name
+        raw=git("show",revision+":"+path)
+        obj=json.loads(raw); objects[ns]=obj
+        part=project_document(ns,path,obj,fields,revision)
+        out["rows"].extend(part)
+        out["sources"].append({"path":path,"version":obj.get("version"),
+            "sha256":hashlib.sha256(raw.encode()).hexdigest(),"rows":len(part),
+            "metadata_and_unprojected_fields":sorted(set(obj)-set(fields))})
+    ledger=objects["postlab"]; main=objects["postlab_definition"]
+    detail=objects["postlab_detail"]; gap=objects["postlab_gap"]
+    continuity=validate_postlab(main,detail,ledger,gap)
+    origins=bind_postlab_origins(out["rows"],postlab_origins(main,detail,gap),revision)
+    validate(out["rows"])
+    links,unresolved=c2_declared_links(out["rows"])
+    tracked={}
+    for line in git("ls-tree","-r",revision).splitlines():
+        meta,path=line.split("\t",1)
+        mode,kind,sha=meta.split()
+        if kind=="blob": tracked[path]=sha
+    refs=reference_inventory(out["rows"],tracked)
+    out.update({"postlab_origin_bindings":origins,"c2_declared_links":links,
+                "c2_unresolved_links":unresolved,"reference_inventory":refs})
+    out["summary"].update({"rows":len(out["rows"]),"sources":len(out["sources"]),
+         "by_namespace":dict(sorted(Counter(r["namespace"] for r in out["rows"]).items())),
+         "postlab":continuity,"postlab_origin_bindings":len(origins),
+         "c2_declared_links":len(links),"c2_unresolved_links":len(unresolved),
+         "reference_status":dict(sorted(Counter(x["reference_status"] for x in refs).items())),
+         "evidence_adjudicated":False})
+    out["limits"] += ["C2 binds current POSTLAB source records and selected software contracts, with aliases kept as separate records.",
+        "GAP-002 axis grouping may be unresolved as an ID; explicit declarations are not semantic equivalence.",
+        "Local Git blob identity is path presence only; external locators are not fetched. No independent review, empirical validation, full private decision archive or product release approval."]
+    return out
+
+
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("--ref",required=True)
     p.add_argument("--output",required=True,type=Path)
+    p.add_argument("--c2",action="store_true",help="Include current POSTLAB/source and software trace projection")
     a=p.parse_args()
-    out=build(a.ref)
+    out=build_c2(a.ref) if a.c2 else build(a.ref)
     a.output.write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print("AUDIT_C_SUMMARY="+json.dumps(out["summary"],sort_keys=True))
 if __name__=="__main__": main()

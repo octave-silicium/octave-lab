@@ -56,6 +56,9 @@ jobs:
       - run: python -m unittest discover -s tests -p test_requirements_matrix.py -v
       - name: Build canonical requirements projection
         run: python -m tools.requirements_matrix --ref 44391d2e9eeb5546ee9ed3aa999238e96b5bf949 --output requirements-matrix.json
+      - name: Build current C2 traceability projection
+        if: github.ref == 'refs/heads/integration/reconciliation-20261129'
+        run: python -m tools.requirements_matrix --ref HEAD --c2 --output requirements-matrix-c2.json
       - run: python -m unittest discover -s tests -p test_security_triage.py -v
       - name: Read-only security triage of pinned public baseline
         run: python -m tools.security_triage --ref eb4098c138a66add3143aef3aa29428fa70047c6 --output security-triage.json
@@ -100,6 +103,7 @@ jobs:
             outbound-ci-inventory.json
             security-triage.json
             requirements-matrix.json
+            requirements-matrix-c2.json
             audit-b3-review.json
             audit-b2-review.json
             limitation-triage.json
