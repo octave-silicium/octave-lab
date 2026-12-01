@@ -1,0 +1,82 @@
+{
+  "id": "V3E-ROBOT-REFERENCES-20261202",
+  "date": "2026-12-02",
+  "baseline_commit": "a1e69e642839b39addc5197b51de70e02507a446",
+  "scope": "Resolve two primary text access blockers, review source methods and independently recompute selected published aggregate arithmetic only. Not a new engine, target calibration or rights admission.",
+  "publication": "BLOCK_PUBLICATION",
+  "sources": [
+    {
+      "doi": "10.3390/robotics10010033",
+      "year": 2021,
+      "pages": 18,
+      "bytes": 1350572,
+      "original": "Owner-provided archived original retrieved; PDF text and equation page rendered; byte hash verified privately, not compared to independent publisher bytes",
+      "rights": "CC BY 4.0 stated; third-party database/code rights separate",
+      "method": "UR5 simulated pick-and-place, robot dynamics eq 1–9, estimated motor/gear characteristics, no recuperation, Weibull fit eq 10–12, corrective renewal Monte Carlo, LCC eq13, LCA eq14. 100000 samples; 336 parametric configurations (21 weights × 16 cycle times), not observed plant data.",
+      "replay": {
+        "hours": 36000,
+        "cycle_seconds": 6,
+        "workpiece_kg": 2,
+        "nominal_cycles": 21600000,
+        "energy_kwh": 6913,
+        "assumed_acquisition_eur": 35000,
+        "assumed_large_joint_eur": 1500,
+        "assumed_small_joint_eur": 1000,
+        "tariff_eur_per_kwh": 0.186,
+        "calculated_no_repair_cost_eur": 36285.818,
+        "reported_no_repair_cost_eur": 36289,
+        "difference_eur": 3.182,
+        "calculated_co2e_kg": 4236.0067,
+        "reported_co2e_kg": 4237,
+        "nominal_cost_per_cycle_eur": 0.0016798989814814814,
+        "base_energy_kwh": 3600,
+        "base_energy_share": 0.5207579921886302,
+        "listed_case_probability_percent": 97.3,
+        "omitted_mass_percent": 2.7,
+        "weibull_survival_at_L50": 0.4984963766516141
+      },
+      "limitations": [
+        "Table 4 rounded-input arithmetic does not exactly reproduce reported numbers; unresolved rounding or input precision, retain both.",
+        "Equation 8 integral lacks explicit cycle-duration normalization relative to rated load in eq7; visually checked page 4; dimensional ambiguity requires source code/author clarification, not silently corrected.",
+        "Equation 12 independence assumption and reducer-only reliability, perfect component replacement, negligible repair time and 100% availability, no quality losses, no labor, no disposal, no degradation/performance or environment effects.",
+        "Monte Carlo stopping draw wording requires clarify count of failures within horizon (exclude overshoot); no source code, actual trajectories, raw measured life tests or ecoinvent dataset replay.",
+        "Nominal cycles are not accepted good units, 36,000 operating hours not an economic lifespan."
+      ],
+      "decision": "Adopt conceptual covariates and uncertainty/quality gates; do not activate Weibull or cost coefficients as generic target estimates; compare validated availability/quality and repair-aware models."
+    },
+    {
+      "doi": "10.1016/j.procir.2016.11.129",
+      "year": 2016,
+      "pages": 6,
+      "bytes": 1130371,
+      "original": "Owner-provided archived original retrieved; PDF text and figure 3 rendered; byte hash verified privately",
+      "rights": "CC BY-NC-ND 4.0 stated; no commercial redistribution or modified article distribution under this licence; independent factual analysis/implementation distinct, rights review required",
+      "method": "Literature model comparison, manufacturer experts, six key persons interviewed at two large customer companies; only company A reliable quantitative ERP data, 20 arc-welding robots over 5 years. Company B machine-tending lacked reliable data. Ownership, operation and disposal; simplified NPV prototype uses acquisition + operator wages + spares + energy.",
+      "reported_shares": {
+        "denominator": "eight operational cost drivers only, not TCO including purchase",
+        "operator": "over 61%",
+        "spares": 16.3,
+        "energy": 9.8,
+        "other_five": 12.8,
+        "operator_implied_rounded": 61.1
+      },
+      "limitations": [
+        "No raw ERP records, dispersion, sample representativeness or independent validation. No robot-specific current absolute cost estimate.",
+        "Simplified template omits relevant cost categories; avoid assuming operator labor disappears or adding lost revenue to unit-cost numerator if already captured by volume/margin.",
+        "Fig 3 labels include training while Table 2 names maintenance-related OEE; reconcile native cost taxonomy before any data mapping."
+      ],
+      "decision": "Retain cost breakdown, payment alternatives and end-of-life; do not apply shares to other tasks or use them as calibration defaults. Reuse existing firm cash-flow engine for discounted evaluation after field data and category reconciliation."
+    }
+  ],
+  "tests": {
+    "scope": "Independent arithmetic recomputed from printed inputs, not full source code replication; no new model code or full CI run in this tranche"
+  },
+  "target": {
+    "processes": 9,
+    "unknown_inputs": 140,
+    "new_calibrations": 0,
+    "impact_estimates": 0
+  },
+  "postlab_obligations": 383,
+  "next": "Obtain trajectory/reducer validation and maintenance event logs, installed prices, power, quality, paid labor, actual repairs and downtime, rights; reconcile G3.3 and qualify data, then break-even/adoption, demand/rebound, propagation."
+}
