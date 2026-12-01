@@ -65,11 +65,27 @@
         "Simplified template omits relevant cost categories; avoid assuming operator labor disappears or adding lost revenue to unit-cost numerator if already captured by volume/margin.",
         "Fig 3 labels include training while Table 2 names maintenance-related OEE; reconcile native cost taxonomy before any data mapping."
       ],
-      "decision": "Retain cost breakdown, payment alternatives and end-of-life; do not apply shares to other tasks or use them as calibration defaults. Reuse existing firm cash-flow engine for discounted evaluation after field data and category reconciliation."
+      "decision": "Retain cost breakdown, payment alternatives and end-of-life; do not apply shares to other tasks or use them as calibration defaults. Reuse existing firm cash-flow engine for discounted evaluation after field data and category reconciliation.",
+      "replay": {
+        "locator": "p.750 fig.5, locally rendered at 240 dpi",
+        "basis": "Visible prototype inputs dated 2015-06-14; no workbook, not verified historical raw records",
+        "currency": "SEK",
+        "life_years": 5,
+        "discount_rate": 0.08,
+        "initial_price": 200000,
+        "annual_energy": 31500,
+        "annual_spares": 52320,
+        "annual_operator_wage": 195700,
+        "annual_cost_sum": 279520,
+        "reported_tco": 1221776,
+        "standard_initial_t0_end_year_annuity": 1316042.3095640664,
+        "delta_standard_minus_reported": 94266.3095640664,
+        "conclusion": "Unreconciled difference under stated independent convention; missing workbook/formula/timing, not proof of error. No use as calibrated benchmark."
+      }
     }
   ],
   "tests": {
-    "scope": "Independent arithmetic recomputed from printed inputs, not full source code replication; no new model code or full CI run in this tranche"
+    "scope": "Independent arithmetic recomputed from printed inputs, not full source code replication; no new model code or full CI run in this tranche Figure 5 values inspected visually at 240 dpi and standard t0 + five end-year discounted costs independently computed with Decimal; difference explicitly retained."
   },
   "target": {
     "processes": 9,
