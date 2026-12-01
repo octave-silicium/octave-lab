@@ -764,7 +764,7 @@
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
       "status": "IN_PROGRESS",
-      "next_action": "rights_qualification and independent survey comparability review; obtain actual task/process adoption data before calibration",
+      "next_action": "Rights and comparability review; distinguish provider usage from firm adoption, demonstrated capability and substitution; qualify field data before calibration",
       "steps": {
         "dataset_identification": {
           "status": "IN_PROGRESS",
@@ -785,6 +785,12 @@
               "criterion": "Two exact archived Eurostat source payloads replayed; 144 selected native cells, four withheld; no rights or admission decision.",
               "date": "2026-12-01",
               "reviewer": "Assistant — local native replay"
+            },
+            {
+              "ref": "audits/l01_acquisition_20261201.json",
+              "criterion": "Anthropic global first-party API aggregate exact archive; 2425 native O*NET task ID and text matches, 2 unmatched.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — source acquisition and scoped replay"
             }
           ]
         },
@@ -800,6 +806,12 @@
               "criterion": "Two exact archived Eurostat source payloads replayed; 144 selected native cells, four withheld; no rights or admission decision.",
               "date": "2026-12-01",
               "reviewer": "Assistant — local native replay"
+            },
+            {
+              "ref": "audits/l01_acquisition_20261201.json",
+              "criterion": "218332 native rows matched by ID plus normalized text; 153 unmatched, no imputation, provider sample only.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — source acquisition and scoped replay"
             }
           ]
         },
@@ -1274,12 +1286,19 @@
         "G2/G3.3/G5"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
-      "status": "OPEN",
-      "next_action": "original_references",
+      "status": "IN_PROGRESS",
+      "next_action": "Review exact benchmark protocols, units, configurations, rights and current frontier coverage; then contextual capability eligibility under existing L01/L02 contracts",
       "steps": {
         "original_references": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/l01_acquisition_20261201.json",
+              "criterion": "Eight public candidate originals acquired and exact private restore verified; METR historical and Epoch native releases distinguished; no capability calibration.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — source acquisition and scoped replay"
+            }
+          ]
         },
         "scientific_review": {
           "status": "PENDING",

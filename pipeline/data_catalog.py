@@ -30,7 +30,13 @@ def validate(raw, expected):
     sources = data["sources"]
     ids = {x["id"] for x in sources}
     require(len(ids) == len(sources) and all(DS.fullmatch(x) for x in ids), "SOURCE_IDS")
-    require(ids == set(data["historical_source_ids"]), "SOURCE_COVERAGE")
+    historical = data["historical_source_ids"]
+    additional = data.get("additional_source_ids", [])
+    require(isinstance(historical, list) and isinstance(additional, list), "SOURCE_GROUPS")
+    require(all(isinstance(x, str) and DS.fullmatch(x) for x in historical + additional), "SOURCE_GROUP_IDS")
+    require(len(historical) == len(set(historical)) and len(additional) == len(set(additional)), "SOURCE_GROUP_DUPLICATE")
+    require(not set(historical) & set(additional), "SOURCE_GROUP_OVERLAP")
+    require(ids == set(historical) | set(additional), "SOURCE_COVERAGE")
     assets = data["assets"]
     keys = {x["id"] for x in assets}
     require(len(keys) == len(assets), "ASSET_IDS")
@@ -245,7 +251,8 @@ def set_head(vault,digest,expected):
         if old is not None and old!=digest:
             prev=json.loads(vault.db.execute("SELECT payload FROM catalog_import WHERE digest=?",(old,)).fetchone()[0])
             require(data.get('previous_projection_sha256')==old,"CATALOG_PREDECESSOR")
-            require(set(prev['historical_source_ids'])<=set(data['historical_source_ids']),"HISTORICAL_SOURCE_OMISSION")
+            require(set(prev['historical_source_ids'])==set(data['historical_source_ids']),"HISTORICAL_SOURCE_OMISSION")
+            require(set(prev.get('additional_source_ids',[]))<=set(data.get('additional_source_ids',[])),"ADDITIONAL_SOURCE_OMISSION")
             require({a['id'] for a in prev['assets']}<={a['id'] for a in data['assets']},"HISTORICAL_ASSET_OMISSION")
         vault.db.execute("INSERT INTO catalog_head VALUES(1,?) ON CONFLICT(slot) DO UPDATE SET digest=excluded.digest",(digest,))
     return {**result,'previous':old,'metadata_only':True}
