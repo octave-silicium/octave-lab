@@ -1,0 +1,32 @@
+{
+  "id": "DATA-B-MMO-ORIGINALS-20261201",
+  "date": "2026-12-01",
+  "status": "ALL_THREE_MMO_ORIGINALS_MATCH_HISTORICAL_G2_PINS",
+  "originals": [
+    {
+      "kind": "annual",
+      "bytes": 511492,
+      "sha256": "5fc7008ad02322a5bd708f9cfc8f06ed24fce81a36c8ae6a6c59356024f4c3cf"
+    },
+    {
+      "kind": "quarterly",
+      "bytes": 557672,
+      "sha256": "bece71e53408056ce1c1b7f1d95f39ae491dc945c82caa760abe49eead0dfb92"
+    },
+    {
+      "kind": "methodology",
+      "bytes": 215460,
+      "sha256": "ad9e18d9e6befb8129c978978263aa51ed1da2abd94c836f3c13d7ccd503c825",
+      "pages": 2,
+      "date": "2023-07-12",
+      "private_drive_backup_readback_exact": true,
+      "owner_only": true
+    }
+  ],
+  "historical_pin": "audits/user_lot_g2_v03.json",
+  "limitations": [
+    "No new scientific admission, full source replay, or publication authorization.",
+    "Historical FAP ZIP container and independent backups of other recovered assets remain separate issues."
+  ],
+  "publication_authorized": false
+}

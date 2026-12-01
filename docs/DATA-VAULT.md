@@ -21,3 +21,7 @@ Owner supplied G2 v0.3 and v0.4 ZIPs after remaining Library files proved unavai
 
 ## 1 December 2026 — DATA-B ESCO/FAP original recovery
 Owner supplied three ESCO v1.2.1 archives and ten individual Dares FAP/PCS source files. All three ESCO archives match original size and SHA-256 in exact G2 v0.3 source table, ZIP CRC passes. All ten FAP file names, sizes and SHA-256 match the complete historical member table (16,489,903 bytes; seven XLSX CRC checks pass). Historical original FAP ZIP container is still absent; preserve its digest, do not claim a repackaged archive is identical. Exact payload recovery removes the FAP content gap. MMO method PDF remains missing. No full replay, scientific admission, publication or durable production migration. See [receipt](../audits/data_b_g2_originals_20261201.json).
+
+
+## 1 December 2026 — Correction: all three MMO originals recovered
+[Evidence](../audits/data_b_mmo_originals_20261201.json) and [coverage receipt](../audits/postlab_milestones/DATA-B-MMO-ORIGINALS-20261201.json). All three owner-supplied MMO files are now actually accessible as bytes; SHA256 and sizes match the historical G2 v0.3 pins exactly. The previously reported missing methodology PDF is superseded: Dares note dated 12 July 2023, two pages, read in full, independently saved to private Drive and exact binary readback verified. Distinguish the prior access failure from owner delivery. No new admission, crosswalk validation or publication; retain 2023 revision/DSN/CVS caveats and existing scope. No change to collection or gates.
