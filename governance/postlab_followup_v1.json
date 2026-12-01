@@ -1305,7 +1305,7 @@
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
       "status": "IN_PROGRESS",
-      "next_action": "Qualify detailed benchmark/task protocols, target context acceptance and independent field review; expand versioned evidence, calibrate only when comparable; process and G1 links remain open",
+      "next_action": "Qualify benchmark/task protocols and target context; acquire actual process quality, time, cost, permissions and field outcomes, expand contextual links and independent validation.",
       "steps": {
         "original_references": {
           "status": "IN_PROGRESS",
@@ -1354,6 +1354,12 @@
               "criterion": "Exact archived O*NET and technological source payloads replayed; 150 separate benchmark configurations, 9 proposed action crosswalks, no occupational capability claim; G2 bidirectional local query and offline browser checks.",
               "date": "2026-12-01",
               "reviewer": "Assistant — local replay and scoped interface checks"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_process_prospective_20261201.json",
+              "criterion": "Exact archived G1 adoption and G2 context replay, proposed software process (five steps, four transitions), structural prospective paths and separately replayed illustrative economic scenarios; no empirical calibration.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — local replay and scoped editorial checks"
             }
           ]
         },
@@ -9865,16 +9871,30 @@
         "G4/G5 exploratory"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
-      "status": "OPEN",
-      "next_action": "specification",
+      "status": "IN_PROGRESS",
+      "next_action": "Expand beyond first process and relative fifth path order; validate against observed firm and sector evidence, feedbacks and actual economic orders under PROSPECT-001; no numerical transmission established.",
       "steps": {
         "specification": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_process_prospective_20261201.json",
+              "criterion": "Exact archived G1 adoption and G2 context replay, proposed software process (five steps, four transitions), structural prospective paths and separately replayed illustrative economic scenarios; no empirical calibration.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — local replay and scoped editorial checks"
+            }
+          ]
         },
         "replay": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_process_prospective_20261201.json",
+              "criterion": "Exact archived G1 adoption and G2 context replay, proposed software process (five steps, four transitions), structural prospective paths and separately replayed illustrative economic scenarios; no empirical calibration.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — local replay and scoped editorial checks"
+            }
+          ]
         },
         "validation": {
           "status": "PENDING",
