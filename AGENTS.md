@@ -30,3 +30,6 @@ Before each material scientific research or development task, consult the author
 
 ## Permanent product quality — 1 December 2026
 Apply the owner-approved UX-001 and PRODUCT-FIRST-001 quality requirement to every tranche: restrict scope rather than degrade quality. V4 must be a polished professional public-only investigation, with actual visual, scientific, usability, performance, security and rights evidence under existing gates. Do not equate internal prototype completion with public readiness; no new gate, framework mandate or automatic release.
+
+## Audience-first public restitution — 1 December 2026
+Apply UX-001 public comprehension correction: explain a concrete question and real qualified findings before expert machinery; keep observations, hypotheses and scenarios distinct, expose plain-language meaning and key limitations, allow progressive expert depth. A fictional example is not the public investigation. Test comprehension with non-specialists under existing acceptance criteria; successful technical tests do not establish user understanding.
