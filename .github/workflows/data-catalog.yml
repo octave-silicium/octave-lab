@@ -1,0 +1,42 @@
+name: DATA catalog and pinned archive acceptance
+on:
+  pull_request:
+    paths:
+      - 'pipeline/data_catalog.py'
+      - 'pipeline/data_catalog_public_pins.py'
+      - 'tests/test_data_catalog.py'
+      - '.github/workflows/data-catalog.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Catalog regression and already public historical native pins
+        run: |
+          python -m unittest discover -s tests -p test_data_catalog.py -v
+          umask 077
+          python -m pipeline.data_catalog_public_pins --vault "$RUNNER_TEMP/catalog-vault"
+      - name: Seal existing public historical snapshot files only
+        run: |
+          set -euo pipefail
+          umask 077
+          tar -czf "$RUNNER_TEMP/public-pins.tar.gz" \
+            snapshots/indeed-fr/2026-11/indeed_fr_national_ab1873dd2cef.csv \
+            snapshots/indeed-fr/2026-11/indeed_fr_sector_9d7ce5aecd82.csv \
+            snapshots/dares-ft-monthly/2026-11/dares_ft_monthly_1ea5f3f5a0de.csv.gz \
+            snapshots/insee-sector/2026-11/insee_sector_a13c18d4fd17.xlsx \
+            data/curated/insee_employment_sector_quarterly.csv
+          openssl cms -encrypt -binary -aes-256-gcm -outform DER -in "$RUNNER_TEMP/public-pins.tar.gz" -out "$RUNNER_TEMP/public-pins.cms" governance/v3c_recipient.pem
+          sha256sum "$RUNNER_TEMP/public-pins.cms"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: data-catalog-existing-public-pins-sealed
+          path: ${{ runner.temp }}/public-pins.cms
+          retention-days: 7
