@@ -17,6 +17,8 @@ on:
       - 'governance/postlab*.json'
       - 'audits/postlab_milestones/**'
       - 'pipeline/experiment_cost.py'
+      - 'pipeline/economic_contracting.py'
+      - 'tests/test_economic_contracting.py'
       - 'pipeline/vertical_process_cost.py'
       - 'pipeline/render_process_cost.py'
       - 'tests/test_vertical_process_cost.py'
@@ -62,3 +64,5 @@ jobs:
           python -m unittest discover -s tests -p test_render_process_cost.py -v
           python -m unittest discover -s tests -p test_native_supervision_cost.py -v
           python -m unittest discover -s tests -p test_render_process_supervision.py -v
+
+          python -m unittest discover -s tests -p test_economic_contracting.py -v

@@ -464,7 +464,7 @@
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
       "status": "IN_PROGRESS",
-      "next_action": "Qualify actual digital usage and invoice reconciliation, independent review/rework and error outcomes, paid labor avoidability, integration budgets and apply to G3.3 with category reconciliation; qualify robotic capital/maintenance and capacity. Complete calibration and independent validation.",
+      "next_action": "Qualify actual digital usage and invoice reconciliation, independent review/rework and error outcomes, paid labor avoidability, integration budgets and apply to G3.3 with category reconciliation; qualify robotic capital/maintenance and capacity. Complete calibration and independent validation. Contracting-reference helper added; qualify actual incentive regimes and avoid double counting transfer wages; independent proof/numerical review open.",
       "steps": {
         "original_references": {
           "status": "IN_PROGRESS",
@@ -480,6 +480,12 @@
               "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
               "date": "2026-12-01",
               "reviewer": "Assistant — scoped documentary review and technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_contracting_reference_20261202.json",
+              "criterion": "Exact dated 36-page primary reference reviewed, conditional rational base/selective replay and numerical continuous-effort counter-regimes, including C0=0 boundary. 21 local tests; no target calibration or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-source review and scoped reference replay"
             }
           ]
         },
@@ -497,6 +503,12 @@
               "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
               "date": "2026-12-01",
               "reviewer": "Assistant — scoped documentary review and technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_contracting_reference_20261202.json",
+              "criterion": "Exact dated 36-page primary reference reviewed, conditional rational base/selective replay and numerical continuous-effort counter-regimes, including C0=0 boundary. 21 local tests; no target calibration or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-source review and scoped reference replay"
             }
           ]
         },
@@ -514,6 +526,12 @@
               "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
               "date": "2026-12-01",
               "reviewer": "Assistant — scoped documentary review and technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_contracting_reference_20261202.json",
+              "criterion": "Exact dated 36-page primary reference reviewed, conditional rational base/selective replay and numerical continuous-effort counter-regimes, including C0=0 boundary. 21 local tests; no target calibration or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-source review and scoped reference replay"
             }
           ]
         },
@@ -531,6 +549,12 @@
               "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
               "date": "2026-12-01",
               "reviewer": "Assistant — scoped documentary review and technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_contracting_reference_20261202.json",
+              "criterion": "Exact dated 36-page primary reference reviewed, conditional rational base/selective replay and numerical continuous-effort counter-regimes, including C0=0 boundary. 21 local tests; no target calibration or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-source review and scoped reference replay"
             }
           ]
         },
@@ -1396,6 +1420,12 @@
               "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
               "date": "2026-12-01",
               "reviewer": "Assistant — scoped documentary review and technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_contracting_reference_20261202.json",
+              "criterion": "Exact dated 36-page primary reference reviewed, conditional rational base/selective replay and numerical continuous-effort counter-regimes, including C0=0 boundary. 21 local tests; no target calibration or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-source review and scoped reference replay"
             }
           ]
         },
@@ -10520,7 +10550,7 @@
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
       "status": "IN_PROGRESS",
-      "next_action": "Qualify original longitudinal evidence of skill loss independently of error detection; obtain Bastani and Cachon full revised paper (SSRN 5962739) and HDSR replication materials, review incentives and counter-regimes, validate detection/false alarm and delivered quality on field data. No cognitive atrophy inferred.",
+      "next_action": "Exact Bastani/Cachon 6 April 2026 original recovered and scoped replay completed. Qualify boundary/continuous effort independent review, HDSR replication materials, actual field detection, costs and incentives; obtain separate longitudinal evidence on skill degradation. No cognitive atrophy inferred.",
       "steps": {
         "original_references": {
           "status": "IN_PROGRESS",
@@ -10530,6 +10560,12 @@
               "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
               "date": "2026-12-01",
               "reviewer": "Assistant — scoped documentary review and technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_contracting_reference_20261202.json",
+              "criterion": "Exact dated 36-page primary reference reviewed, conditional rational base/selective replay and numerical continuous-effort counter-regimes, including C0=0 boundary. 21 local tests; no target calibration or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-source review and scoped reference replay"
             }
           ]
         },
@@ -10541,6 +10577,12 @@
               "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
               "date": "2026-12-01",
               "reviewer": "Assistant — scoped documentary review and technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_contracting_reference_20261202.json",
+              "criterion": "Exact dated 36-page primary reference reviewed, conditional rational base/selective replay and numerical continuous-effort counter-regimes, including C0=0 boundary. 21 local tests; no target calibration or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-source review and scoped reference replay"
             }
           ]
         },
@@ -10552,6 +10594,12 @@
               "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
               "date": "2026-12-01",
               "reviewer": "Assistant — scoped documentary review and technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_contracting_reference_20261202.json",
+              "criterion": "Exact dated 36-page primary reference reviewed, conditional rational base/selective replay and numerical continuous-effort counter-regimes, including C0=0 boundary. 21 local tests; no target calibration or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-source review and scoped reference replay"
             }
           ]
         },
@@ -10563,6 +10611,12 @@
               "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
               "date": "2026-12-01",
               "reviewer": "Assistant — scoped documentary review and technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_contracting_reference_20261202.json",
+              "criterion": "Exact dated 36-page primary reference reviewed, conditional rational base/selective replay and numerical continuous-effort counter-regimes, including C0=0 boundary. 21 local tests; no target calibration or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-source review and scoped reference replay"
             }
           ]
         },
