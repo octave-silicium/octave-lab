@@ -1,0 +1,2692 @@
+{
+  "id": "V3E-REPLAY-20261201",
+  "status": "REVIEWED",
+  "date": "2026-12-01",
+  "reviewer": "Assistant — technical replay; not independent scientific review",
+  "scope": "C2 structural trace verification, group-disambiguation increment and V3e replay of pinned private product. No new empirical evaluation or scientific status promotion.",
+  "baseline_commit": "7f76bcfc36a3feac839f72c9820bab86a91355e7",
+  "next_milestone": "Verify C2 grouping CI; complete V3e browser, manual accessibility, decision, rights, security and claim review under existing gates. Reopen material scientific items at applicable stage.",
+  "dispositions": [
+    {
+      "id": "A1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'complémentarité'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'substitution'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'élasticité demande'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'productivité'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'arbitrage CAPEX/OPEX'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'réorganisation'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'déplacement et création de tâches'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'modèles par tâches Acemoglu–Restrepo'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'fonctions de production'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'optimisation sous contraintes'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'coûts complets de substitution'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'Insee'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'Dares'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'Urssaf'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'ESCO'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'O*NET'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'Eurostat'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'EU KLEMS'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'adoption technologique'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'heures économisées par activité'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'ETP résiduels'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'seuil de rentabilité'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'besoins de recrutement'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'conditions de maintien/disparition économique du poste'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'création de tâches'; retain current evidence and reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'obsolescence accélérée des compétences'; retain current evidence and reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'automatisation de l'orchestration et du contrôle'; retain current evidence and reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'raccourcissement du cycle de vie des métiers'; retain current evidence and reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'réautomatisation'; retain current evidence and reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'cohortes de tâches'; retain current evidence and reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'modèles de durée/survie'; retain current evidence and reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'probabilités de transition'; retain current evidence and reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'frontière des capacités technologiques datée'; retain current evidence and reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'historiques des offres d'emploi'; retain current evidence and reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'nouvelles compétences demandées'; retain current evidence and reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'référentiels métiers'; retain current evidence and reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'benchmarks IA'; retain current evidence and reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'retours de déploiements'; retain current evidence and reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'durée de vie économique des compétences'; retain current evidence and reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'création/destruction des tâches'; retain current evidence and reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'solde net de travail requis'; retain current evidence and reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'obsolescence'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'désapprentissage'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'perte de pratique'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'dévalorisation salariale'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'transférabilité des compétences'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'stock de capital humain et taux de dépréciation différenciés'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'matrices de transition professionnelle'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'primes salariales associées aux compétences'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'PIAAC'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'Dares'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'enquêtes Formation et Emploi'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'rémunérations'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'recrutements'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'données longitudinales'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'compétences en appréciation/dépréciation'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'coût des reconversions'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'durée de pertinence économique des qualifications'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'érosion des cotisations'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'transformation des assiettes'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'dépenses sociales'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'fiscalité du capital'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'dette publique'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'retraites'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'comptabilité macroéconomique stocks-flux'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'microsimulation fiscale et sociale'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'scénarios de redistribution'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'dynamique de dette'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'Insee'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'DGFiP'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'DG Trésor'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'Drees'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'Eurostat'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'OCDE'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'TEE/TES'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'recettes par assiette'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'déficit'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'capacité de redistribution'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'financement des retraites'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'soutenabilité des revenus universels'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'compression des marges'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'pouvoir de marché'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'propriété intellectuelle'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'rente foncière'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'rareté des infrastructures'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'effets de réseau'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'décomposition de la valeur ajoutée'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'marges économiques et markups'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'élasticités'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'concurrence imparfaite'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'propagation intersectorielle'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'comptes d'entreprises'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'Ésane'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'FARE'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'comptes nationaux'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'prix de production'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'données sectorielles'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'valeur créée/détruite/transférée/capturée par acteur et secteur'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'perte de revenus salariaux'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'propension à consommer'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'épargne'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'redistribution'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'effet richesse'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'saturation des besoins'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'fonctions de consommation hétérogènes'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'courbes d'Engel'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'systèmes de demande par catégorie de biens'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'boucles macroéconomiques'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'Insee Budget de famille'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'Filosofi'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'comptes des ménages'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'patrimoine'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'consommation par décile'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'consommation par population'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'demande adressée aux entreprises'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'pouvoir d'achat réel'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'risque de contraction'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'rigidité de l'offre'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'déplacement de la demande'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'contraintes foncières, énergétiques et matérielles'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'effet rebond'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'élasticités sectorielles'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'contraintes de capacité'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'coûts marginaux'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'prix d'équilibre si fermeture qualifiée'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'paniers de consommation différenciés'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'DVF'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'indices de loyers'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'SDES'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'RTE'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'Eurostat'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'prix sectoriels'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'tableaux entrées-sorties'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'secteurs en déflation/inflation'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'coût de la vie territorial'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'déplacement des dépenses contraintes'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'économies d'échelle'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'barrières à l'entrée'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'intégration verticale'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'dépendance technologique'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'concentration patrimoniale'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'verrouillage des marchés'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'HHI'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'coefficient de Gini (variable et population explicites)'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'graphes de propriété et dépendance'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'markups'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'coûts de changement de fournisseur'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'registres d'entreprises'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'SIRENE'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'INPI'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'comptes consolidés'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'parts de marché'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'patrimoine'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'infrastructures critiques'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'concentration de la propriété productive'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'dépendances des entreprises et États'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'distribution du pouvoir économique'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'défaillances en cascade'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'dépendances communes'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'absence de substituts'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'stocks insuffisants'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'contagion financière'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'théorie des réseaux'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'matrices entrées-sorties'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'propagation de chocs'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'contraintes de capacité'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'stress tests'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'TES'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'FIGARO'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'commerce international'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'fournisseurs critiques'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'réseaux financiers'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'infrastructures énergétiques'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'points critiques'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'pertes indirectes'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'délais de rétablissement'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'valeur économique de la redondance'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'disparition des tâches juniors'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'rupture des parcours d'apprentissage'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'perte du savoir tacite'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'raréfaction de l'expertise humaine indépendante'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'stocks de compétences par expérience'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'flux de formation, départs, promotion et dépréciation'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'besoins minimaux de redondance'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'pyramides des âges'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'apprentissage'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'formations'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'recrutements par séniorité'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'certifications'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'incidents opérationnels'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'ruptures de production d'expertise'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'délai avant pénurie critique'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'coût du maintien des savoir-faire'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'motivation intrinsèque/extrinsèque'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'identité professionnelle'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'reconnaissance sociale'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'compétition positionnelle'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'sentiment d'utilité'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'adaptation hédonique'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'autonomie'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'compétence'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'appartenance'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'cadres Deci/Ryan, Jahoda, Hirsch, Festinger'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'comparaisons longitudinales et expériences si identification admissible'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'scénarios qualitatifs par défaut'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'European Social Survey (ESS)'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'World Values Survey (WVS)'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'Eurofound'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'enquêtes Emploi du temps'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'expérimentations de revenu garanti'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'usages du temps'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'participation sociale'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'bien-être'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'engagement volontaire'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'déplacement des aspirations'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'fécondité'; retain current evidence and reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'sécurité économique'; retain current evidence and reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'coût du logement'; retain current evidence and reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'mobilité'; retain current evidence and reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'structure familiale'; retain current evidence and reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'vieillissement'; retain current evidence and reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'évolution des préférences'; retain current evidence and reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'projections par cohortes démographiques'; retain current evidence and reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'scénarios de fécondité'; retain current evidence and reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'modèles conditionnels de comportements'; retain current evidence and reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'Insee'; retain current evidence and reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'ONU'; retain current evidence and reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'OCDE'; retain current evidence and reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'Eurostat'; retain current evidence and reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'Human Fertility Database (HFD)'; retain current evidence and reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'population active'; retain current evidence and reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'structure des ménages'; retain current evidence and reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'besoins de consommation'; retain current evidence and reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'dépenses publiques'; retain current evidence and reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'rétroactions économiques'; retain current evidence and reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "PB01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'Acemoglu & Restrepo — Automation and New Tasks (2019): displacement and reinstatement'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'David Autor — Polarisation et économie des compétences'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5, G3.3/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'Autor & Salomons — Is Automation Labor-Displacing?'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5, G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'William Baumol — Différentiels de productivité et maladie des coûts'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'Wassily Leontief — Modèles entrées-sorties'; retain current evidence and reopen when material to first-product claim or at G4/G5, G3.4/G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'Godley & Lavoie — Cohérence macroéconomique stocks-flux'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'Acemoglu, Carvalho, Ozdaglar & Tahbaz-Salehi — The Network Origins of Aggregate Fluctuations (2012)'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'Carvalho & Tahbaz-Salehi — Production Networks: A Primer'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'Joseph Schumpeter — Innovation et destruction créatrice'; retain current evidence and reopen when material to first-product claim or at G2/G3.3/G5, G3.4/G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'Philippe Aghion — Innovation, concurrence et croissance'; retain current evidence and reopen when material to first-product claim or at G2/G3.3/G5, G3.4/G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'Fred Hirsch — Raretés et biens positionnels'; retain current evidence and reopen when material to first-product claim or at G4/G5, G5 exploratory.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'Elinor Ostrom — Gouvernance des ressources'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5, G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'Herbert Simon — Allocation de l'attention'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'Lisanne Bainbridge — Ironies of Automation (1983)'; retain current evidence and reopen when material to first-product claim or at G3.3/G5, G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB15",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'Gary Becker — Capital humain et économie familiale'; retain current evidence and reopen when material to first-product claim or at G3.3/G5, G4/G5 exploratory.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB16",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'James Heckman — Formation dynamique des compétences'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB17",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'Deci & Ryan — The What and Why of Goal Pursuits (2000)'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB18",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'Marie Jahoda — Fonctions psychosociales de l'emploi'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB19",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'Leon Festinger — Comparaison sociale'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB20",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'Douglass North — Institutions et trajectoires économiques'; retain current evidence and reopen when material to first-product claim or at G4/G5, G3.4/G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB21",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'Mancur Olson — Action collective et intérêts organisés'; retain current evidence and reopen when material to first-product claim or at G4/G5, G3.4/G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB22",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'FMI — Broadening the Gains from Generative AI: The Role of Fiscal Policies (2024)'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB23",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'OCDE — Travaux sur concentration, marges et pouvoir de marché; corpus précis à qualifier'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB24",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'OCDE — Society at a Glance 2024: OECD Social Indicators'; retain current evidence and reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB25",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'Brynjolfsson, Li & Raymond — Generative AI at Work'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "EX01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for example '100 ETP, productivité ×10, volume inchangé → 10 ETP (−90 %). H1/H0=(1+gQ)/(1+gP) sous hypothèses; ETP ≠ licenciement.'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for example 'Prix 100→20 EUR, coût complet 90→5, résultat unitaire 10→15, marge 10→75 %; tester concurrence, volume, coûts et rentes.'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for example 'Revenu 2500→1200 EUR, dépenses 2000→500, reste à vivre 500→700; tester logement, paniers et redistribution.'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for example '100 ETP, productivité ×5, volume +100 % →40 ETP; seuil maintien +400 %; aucune calibration.'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for example 'O1 tâche/qualité/travail résiduel; O2 réorganisation, paie, marge, investissement et prix; O3 concurrence, marché, fournisseurs/clients; O4 ménages, consommation, fiscalité, finance, emploi indirect; O5 concentration, reconversion, formation; O6+ institutions, redistribution, démographie; ordres relatifs et rétroactions.'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for axis 'Substitution dynamique capital-travail'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "A2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for axis 'Automatisation récursive des nouveaux métiers'; retain current evidence and reopen when material to first-product claim or at G2/G3.3/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "A3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for axis 'Dépréciation du capital humain'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for axis 'Soutenabilité fiscale post-salariat'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for axis 'Formation et déplacement des rentes'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for axis 'Demande solvable et distribution des revenus'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B4",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for axis 'Raretés et inflation sectorielle'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for axis 'Concentration du capital et du pouvoir'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for axis 'Résilience des réseaux productifs'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for axis 'Transmission intergénérationnelle'; retain current evidence and reopen when material to first-product claim or at G3.3/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "D1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for axis 'Motivation, statut et cohésion'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "D2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for axis 'Démographie et culture'; retain current evidence and reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "HA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for objection 'Raretés physiques résiduelles'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for objection 'Prix, profits et assiettes fiscales'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5, G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for objection 'Allocation des biens rares et gouvernance sans prix'; retain current evidence and reopen when material to first-product claim or at G4/G5, G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for objection 'Logement, foncier et pouvoir d'achat territorial'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for objection 'Motivations et activité non rémunérée'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for objection 'Atrophie cognitive et erreurs invisibles'; retain current evidence and reopen when material to first-product claim or at G3.3/G5, G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for objection 'Gouvernance, maintenance et décisions de production'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5, G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for objection 'Financement du revenu universel et ordres de grandeur'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for objection 'Concentration du capital et du contrôle'; retain current evidence and reopen when material to first-product claim or at G3.4/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for objection 'Fragilité systémique et défaillances communes'; retain current evidence and reopen when material to first-product claim or at G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for objection 'Incitations à innover et entretien long terme'; retain current evidence and reopen when material to first-product claim or at G2/G3.3/G5, G3.4/G4/G5, G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for objection 'Cohésion sociale et compétition de statut'; retain current evidence and reopen when material to first-product claim or at G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for objection 'Transmission intergénérationnelle du savoir'; retain current evidence and reopen when material to first-product claim or at G3.3/G5, G2/G3.3/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for objection 'Démographie et dynamiques culturelles'; retain current evidence and reopen when material to first-product claim or at G4/G5 exploratory.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "S1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for scenario 'Complémentarité durable'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for scenario 'Substitution progressive'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for scenario 'Substitution accélérée'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S4",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for scenario 'Crise de demande solvable'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S5",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for scenario 'Blocage structurel'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S6",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for scenario 'Post-travail viable'; retain current evidence and reopen when material to first-product claim or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Automatisation récursive de la R&D'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Rendements décroissants de l'intelligence'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Loi du maillon faible'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Obsolescence accélérée du capital'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Anticipation de l'obsolescence'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Vitesse de saturation technologique'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Cannibalisation technologique'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Saturation endogène'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Élasticité dynamique'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Effets rebond indirects'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Effet de substitution entre marchés'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Budget temporel humain'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Production domestique autonome'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Décommercialisation'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH15",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Biens positionnels'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH16",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Demande intermédiaire des agents IA'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH17",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Saturation qualitative'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH18",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Destruction créatrice accélérée'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH19",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Arbitrage construire ou acheter'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH20",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Dévalorisation du capital immatériel'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH21",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Course à l'automatisation'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH22",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Concurrence à somme négative'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH23",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Désintermédiation algorithmique'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH24",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Manipulation de la demande'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH25",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Déplacement des rentes'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH26",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Demi-vie économique des compétences'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH27",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Automatisation plus rapide que la reconversion'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH28",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Déqualification sans destruction d'emploi'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH29",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Chômage invisible'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH30",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Rétention artificielle de main-d'œuvre'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH31",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Effondrement des filières d'apprentissage'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH32",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Travail humain incorporé'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH33",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Seuil minimal d'intervention humaine'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH34",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Substitution par le travail gratuit'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH35",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Hystérèse du marché du travail'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH36",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Déflation par la dette'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH37",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Spirale de contraction de la demande'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH38",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Divergence entre économie réelle et financière'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH39",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Épargne de précaution anticipatoire'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH40",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Surinvestissement et surcapacités'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH41",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Actifs échoués'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH42",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Rigidités nominales'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH43",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Découplage PIB et bien-être'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH44",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Fuite internationale des gains'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH45",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Divergence des prix relatifs'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH46",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Décorrélation emploi-protection sociale'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH47",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Capitalisation des transferts'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH48",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Concentration du pouvoir décisionnel'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH49",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Allocation non marchande'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH50",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Économie du temps libéré'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH51",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Transformation des préférences'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH52",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Désynchronisation institutionnelle'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH53",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Économie de la longévité'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH54",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for phenomenon 'Dépendance civilisationnelle aux infrastructures'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'Seuil de compensation de l'emploi'; retain current evidence and reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'Ratio de compensation effective'; retain current evidence and reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'Travail humain incorporé'; retain current evidence and reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'Demi-vie économique des tâches'; retain current evidence and reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'Délai reconversion-obsolescence'; retain current evidence and reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'Écart capacité-demande'; retain current evidence and reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'Dépendance salariale des ménages'; retain current evidence and reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'Dépendance fiscale au travail'; retain current evidence and reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'Transmission des gains'; retain current evidence and reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'Capture territoriale de valeur'; retain current evidence and reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'Dépendance technologique'; retain current evidence and reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for output 'Travail résiduel incompressible'; retain current evidence and reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'Accélération technologique'; retain current evidence and reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'Expansion de la demande'; retain current evidence and reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'Contraction de la demande'; retain current evidence and reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'Pression concurrentielle'; retain current evidence and reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'Concentration du capital'; retain current evidence and reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for model 'Stabilisation institutionnelle'; retain current evidence and reopen when material to first-product claim or at G3/G4/G5.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'Transformative AI and demand bottlenecks'; retain current evidence and reopen when material to first-product claim or at BENCH-001/G1/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'Past Automation and Future AI: How Weak Links Tame the Growth Explosion'; retain current evidence and reopen when material to first-product claim or at BENCH-001/G1/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'AI and Jobs: the role of demand'; retain current evidence and reopen when material to first-product claim or at BENCH-001/G1/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'GDP-B: Accounting for the Value of New and Free Goods in the Digital Economy'; retain current evidence and reopen when material to first-product claim or at BENCH-001/G1/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for bibliography 'Global Economic and Financial Implications of Artificial Intelligence: Lessons from a Scenario Planning Exercise'; retain current evidence and reopen when material to first-product claim or at BENCH-001/G1/G5.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for data 'Trade in Employment (TiM) de l'OCDE'; retain current evidence and reopen when material to first-product claim or at BENCH-001/G1/G5.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for axis 'Couplage productivité, demande, saturation, emploi et revenus.'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for axis 'Confrontation aux modèles économiques récents de la BRI, du NBER et du FMI.'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for axis 'Qualification empirique des paramètres et des indicateurs.'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for axis 'Automatisation récursive et vitesse de création/destruction des tâches.'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for axis 'Décommercialisation, production domestique et valeur non marchande.'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for axis 'Boucles d'innovation, surinvestissement et obsolescence du capital.'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for axis 'Déflation, dette, rigidités nominales et économie ouverte.'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No new scientific execution or validation in this technical replay for axis 'Temps libéré, longévité, évolution des préférences et institutions post-travail.'; retain current evidence and reopen when material to first-product claim or at G2/G3/G4/G5.",
+      "next_action": "coverage_review",
+      "evidence": []
+    }
+  ]
+}

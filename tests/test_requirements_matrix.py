@@ -78,3 +78,27 @@ class C2MatrixTest(unittest.TestCase):
             "TRACKED_AT_PINNED_COMMIT","EXTERNAL_LOCATOR_NOT_FETCHED","UNRESOLVED_LOCATOR"])
         self.assertEqual(refs[0]["git_object"],"blob123")
         self.assertTrue(all(x["evidence_adjudicated"] is False for x in refs))
+
+
+    def test_gap_group_membership_is_not_an_axis_or_missing_id(self):
+        from tools.requirements_matrix import c2_declared_links,bind_gap_group
+        main,detail,gap,ledger=self.fixtures()
+        gap["id"]="POSTLAB-GAP-002"
+        ledger["entries"][-1]["axes"]=["GAP-002"]
+        rows=project_document("postlab","l.json",ledger,("entries",),"abc")
+        _,unresolved=c2_declared_links(rows)
+        groups,remaining=bind_gap_group(unresolved,rows,gap,"abc")
+        self.assertEqual(len(groups),1)
+        self.assertEqual(groups[0]["relation"],"DECLARED_GROUP_MEMBERSHIP")
+        self.assertEqual(groups[0]["group_source"]["pointer"],"/id")
+        self.assertFalse(remaining)
+        fake=copy.deepcopy(ledger)
+        fake["entries"][0]["axes"]=["GAP-002"]
+        rows=project_document("postlab","l.json",fake,("entries",),"abc")
+        _,unresolved=c2_declared_links(rows)
+        groups,remaining=bind_gap_group(unresolved,rows,gap,"abc")
+        self.assertEqual(len(groups),1)
+        self.assertEqual(len(remaining),1)
+        self.assertEqual(remaining[0]["source"],"postlab:entries:A1")
+        gap["id"]="FAKE"
+        with self.assertRaisesRegex(ValueError,"identity"):bind_gap_group(unresolved,rows,gap,"abc")

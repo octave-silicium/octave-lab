@@ -214,6 +214,32 @@ def c2_declared_links(rows):
                 else: unresolved.append({**item,"matches":matches})
     return links,unresolved
 
+def bind_gap_group(unresolved, rows, gap, revision):
+    """GAP-002 is an explicit grouping label, not a mechanism or a missing axis."""
+    if gap.get("id")!="POSTLAB-GAP-002":
+        raise ValueError("Unexpected GAP-002 source identity")
+    members={e["id"]:e for e in gap["entries"]}
+    if len(members)!=len(gap["entries"]):
+        raise ValueError("Duplicate GAP-002 group member")
+    by_row={r["id"]:r for r in rows}
+    groups=[]; remaining=[]
+    for link in unresolved:
+        row=by_row[link["source"]]
+        rec=row["record"]
+        if (row["namespace"]=="postlab" and link["field"]=="axes"
+            and link["declared_target"]=="GAP-002" and not link["matches"]
+            and rec["id"] in members):
+            if (rec["label"],rec["kind"])!=(members[rec["id"]]["label"],members[rec["id"]]["kind"]):
+                raise ValueError("GAP-002 member identity drift")
+            groups.append({**link,"relation":"DECLARED_GROUP_MEMBERSHIP",
+                "group_source":{"path":"governance/postlab_gap_002_v1.json","pointer":"/id",
+                    "commit":revision,"sha256":digest(gap["id"])},
+                "semantic_review":"NOT_ADJUDICATED"})
+        else:
+            remaining.append(link)
+    return groups,remaining
+
+
 def reference_inventory(rows, tracked):
     """A pinned path or external locator is not substantive proof."""
     found=[]
@@ -264,6 +290,7 @@ def build_c2(ref):
     origins=bind_postlab_origins(out["rows"],postlab_origins(main,detail,gap),revision)
     validate(out["rows"])
     links,unresolved=c2_declared_links(out["rows"])
+    groups,unresolved=bind_gap_group(unresolved,out["rows"],gap,revision)
     tracked={}
     for line in git("ls-tree","-r",revision).splitlines():
         meta,path=line.split("\t",1)
@@ -271,15 +298,16 @@ def build_c2(ref):
         if kind=="blob": tracked[path]=sha
     refs=reference_inventory(out["rows"],tracked)
     out.update({"postlab_origin_bindings":origins,"c2_declared_links":links,
-                "c2_unresolved_links":unresolved,"reference_inventory":refs})
+                "c2_unresolved_links":unresolved,"c2_group_bindings":groups,"reference_inventory":refs})
     out["summary"].update({"rows":len(out["rows"]),"sources":len(out["sources"]),
          "by_namespace":dict(sorted(Counter(r["namespace"] for r in out["rows"]).items())),
          "postlab":continuity,"postlab_origin_bindings":len(origins),
          "c2_declared_links":len(links),"c2_unresolved_links":len(unresolved),
+         "c2_group_bindings":len(groups),
          "reference_status":dict(sorted(Counter(x["reference_status"] for x in refs).items())),
          "evidence_adjudicated":False})
     out["limits"] += ["C2 binds current POSTLAB source records and selected software contracts, with aliases kept as separate records.",
-        "GAP-002 axis grouping may be unresolved as an ID; explicit declarations are not semantic equivalence.",
+        "GAP-002 group membership is bound to the exact source identity, not to an invented axis or mechanism; explicit declarations are not semantic equivalence.",
         "Local Git blob identity is path presence only; external locators are not fetched. No independent review, empirical validation, full private decision archive or product release approval."]
     return out
 

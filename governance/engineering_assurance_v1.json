@@ -12,8 +12,15 @@
       "requirement": "Inventory pinned code, documentation, data contracts and evidence; reconcile requirements with limitations and dependencies.",
       "acceptance": "Complete manifest, cross-reference and independent gap review",
       "owner_ref": "AUDIT-MASTER",
-      "status": "OPEN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "ref": "https://github.com/octave-silicium/octave-lab/actions/runs/46558967914",
+          "criterion": "Verified scoped public trace projection, 383 exact origin bindings; private and semantic coverage remain open",
+          "date": "2026-12-01",
+          "reviewer": "Assistant execution/readback; not independent review"
+        }
+      ]
     },
     {
       "id": "AUD-02",
@@ -106,8 +113,15 @@
       "requirement": "Browser E2E, accessibility, performance and load tests with explicit budgets.",
       "acceptance": "Measured results, manual accessibility review",
       "owner_ref": "UX-001",
-      "status": "OPEN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "ref": "audits/vertical_001_v3e_replay_20261201.json",
+          "criterion": "Actual private package replay, local tests and offline structural renders; browser E2E and acceptance remain open",
+          "date": "2026-12-01",
+          "reviewer": "Assistant execution/readback; not independent review"
+        }
+      ]
     },
     {
       "id": "QA-03",
@@ -173,8 +187,15 @@
       "requirement": "Test actual user workflows, comprehension and accessible provenance; defer unvalidated features.",
       "acceptance": "Usability and decision evidence",
       "owner_ref": "UX-001",
-      "status": "OPEN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "ref": "audits/vertical_001_v3e_replay_20261201.json",
+          "criterion": "Actual private package replay, local tests and offline structural renders; browser E2E and acceptance remain open",
+          "date": "2026-12-01",
+          "reviewer": "Assistant execution/readback; not independent review"
+        }
+      ]
     },
     {
       "id": "PROD-02",
@@ -254,8 +275,15 @@
       "requirement": "Maintain requirement-to-evidence traceability without weakening existing gates.",
       "acceptance": "Reviewable mapping; unresolved items remain open",
       "owner_ref": "LIMITATIONS-001",
-      "status": "OPEN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "ref": "https://github.com/octave-silicium/octave-lab/actions/runs/46558967914",
+          "criterion": "Verified scoped public trace projection, 383 exact origin bindings; private and semantic coverage remain open",
+          "date": "2026-12-01",
+          "reviewer": "Assistant execution/readback; not independent review"
+        }
+      ]
     }
   ]
 }

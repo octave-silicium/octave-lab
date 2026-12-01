@@ -1,0 +1,50 @@
+{
+  "study": "VERTICAL-001",
+  "phase": "V3e",
+  "status": "INITIAL_PRIVATE_REPLAY_PARTIAL",
+  "date": "2026-12-01",
+  "baseline_commit": "7f76bcfc36a3feac839f72c9820bab86a91355e7",
+  "archive_sha256": "80e13edac3a37a846a2bcf5ef1d4ed8ac50b5dc40d2c0e050b601ccbda2e0cad",
+  "archive_bytes": 121772,
+  "dossier_sha256": "152ea5dff43621becc6c228187026a71e2273ac342e51799817fd06fb3e7e7f7",
+  "original_archive_unchanged": true,
+  "code_sha256": {
+    "restitution.py": "1baa8f7b0de341bec8c1f62dbb1c9968c48baaae030d3628df215cbfe2b141cd",
+    "registry_labels.json": "40d071859e53337c49ef76c1013069554954c6c4a5903dd9f8d8a159c6f71dc0",
+    "serve.py": "02e347d6a86bdb0fd806776877de95dd04a19199aca036f19556ee56c16ccfea",
+    "views.py": "62ea3788118f1d6703bfa6d0e0b42c29fb5b64731380d3b4cbeb10535b834521",
+    "test_v3d.py": "f476c8e8fb28faa1cef972d64b762b015c1d90f4043a6c9759f035d775512996",
+    "browser_check.py": "27b5ffd409679a981604cb371e08c298f247f143653f7c881ff8a75b39773c69"
+  },
+  "tests": {
+    "local": 29,
+    "passed": 29,
+    "offline_renders": 28,
+    "widths": [
+      1440,
+      1280,
+      768,
+      390
+    ],
+    "page_overflows": 0,
+    "unlabeled_controls_detected": 0,
+    "browser_http": "BLOCKED_BY_ADMINISTRATOR",
+    "first_focus_skip_link": true,
+    "skip_target_focus": false,
+    "server_render_timing": {
+      "samples": 280,
+      "max_median_ms": 5.275,
+      "max_observed_ms": 7.993,
+      "not_web_vitals": true
+    }
+  },
+  "publication": "BLOCK_PUBLICATION",
+  "causal_identification": "NOT_IDENTIFIED",
+  "ux_gate_promoted": false,
+  "limits": [
+    "Private product bytes verified, not original raw data replay or source rights verification",
+    "HTTP browser E2E blocked by environment; no bypass attempted",
+    "Structural checks not manual accessibility or Web Vitals/load qualification",
+    "Independent scientific, legal, security and decision acceptance open; no real user study"
+  ]
+}
