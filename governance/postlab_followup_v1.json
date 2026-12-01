@@ -464,7 +464,7 @@
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
       "status": "IN_PROGRESS",
-      "next_action": "Qualify actual digital usage and invoice reconciliation, independent review/rework and error outcomes, paid labor avoidability, integration budgets and apply to G3.3 with category reconciliation; qualify robotic capital/maintenance and capacity. Complete calibration and independent validation. Contracting-reference helper added; qualify actual incentive regimes and avoid double counting transfer wages; independent proof/numerical review open. Robotic conditional cell contract implemented; obtain and qualify actual installed cost, maintenance, power by state, operating logs, quality and intervention payroll; apply to G3.3, calibrate and independently validate.",
+      "next_action": "Qualify actual digital usage and invoice reconciliation, independent review/rework and error outcomes, paid labor avoidability, integration budgets and apply to G3.3 with category reconciliation; qualify robotic capital/maintenance and capacity. Complete calibration and independent validation. Contracting-reference helper added; qualify actual incentive regimes and avoid double counting transfer wages; independent proof/numerical review open. Robotic conditional cell contract implemented; obtain and qualify actual installed cost, maintenance, power by state, operating logs, quality and intervention payroll; apply to G3.3, calibrate and independently validate. Two primary texts recovered and scoped arithmetic checked; obtain source data/code and resolve dimensional/denominator issues before applying reliability or TCO parameters.",
       "steps": {
         "original_references": {
           "status": "IN_PROGRESS",
@@ -492,6 +492,12 @@
               "criterion": "Scoped primary documentary review and implemented robotic cell cost/capacity adapter; 11 exact-file local tests with extracted dependency; no acquired industrial data, calibration or independent validation.",
               "date": "2026-12-02",
               "reviewer": "Assistant — scoped documentary review and local contract tests"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_robot_references_20261202.json",
+              "criterion": "Two original PDFs retrieved, full text reviewed with selected local visual checks; scoped arithmetic replay, discrepancy and unit ambiguity retained; no target calibration or source-code replication.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-document review and arithmetic replay"
             }
           ]
         },
@@ -521,6 +527,12 @@
               "criterion": "Scoped primary documentary review and implemented robotic cell cost/capacity adapter; 11 exact-file local tests with extracted dependency; no acquired industrial data, calibration or independent validation.",
               "date": "2026-12-02",
               "reviewer": "Assistant — scoped documentary review and local contract tests"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_robot_references_20261202.json",
+              "criterion": "Two original PDFs retrieved, full text reviewed with selected local visual checks; scoped arithmetic replay, discrepancy and unit ambiguity retained; no target calibration or source-code replication.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-document review and arithmetic replay"
             }
           ]
         },
@@ -1405,7 +1417,7 @@
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
       "status": "IN_PROGRESS",
-      "next_action": "Qualify benchmark/task protocols and target context; acquire actual process quality, time, cost, permissions and field outcomes, expand contextual links and independent validation.",
+      "next_action": "Qualify benchmark/task protocols and target context; acquire actual process quality, time, cost, permissions and field outcomes, expand contextual links and independent validation. Two primary texts recovered and scoped arithmetic checked; obtain source data/code and resolve dimensional/denominator issues before applying reliability or TCO parameters.",
       "steps": {
         "original_references": {
           "status": "IN_PROGRESS",
@@ -1421,6 +1433,12 @@
               "criterion": "Nine published originals acquired, native source pins and private restore verified; 66 physical benchmark aggregate cells transcribed and cross-checked, historical runs and TH2 score-point inventory.",
               "date": "2026-12-01",
               "reviewer": "Assistant — scoped primary-source acquisition and native replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_robot_references_20261202.json",
+              "criterion": "Two original PDFs retrieved, full text reviewed with selected local visual checks; scoped arithmetic replay, discrepancy and unit ambiguity retained; no target calibration or source-code replication.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-document review and arithmetic replay"
             }
           ]
         },
@@ -1456,6 +1474,12 @@
               "criterion": "AutoEval specific evaluation-cell intervention, thermal drift and classifier limits, UR5e specifications and RoboTurk demonstration count discrepancy; no target transfer or raw replay.",
               "date": "2026-12-02",
               "reviewer": "Assistant — scoped documentary review and local contract tests"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_robot_references_20261202.json",
+              "criterion": "Two original PDFs retrieved, full text reviewed with selected local visual checks; scoped arithmetic replay, discrepancy and unit ambiguity retained; no target calibration or source-code replication.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-document review and arithmetic replay"
             }
           ]
         },
