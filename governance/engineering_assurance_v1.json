@@ -44,6 +44,12 @@
           "criterion": "Local negative direct-file and unauthenticated access tests, preliminary rights triage; public egress and approval not qualified",
           "date": "2026-12-01",
           "reviewer": "Assistant local execution and archive readback; not independent review"
+        },
+        {
+          "ref": "audits/vertical_001_v3e_projection_c04_20261201.json",
+          "criterion": "Scoped typed private projection and refusal tests; actual egress and independent release approval remain open",
+          "date": "2026-12-01",
+          "reviewer": "Assistant local execution and archive readback; not independent review"
         }
       ]
     },
@@ -83,6 +89,12 @@
         {
           "ref": "audits/vertical_001_v3e_hardening_20261201.json",
           "criterion": "Local negative direct-file and unauthenticated access tests, preliminary rights triage; public egress and approval not qualified",
+          "date": "2026-12-01",
+          "reviewer": "Assistant local execution and archive readback; not independent review"
+        },
+        {
+          "ref": "audits/vertical_001_v3e_projection_c04_20261201.json",
+          "criterion": "Scoped typed private projection and refusal tests; actual egress and independent release approval remain open",
           "date": "2026-12-01",
           "reviewer": "Assistant local execution and archive readback; not independent review"
         }
@@ -131,6 +143,12 @@
           "criterion": "36 local tests including 7 new and 28 offline renders; no browser HTTP E2E or independent acceptance",
           "date": "2026-12-01",
           "reviewer": "Assistant local execution and archive readback; not independent review"
+        },
+        {
+          "ref": "audits/vertical_001_v3e_projection_c04_20261201.json",
+          "criterion": "13 scoped private projection and negative tests; original network-dependent CI fixture follow-up retained",
+          "date": "2026-12-01",
+          "reviewer": "Assistant local execution and archive readback; not independent review"
         }
       ]
     },
@@ -151,6 +169,12 @@
         {
           "ref": "audits/vertical_001_v3e_hardening_20261201.json",
           "criterion": "36 local tests including 7 new and 28 offline renders; no browser HTTP E2E or independent acceptance",
+          "date": "2026-12-01",
+          "reviewer": "Assistant local execution and archive readback; not independent review"
+        },
+        {
+          "ref": "audits/vertical_001_v3e_projection_c04_20261201.json",
+          "criterion": "Eight offline renders in two themes, four sizes; initial focus and case keyboard expansion; HTTP and WCAG/Web Vitals not qualified",
           "date": "2026-12-01",
           "reviewer": "Assistant local execution and archive readback; not independent review"
         }
@@ -231,6 +255,12 @@
         {
           "ref": "audits/vertical_001_v3e_hardening_20261201.json",
           "criterion": "36 local tests including 7 new and 28 offline renders; no browser HTTP E2E or independent acceptance",
+          "date": "2026-12-01",
+          "reviewer": "Assistant local execution and archive readback; not independent review"
+        },
+        {
+          "ref": "audits/vertical_001_v3e_projection_c04_20261201.json",
+          "criterion": "Private C04 review with separate UI and limited visual/keyboard checks; no independent user validation",
           "date": "2026-12-01",
           "reviewer": "Assistant local execution and archive readback; not independent review"
         }
