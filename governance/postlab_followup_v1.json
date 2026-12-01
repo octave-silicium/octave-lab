@@ -763,24 +763,45 @@
         "G3.3/G4/G5"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
-      "status": "OPEN",
-      "next_action": "dataset_identification",
+      "status": "IN_PROGRESS",
+      "next_action": "rights_qualification and independent survey comparability review; obtain actual task/process adoption data before calibration",
       "steps": {
         "dataset_identification": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_adoption_20261201.json",
+              "criterion": "Two exact archived Eurostat source payloads replayed; 144 selected native cells, four withheld; no rights or admission decision.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — local native replay"
+            }
+          ]
         },
         "access_acquisition": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_adoption_20261201.json",
+              "criterion": "Two exact archived Eurostat source payloads replayed; 144 selected native cells, four withheld; no rights or admission decision.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — local native replay"
+            }
+          ]
         },
         "rights_qualification": {
           "status": "PENDING",
           "evidence": []
         },
         "quality_qualification": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_adoption_20261201.json",
+              "criterion": "Two exact archived Eurostat source payloads replayed; 144 selected native cells, four withheld; no rights or admission decision.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — local native replay"
+            }
+          ]
         },
         "admission": {
           "status": "PENDING",
