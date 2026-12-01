@@ -80,7 +80,15 @@
   "tests": {
     "local_passed": 11,
     "method": "Both new files independently reconstructed locally and Git blob SHA-1 matched exact branch blobs; only exact extracted _exact_cost dependency used; complete repository clone blocked by DNS. No full-suite or CI result claimed.",
-    "ci": "UNCONFIRMED"
+    "ci": {
+      "status": "SUCCESS",
+      "tested_commit": "b4796fe67d0411207078885b0647ad3c8d732e5f",
+      "postlab_run": 46772626632,
+      "data_run": 46772626618,
+      "postlab_job": 143089818110,
+      "robot_tests_passed": 11,
+      "verified_log": "383 items; receipt listed; all eleven named robot tests passed; not full economic-core suite"
+    }
   },
   "synthetic": {
     "currency": "EUR",
