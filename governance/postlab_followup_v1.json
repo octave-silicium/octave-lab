@@ -764,7 +764,7 @@
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
       "status": "IN_PROGRESS",
-      "next_action": "Qualify usage rights and geographic/provider selection; no France-specific autonomy/duration imputation, workforce adoption or substitution inference",
+      "next_action": "Qualify provider usage rights and geographic selection; add further native metrics with denominator and scope, representative firm/task adoption and France crosswalk independently",
       "steps": {
         "dataset_identification": {
           "status": "IN_PROGRESS",
@@ -824,6 +824,12 @@
               "criterion": "France 1328 of 1331 rows, 775 task IDs, 353 occupations; global 260758 of 261013 rows, 2820 IDs, 655 occupations. Geography and channel separate, France only pct.",
               "date": "2026-12-01",
               "reviewer": "Assistant — scoped primary-source acquisition and native replay"
+            },
+            {
+              "ref": "audits/l01_l02_context_20261201.json",
+              "criterion": "10,730 native pct rows displayed separately by channel/geography/month, 3,301 native task refs, 686 occupation codes, no imputation or adoption inference.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — local replay and scoped interface checks"
             }
           ]
         },
@@ -1299,7 +1305,7 @@
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
       "status": "IN_PROGRESS",
-      "next_action": "Qualify complete benchmark protocols, rights, comparable configurations, baseline and uncertainty; contextual capability-to-action eligibility and G1/G2 wiring, without inferring deployment",
+      "next_action": "Qualify detailed benchmark/task protocols, target context acceptance and independent field review; expand versioned evidence, calibrate only when comparable; process and G1 links remain open",
       "steps": {
         "original_references": {
           "status": "IN_PROGRESS",
@@ -1330,12 +1336,26 @@
           ]
         },
         "specification": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/l01_l02_context_20261201.json",
+              "criterion": "Exact archived O*NET and technological source payloads replayed; 150 separate benchmark configurations, 9 proposed action crosswalks, no occupational capability claim; G2 bidirectional local query and offline browser checks.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — local replay and scoped interface checks"
+            }
+          ]
         },
         "implementation": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/l01_l02_context_20261201.json",
+              "criterion": "Exact archived O*NET and technological source payloads replayed; 150 separate benchmark configurations, 9 proposed action crosswalks, no occupational capability claim; G2 bidirectional local query and offline browser checks.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — local replay and scoped interface checks"
+            }
+          ]
         },
         "calibration": {
           "status": "PENDING",

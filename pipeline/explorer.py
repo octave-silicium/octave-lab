@@ -113,7 +113,11 @@ def main():
             from .task_ratings import Ratings
             r=m["ratings"]
             ratings=Ratings(onet,read_pinned(r["task_ratings"]["path"],r["task_ratings"]["sha256"]),read_pinned(r["task_categories"]["path"],r["task_categories"]["sha256"]))
-        work=WorkExplorer(onet,rome,esco,ratings)
+        technology=None
+        if "technology_context" in m:
+            from .l01_context_bridge import ContextBridge
+            technology=ContextBridge.from_manifest(onet,m["technology_context"])
+        work=WorkExplorer(onet,rome,esco,ratings,technology=technology)
     server=ThreadingHTTPServer(("127.0.0.1",args.port),make_handler(explorer,private,work))
     print(f"Octave Lab local : http://127.0.0.1:{server.server_port} | prêt en {time.perf_counter()-t:.2f}s",flush=True)
     try:
