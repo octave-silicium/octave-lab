@@ -1,0 +1,29 @@
+{
+  "id": "V3E-VALUE-CHAIN-20261201",
+  "status": "NATIVE_VALUE_CHAIN_PROJECTION_LOCAL_VERIFIED",
+  "baseline_commit": "566eefb80a541577ddd5f293454e103976e9ba58",
+  "date": "2026-12-01",
+  "source_sha256": "db4189aa708c10122dadf09c17f8bb49e1dd45561f93bf5527abe8473a29aa73",
+  "source_archive_sha256": "3e4c3d982aedcc495b7e4744c0280bde9b623664f0e899e86fadb1636131886c",
+  "existing_audit_blob": "dac552e6376048caaf8918e16f63cf61b461ec25",
+  "existing_audit_checks": 16,
+  "products": 37,
+  "buying_branches": 37,
+  "native_cells": 2738,
+  "nonzero_cells": 2276,
+  "zero_cells": 462,
+  "local_tests": 7,
+  "private_bundle_sha256": "1999cf4cbed441676b1eeffe83080cf496a8b8bd427eb31f67e82cdb8678b853",
+  "private_file_sha256": "7894f90661e52c24fe9391c2b3c986e5ab8133a82206b71f24f69325a6b0bfcd",
+  "private_file_bytes": 493626,
+  "private_drive_readback_exact": true,
+  "postlab_obligations": 383,
+  "publication_authorized": false,
+  "limitations": [
+    "No new source, source promotion, engine or gate.",
+    "Source-native product-by-industry intermediate flows in 2022; not firm-to-firm supply chains, current flows, AI spending or occupation-sector mapping.",
+    "No empirical calibration or causal effect, no numerical propagation integrated with process.",
+    "Private output archived on Drive, not yet registered or restored in official DATA-VAULT.",
+    "No UI/HTTP integration or release; CI pending at write."
+  ]
+}
