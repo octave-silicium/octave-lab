@@ -83,3 +83,98 @@ def cost_ledger(case_ids,ledger):
     def metric(xs):
         return {"covered_cases":len(xs),"total":str(sum(xs,D(0))) if len(xs)==n else None}
     return {"scope":"DECLARED_MEASUREMENTS_AND_COST_ALLOCATION_NOT_AUTHENTICATED","cases":n,"wall_seconds":metric(all_wall),"human_person_seconds":metric(all_human),"human_seconds_by_phase":{p:str(phase_total[p]) for p in sorted(PHASES)} if complete_phases==n else None,"labor_cost_eur":metric(all_labor),"direct_variable_cost_eur":metric(all_direct),"error_cost_eur":metric(all_error),"fixed_cost_per_case_eur":str(fixed_per_case) if fixed_per_case is not None else None,"full_cost_eur":metric(all_full),"mean_full_cost_eur":str(sum(all_full,D(0))/n) if len(all_full)==n else None,"production_inference":False,"publication":"BLOCK_PUBLICATION"}
+
+
+# G3 cost measurement extension: exact billing components and accepted-output
+# denominator. Reuse the existing cost ledger; do not identify paid payroll
+# savings from active labor (economic_firm retains that separate responsibility).
+from fractions import Fraction as F
+
+
+def _exact_cost(value):
+    if type(value) not in (str,int) or len(str(value))>128:
+        raise ValueError('EXACT_COST_REQUIRED')
+    try:
+        x=F(value)
+    except (ValueError,ZeroDivisionError,OverflowError) as exc:
+        raise ValueError('INVALID_COST') from exc
+    if x<0:raise ValueError('NEGATIVE_COST')
+    return x
+
+
+def metered_api_cost(usage, tariff):
+    """Disjoint input token buckets, separate output and explicit tool charges.
+
+    One model, one service tier/context window, one currency and price vintage.
+    Caller must reconcile these counters with the native usage schema and choose
+    the applicable tariff BEFORE calling. No automatic FX, tier discounts, tax,
+    long-context mapping, or extrapolation from aggregate total tokens.
+    Unknown usage/charges are not zero. Result is a list-price computation,
+    not a provider invoice or a fully loaded cost.
+    """
+    buckets={'uncached_input','cache_read','cache_write_short','cache_write_long','output'}
+    if not isinstance(tariff,dict) or not isinstance(usage,dict):raise ValueError('API_SCOPE')
+    required=('provider','model','service_tier','context_rule','cache_rule','as_of','source','currency')
+    if any(not isinstance(tariff.get(k),str) or not tariff[k].strip() for k in required) or tariff['currency'] not in ('EUR','USD'):
+        raise ValueError('TARIFF_SCOPE')
+    if set(tariff.get('rates_per_million',{}))!=buckets or set(usage.get('tokens',{}))!=buckets:
+        raise ValueError('TOKEN_BUCKET_COVERAGE')
+    if usage.get('tariff_scope')!={k:tariff[k] for k in required}:
+        raise ValueError('USAGE_TARIFF_SCOPE')
+    if usage.get('basis') not in ('ASSUMPTION','DOCUMENTED_METER') or not isinstance(usage.get('reference'),str) or not usage['reference'].strip():
+        raise ValueError('USAGE_EVIDENCE')
+    counts=usage['tokens'];rates=tariff['rates_per_million']
+    if any(x is not None and (type(x) is not int or not 0<=x<=10**12) for x in [*counts.values(),usage.get('total_input_tokens')]):
+        raise ValueError('TOKEN_COUNT')
+    vals={k:None if rates[k] is None else _exact_cost(rates[k]) for k in buckets}
+    if all(counts[k] is not None for k in buckets-{'output'}) and usage.get('total_input_tokens') is not None:
+        if sum(counts[k] for k in buckets-{'output'})!=usage['total_input_tokens']:raise ValueError('INPUT_TOKEN_RECONCILIATION')
+    token_costs={k:(F(0) if counts[k]==0 else None if counts[k] is None or vals[k] is None else counts[k]*vals[k]/10**6) for k in sorted(buckets)}
+    tools=usage.get('tools');tool_costs={}
+    if tools is not None:
+        if not isinstance(tools,list):raise ValueError('TOOL_METER')
+        for line in tools:
+            if not isinstance(line,dict) or not isinstance(line.get('id'),str) or not line['id'] or line['id'] in tool_costs or line.get('currency')!=tariff['currency'] or not isinstance(line.get('reference'),str) or not line['reference'].strip():
+                raise ValueError('TOOL_SCOPE_OR_DUPLICATE')
+            count=line.get('quantity');rate=line.get('rate');den=line.get('units_per_rate')
+            if count is not None and (type(count) is not int or not 0<=count<=10**12):raise ValueError('TOOL_COUNT')
+            if type(den) is not int or den<=0:raise ValueError('TOOL_DENOMINATOR')
+            r=None if rate is None else _exact_cost(rate)
+            tool_costs[line['id']]=F(0) if count==0 else None if count is None or r is None else count*r/den
+    parts=[*token_costs.values(),*tool_costs.values()]
+    complete=(usage.get('meter_complete') is True and usage.get('total_input_tokens') is not None and tools is not None and all(x is not None for x in parts))
+    fmt=lambda x:None if x is None else str(x)
+    return {'token_costs':{k:fmt(x) for k,x in token_costs.items()},'tool_costs':{k:fmt(x) for k,x in tool_costs.items()},'total':fmt(sum(parts,F(0))) if complete else None,'currency':tariff['currency'],'complete':complete,'basis':usage['basis'],'usage_reference':usage['reference'],'tariff_scope':{k:tariff[k] for k in required},'scope':'METERED_LIST_PRICE_NOT_INVOICE_OR_TCO','publication':'BLOCK_PUBLICATION'}
+
+
+def accepted_cost_ledger(case_ids, accepted_case_ids, ledger, output_contract):
+    """All attempt costs, including rejected/incomplete cases, divided by
+    accepted results. One distinct attempted case yields at most one output.
+    Unknown acceptance/zero accepted outputs do not become zero cost.
+    Reuses existing active-effort/allocated cost ledger, NOT paid payroll.
+    """
+    if not isinstance(output_contract,str) or not output_contract.strip():raise ValueError('OUTPUT_CONTRACT')
+    out=cost_ledger(case_ids,ledger)
+    if accepted_case_ids is None:
+        n=None
+    else:
+        if not isinstance(accepted_case_ids,(list,tuple)) or len(accepted_case_ids)!=len(set(accepted_case_ids)) or not set(accepted_case_ids)<=set(case_ids):raise ValueError('ACCEPTED_CASE_IDS')
+        n=len(accepted_case_ids)
+    total=out['full_cost_eur']['total']
+    return {'ledger':out,'output_contract':output_contract,'accepted_outputs':n,'allocated_cost_per_accepted_output_eur':str(F(total)/n) if total is not None and n else None,'scope':'ACTIVE_EFFORT_AND_DECLARED_ALLOCATION_NOT_PAYROLL_OR_TCO','publication':'BLOCK_PUBLICATION'}
+
+
+def one_attempt_fallback(*, generation_cost, success_fraction, fallback_human_cost, validation_cost, other_cost, currency, scope):
+    """Conditional single attempt, then full human fallback on a detected fail.
+    Assumes success/failure detection and fallback success. Every attempt is
+    charged. Validation/other costs are required, not implicitly zero. Does not
+    assume independent retries or transfer benchmark scores to workplaces.
+    """
+    if currency not in ('USD','EUR','NATIVE_COST_UNIT') or not isinstance(scope,str) or not scope.strip():raise ValueError('FALLBACK_SCOPE')
+    inputs=[generation_cost,success_fraction,fallback_human_cost,validation_cost,other_cost]
+    a,p,h,v,o=[None if x is None else _exact_cost(x) for x in inputs]
+    if p is not None and p>1:raise ValueError('SUCCESS_FRACTION')
+    partial=None if any(x is None for x in (a,p,h)) else a+(1-p)*h
+    total=None if any(x is None for x in (partial,v,o)) else partial+v+o
+    fmt=lambda x:None if x is None else str(x)
+    return {'attempt_and_fallback_cost':fmt(partial),'declared_total_cost':fmt(total),'currency':currency,'scope':scope,'basis':'CONDITIONAL_SCENARIO','full_economic_cost_established':False,'publication':'BLOCK_PUBLICATION'}

@@ -463,24 +463,52 @@
         "G3.3/G4/G5"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
-      "status": "OPEN",
-      "next_action": "original_references",
+      "status": "IN_PROGRESS",
+      "next_action": "Qualify target process usage meters, acceptance, human review/rework, paid labor avoidability, integration, robotic capital/maintenance and capacity; complete existing full cost model calibration, independent review and validation.",
       "steps": {
         "original_references": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_process_cost_20261201.json",
+              "criterion": "Exact archived 24,008 TH1.1 runs, original source estimator replay and counter-test; extended existing cost ledger with metered charges, accepted output denominator and missingness safeguards. No target calibration or validated economics.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — pinned source and scoped technical replay"
+            }
+          ]
         },
         "scientific_review": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_process_cost_20261201.json",
+              "criterion": "Exact archived 24,008 TH1.1 runs, original source estimator replay and counter-test; extended existing cost ledger with metered charges, accepted output denominator and missingness safeguards. No target calibration or validated economics.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — pinned source and scoped technical replay"
+            }
+          ]
         },
         "specification": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_process_cost_20261201.json",
+              "criterion": "Exact archived 24,008 TH1.1 runs, original source estimator replay and counter-test; extended existing cost ledger with metered charges, accepted output denominator and missingness safeguards. No target calibration or validated economics.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — pinned source and scoped technical replay"
+            }
+          ]
         },
         "implementation": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_process_cost_20261201.json",
+              "criterion": "Exact archived 24,008 TH1.1 runs, original source estimator replay and counter-test; extended existing cost ledger with metered charges, accepted output denominator and missingness safeguards. No target calibration or validated economics.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — pinned source and scoped technical replay"
+            }
+          ]
         },
         "calibration": {
           "status": "PENDING",
@@ -1332,6 +1360,12 @@
               "criterion": "RoboChallenge Zero complete 11-page report, Figure 3 and totals reconciled, scoped protocol limitations and other source inventories; no full cross-benchmark scientific review.",
               "date": "2026-12-01",
               "reviewer": "Assistant — scoped primary-source acquisition and native replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_process_cost_20261201.json",
+              "criterion": "Exact archived 24,008 TH1.1 runs, original source estimator replay and counter-test; extended existing cost ledger with metered charges, accepted output denominator and missingness safeguards. No target calibration or validated economics.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — pinned source and scoped technical replay"
             }
           ]
         },
