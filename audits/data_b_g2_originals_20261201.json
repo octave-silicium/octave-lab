@@ -1,0 +1,27 @@
+{
+  "id": "DATA-B-G2-ORIGINALS-20261201",
+  "date": "2026-12-01",
+  "baseline_commit": "463408716223ebf5a079d40ecb01ea8ede36d05e",
+  "status": "EXACT_HISTORICAL_G2_SOURCE_MEMBERS_RECOVERED",
+  "g2_v03_sqlite_sha256": "ce037a2277cf88452b10f4153ae66f19910cb096d45dded05951a7773ba6220c",
+  "fap": {
+    "historical_member_count": 10,
+    "matched_name_size_sha256": 10,
+    "bytes": 16489903,
+    "xlsx_crc_passed": 7,
+    "csv_files": 3,
+    "original_zip_recovered": false,
+    "original_zip_sha256": "1c09015d52a16249e58cea9ec10dd597b391e3250145a32a2a551764e6f97fd0"
+  },
+  "esco": {
+    "archives_matched_sha256_size": 3,
+    "zip_crc_passed": 3
+  },
+  "private_receipt_sha256": "f62dab5518da2f428afd8c15aef2aa5b0f28529d43753117a838d996e31b5c14",
+  "limitations": [
+    "Original FAP ZIP container not recovered; all ten recorded payload member hashes and sizes match exactly. A repackaged ZIP would be a different archive identity.",
+    "MMO methodology PDF remains unavailable. No complete source replay, new admission, crosswalk validation or public rights clearance.",
+    "No new independent durable binary backup or production vault deployment."
+  ],
+  "publication_authorized": false
+}
