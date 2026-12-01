@@ -1,0 +1,236 @@
+{
+  "id": "V3E-PROCESS-FR-CONTEXT-20261201",
+  "publication": "BLOCK_PUBLICATION",
+  "baseline_commit": "85a7a9784aae665029ce3519036c492fee45ba6f",
+  "previous_ci": {
+    "run_id": 46621986434,
+    "conclusion": "success"
+  },
+  "portfolio_pin": "f262a537c6bcb156d93ff364f62943b60eba3e8a867eda76437e147a5405850a",
+  "prior_html_pin": "8999a7df439e2d378e89e447d09d794c6d079f84bbd03183eac39b982e3fd3be",
+  "crosswalk_blob_sha1": "212090bc2a6dd426ace791cff7494bed0ff8baeb",
+  "projection_sha256": "25e4653500d13870aefc3046b7278e5153d9b056927b66573de2198bd2987445",
+  "projection_payload_sha256": "f0844518f9f485367c4c626a6b565f616bdb4f1c3aa02e3c158aed36ae1d7462",
+  "html_sha256": "8f6b2d738da74803b926130bcf3d781a2e5469f9f0682be5c077c9ab8793cfaa",
+  "html_bytes": 565072,
+  "audit": {
+    "processes": 9,
+    "with_selected_context": 8,
+    "selected_context_links": {
+      "ESCO": 8,
+      "ROME": 9
+    },
+    "distinct_onet_codes": 6,
+    "paths_per_process_total": 344,
+    "unique_documentary_paths": 205,
+    "empirical_inputs_supplied": 0,
+    "task_equivalences": 0,
+    "qualified_workplace_actions": 0,
+    "impact_estimates": 0
+  },
+  "processes": [
+    {
+      "id": "octave:process:portfolio-checkpoint-fix-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "documentary_paths": 64,
+      "selected_context_links": 2,
+      "status": "CANDIDATE_CONTEXT",
+      "economic_inputs_missing": 15
+    },
+    {
+      "id": "octave:process:portfolio-diagnose-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:14661",
+      "documentary_paths": 24,
+      "selected_context_links": 2,
+      "status": "CANDIDATE_CONTEXT",
+      "economic_inputs_missing": 15
+    },
+    {
+      "id": "octave:process:software-maintenance-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:21680",
+      "documentary_paths": 24,
+      "selected_context_links": 2,
+      "status": "CANDIDATE_CONTEXT",
+      "economic_inputs_missing": 15
+    },
+    {
+      "id": "octave:process:portfolio-handle-flexible-cable",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:49-9052.00:20807",
+      "documentary_paths": 42,
+      "selected_context_links": 2,
+      "status": "CANDIDATE_CONTEXT",
+      "economic_inputs_missing": 16
+    },
+    {
+      "id": "octave:process:portfolio-modify-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "documentary_paths": 64,
+      "selected_context_links": 2,
+      "status": "CANDIDATE_CONTEXT",
+      "economic_inputs_missing": 15
+    },
+    {
+      "id": "octave:process:portfolio-position-for-test",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:20304",
+      "documentary_paths": 51,
+      "selected_context_links": 2,
+      "status": "CANDIDATE_CONTEXT",
+      "economic_inputs_missing": 16
+    },
+    {
+      "id": "octave:process:portfolio-sort-by-appearance",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:12493",
+      "documentary_paths": 51,
+      "selected_context_links": 2,
+      "status": "CANDIDATE_CONTEXT",
+      "economic_inputs_missing": 16
+    },
+    {
+      "id": "octave:process:portfolio-sort-by-size",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9198.00:12704",
+      "documentary_paths": 7,
+      "selected_context_links": 0,
+      "status": "NO_SELECTED_SUPPORT_IN_SCOPE",
+      "economic_inputs_missing": 16
+    },
+    {
+      "id": "octave:process:portfolio-sort-rigid-products",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:53-7064.00:3222",
+      "documentary_paths": 17,
+      "selected_context_links": 3,
+      "status": "CANDIDATE_CONTEXT",
+      "economic_inputs_missing": 16
+    }
+  ],
+  "tests": {
+    "local_passed": 12,
+    "real_pinned_originals": true,
+    "browser": [
+      {
+        "width": 1440,
+        "theme": "light",
+        "navigation": true,
+        "native_evidence": true,
+        "missing_inputs": true,
+        "negative_case": true,
+        "overflow": false,
+        "external_requests": 0,
+        "js_errors": 0
+      },
+      {
+        "width": 1440,
+        "theme": "dark",
+        "navigation": true,
+        "native_evidence": true,
+        "missing_inputs": true,
+        "negative_case": true,
+        "overflow": false,
+        "external_requests": 0,
+        "js_errors": 0
+      },
+      {
+        "width": 1280,
+        "theme": "light",
+        "navigation": true,
+        "native_evidence": true,
+        "missing_inputs": true,
+        "negative_case": true,
+        "overflow": false,
+        "external_requests": 0,
+        "js_errors": 0
+      },
+      {
+        "width": 1280,
+        "theme": "dark",
+        "navigation": true,
+        "native_evidence": true,
+        "missing_inputs": true,
+        "negative_case": true,
+        "overflow": false,
+        "external_requests": 0,
+        "js_errors": 0
+      },
+      {
+        "width": 768,
+        "theme": "light",
+        "navigation": true,
+        "native_evidence": true,
+        "missing_inputs": true,
+        "negative_case": true,
+        "overflow": false,
+        "external_requests": 0,
+        "js_errors": 0
+      },
+      {
+        "width": 768,
+        "theme": "dark",
+        "navigation": true,
+        "native_evidence": true,
+        "missing_inputs": true,
+        "negative_case": true,
+        "overflow": false,
+        "external_requests": 0,
+        "js_errors": 0
+      },
+      {
+        "width": 390,
+        "theme": "light",
+        "navigation": true,
+        "native_evidence": true,
+        "missing_inputs": true,
+        "negative_case": true,
+        "overflow": false,
+        "external_requests": 0,
+        "js_errors": 0
+      },
+      {
+        "width": 390,
+        "theme": "dark",
+        "navigation": true,
+        "native_evidence": true,
+        "missing_inputs": true,
+        "negative_case": true,
+        "overflow": false,
+        "external_requests": 0,
+        "js_errors": 0
+      }
+    ],
+    "browser_mode": "OFFLINE_DOM_FULL_HTML",
+    "direct_file_navigation": "BLOCKED_BY_ADMINISTRATOR",
+    "prior_chapters_preserved": true,
+    "chapters": 10,
+    "http_e2e": false,
+    "manual_accessibility": false,
+    "independent_review": false
+  },
+  "code_blob_sha1": {
+    "pipeline/vertical_process_fr_context.py": "ce933fad49b369307d9dbabb24bfd6e09ec94427",
+    "pipeline/render_process_fr_context.py": "bc4ec57b9d577f2e6dd28f594e58d4071e6ed166",
+    "tests/test_vertical_process_fr_context.py": "eeb8f07e9ad8a2f4d877175e9ed17a0739685f41",
+    "tests/test_render_process_fr_context.py": "c97a4ece7ef1e8911144603069d3c1f52f0d17fe"
+  },
+  "limits": [
+    "All selected links are analyst proposals, not validated action equivalence.",
+    "Occupation mappings use historical versions; native current identifiers alone do not qualify version compatibility.",
+    "No transfer of benchmark performance, provider usage, sector rates, hours or costs.",
+    "No selected support is not evidence that the action is absent from a profession.",
+    "No live international G2 API or UI integration; appended private investigation only.",
+    "Canonical DATA-VAULT registration of preceding nine international originals and this derived artifact remains open; no activation, merge, or publication.",
+    "No independent workplace review, actual economic measurement, or rights admission."
+  ],
+  "private_archive_sha256": "37cfb4a56bdc92363676500e9e4d7299f1ec7b2290fd976b21bb8dff8db97310",
+  "private_archive_exact_drive_readback": true,
+  "private_archive_local_authenticated_replay": true,
+  "private_html_exact_drive_readback": true,
+  "postlab_obligations": 383,
+  "ci": "PENDING_AT_WRITE"
+}
