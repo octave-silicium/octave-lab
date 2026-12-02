@@ -1,0 +1,285 @@
+{
+  "id": "V3E-DATA-FRESHNESS-20261202",
+  "date": "2026-12-02",
+  "baseline_commit": "eed185e815e62b3931a3e8b727de86ecaa8e097b",
+  "publication": "BLOCK_PUBLICATION",
+  "scope": "Owner-approved cross-project freshness requirement. Initial partial audit of all 14 refresh-source IDs and priority technology families; private 79-source workbook inventory inspected, not 79 live endpoint checks. No new model or independent registry.",
+  "rules": {
+    "separate_dates": [
+      "observation_start",
+      "observation_end",
+      "publication",
+      "revision",
+      "acquisition",
+      "last_verified"
+    ],
+    "version": [
+      "hardware",
+      "firmware",
+      "model",
+      "protocol",
+      "geography",
+      "population",
+      "unit"
+    ],
+    "current_claim": "Use latest relevant qualified observation, not merely newest publication; compare publisher version and actual data coverage, record delay relative to release cadence; unknown or materially stale blocks current-state inference, not historical analysis.",
+    "historical": "Retain original vintages, point-in-time reproducibility and methodological references. Never relabel older observations or silently overwrite.",
+    "exceptions": "Document purpose, latest search, reason and uncertainty for older sources; distinguish structural/statistical lag from stale technology. Do not equate release date or model release date with evaluation date.",
+    "refresh": "Reuse existing DATA-002/DATA-REFRESH/DATA-VAULT, version/delta checks and owner request when exact source unavailable; priority weekly review for fast-moving IA/robotics and tariff sources, existing daily/monthly/annual cadences retained. No scheduled execution claimed."
+  },
+  "monitored_sources": [
+    {
+      "id": "indeed_national_total_daily",
+      "frequency": "daily",
+      "baseline_sha256": "ab1873dd2cef837504c473299356d5d53390dc620d6a661cf659c0c28a38e10f",
+      "status": "PENDING_EXACT_VERSION_AND_OBSERVATION_CHECK",
+      "held": null,
+      "current": null,
+      "action": "Read exact producer endpoint, retrieve held version metadata and compare last observation/release and revision."
+    },
+    {
+      "id": "indeed_sector_total_daily",
+      "frequency": "daily",
+      "baseline_sha256": "9d7ce5aecd8269931a273ae5a13583adbcebc1a2bca0960980b7e0ab647e347a",
+      "status": "PENDING_EXACT_VERSION_AND_OBSERVATION_CHECK",
+      "held": null,
+      "current": null,
+      "action": "Read exact producer endpoint, retrieve held version metadata and compare last observation/release and revision."
+    },
+    {
+      "id": "dares_offers_monthly",
+      "frequency": "weekly",
+      "baseline_sha256": "1ea5f3f5a0dea3ba3c9b58f486cd965ab30802204882578b16d11b81f4b82cb7",
+      "status": "RELATED_RELEASE_NOT_EXACT_SERIES_CHECK",
+      "held": "historical 2026-09 audit",
+      "current": "October 2026 France Travail registered jobseekers available; offers endpoint latest observation not checked",
+      "url": "https://dares.travail-emploi.gouv.fr/donnees/demandeurs-emploi-inscrits-france-travail-donnees-mensuelles"
+    },
+    {
+      "id": "insee_employment",
+      "frequency": "weekly",
+      "baseline_sha256": "a13c18d4fd17ff7684db8adb56e92642b31a345af529b46f68e8d0046e159a48",
+      "status": "NEWER_RELEASE_IDENTIFIED_VS_HISTORICAL_SNAPSHOT",
+      "held": "2026Q2 historical workbook audit",
+      "current": "2026Q3 detailed release 2026-11-27",
+      "url": "https://www.insee.fr/fr/statistiques/2496914",
+      "action": "Acquire current XLSX and methodology, compare period/revisions to most recent private raw vintage; do not assume historical snapshot is active."
+    },
+    {
+      "id": "urssaf_na88",
+      "frequency": "weekly",
+      "baseline_sha256": "9ec16fb077e554518f5a1ade579684a8c91d56f293c7b9897f07b40226833222",
+      "status": "PENDING_EXACT_VERSION_AND_OBSERVATION_CHECK",
+      "held": null,
+      "current": null,
+      "action": "Read exact producer endpoint, retrieve held version metadata and compare last observation/release and revision."
+    },
+    {
+      "id": "urssaf_dpae_na38",
+      "frequency": "weekly",
+      "baseline_sha256": "42cd99124b1ef5f0a39afc481c42e70d5adc0fbfb535a7cb53f2653dfd41f549",
+      "status": "RELEASE_METADATA_CHECKED_NOT_LATEST_BYTES",
+      "held": "historical pin; latest held period not established this tranche",
+      "current": "2026Q3, update 2026-10-30",
+      "url": "https://open.urssaf.fr/explore/dataset/dpae-france-entiere-x-na38/dataviz/"
+    },
+    {
+      "id": "urssaf_dpae_monthly",
+      "frequency": "weekly",
+      "baseline_sha256": "e0789b561ae47d5ce444e8f87f84fd2d076a3c460fba4a54f1cb6de7027a4a7b",
+      "status": "RELEASE_METADATA_CHECKED_NOT_LATEST_BYTES",
+      "held": "2026-10 from owner export (new vintage)",
+      "current": "publication resumed 2026-10-30, exact current observation endpoint not verified",
+      "url": "https://open.urssaf.fr/explore/dataset/dpae-mensuelles-france-entiere/analyze/"
+    },
+    {
+      "id": "eurostat_size",
+      "frequency": "weekly",
+      "baseline_sha256": "f5f541e46daefe16722efeced6d8bfeb99578eedc1e8c12476a029f5f45edd73",
+      "status": "PENDING_EXACT_VERSION_AND_OBSERVATION_CHECK",
+      "held": null,
+      "current": null,
+      "action": "Read exact producer endpoint, retrieve held version metadata and compare last observation/release and revision."
+    },
+    {
+      "id": "eurostat_nace",
+      "frequency": "weekly",
+      "baseline_sha256": "0c701942ea3d15bd1350e6938b27a5713f9d39f366b620723995b98077a469a8",
+      "status": "PENDING_EXACT_VERSION_AND_OBSERVATION_CHECK",
+      "held": null,
+      "current": null,
+      "action": "Read exact producer endpoint, retrieve held version metadata and compare last observation/release and revision."
+    },
+    {
+      "id": "rome",
+      "frequency": "weekly",
+      "baseline_sha256": "ae63cf9155c59710175ed214b9ad4310e5d52c88582eb9a8c90e8505cacf7fcb",
+      "status": "PENDING_EXACT_VERSION_AND_OBSERVATION_CHECK",
+      "held": null,
+      "current": null,
+      "action": "Read exact producer endpoint, retrieve held version metadata and compare last observation/release and revision."
+    },
+    {
+      "id": "onet",
+      "frequency": "weekly",
+      "baseline_sha256": null,
+      "status": "LATEST_DISPLAYED_VERSION_MATCH",
+      "held": "31.0",
+      "current": "31.0 August 2026",
+      "url": "https://www.onetcenter.org/db_releases.html"
+    },
+    {
+      "id": "esco",
+      "frequency": "weekly",
+      "baseline_sha256": null,
+      "status": "LATEST_DISPLAYED_VERSION_MATCH",
+      "held": "1.2.1",
+      "current": "1.2.1 2025-12-10",
+      "url": "https://esco.ec.europa.eu/en/use-esco/download"
+    },
+    {
+      "id": "dares_mmo",
+      "frequency": "weekly",
+      "baseline_sha256": null,
+      "status": "LATEST_DISPLAYED_PERIOD_MATCH",
+      "held": "2026Q2 corrected original",
+      "current": "2026Q2",
+      "url": "https://dares.travail-emploi.gouv.fr/donnees/les-mouvements-de-main-doeuvre"
+    },
+    {
+      "id": "dares_fap",
+      "frequency": "monthly",
+      "baseline_sha256": null,
+      "status": "PENDING_EXACT_VERSION_AND_OBSERVATION_CHECK",
+      "held": null,
+      "current": null,
+      "action": "Read exact producer endpoint, retrieve held version metadata and compare last observation/release and revision."
+    }
+  ],
+  "priority_technology": [
+    {
+      "id": "IFR",
+      "held": "2026 executive summary only, PDF header check historical receipt",
+      "latest": "World Robotics 2026 released 2026-09-24, observations 2025",
+      "status": "LATEST_DISPLAYED_RELEASE_MATCH_PARTIAL_CONTENT",
+      "url": "https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally"
+    },
+    {
+      "id": "Epoch",
+      "held": "3731 rows, archived December 1 acquisition",
+      "latest": "3731 models as of November 24 according to producer documentation",
+      "status": "COUNT_MATCH_NOT_BYTE_OR_VERSION_EQUIVALENCE",
+      "url": "https://epoch.ai/data/ai-models-documentation/inclusion"
+    },
+    {
+      "id": "METR",
+      "held": "TH1.1 historical page last updated September 8 2026, raw historical replays",
+      "latest": "November 20 2026 capability update discusses TH2",
+      "status": "NEWER_METHOD_IDENTIFIED_NO_RAW_ACQUISITION",
+      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "action": "Locate original TH2 task protocol/results and compare only qualified common measures; no extrapolation."
+    },
+    {
+      "id": "Anthropic",
+      "held": "April-May 2026 native API aggregates release June 26",
+      "latest": null,
+      "status": "LATEST_RELEASE_UNCONFIRMED"
+    },
+    {
+      "id": "RoboArena",
+      "held": "global metadata and one session only, previous receipt",
+      "latest": "July 17 2026 latest dump in producer account listing inspected; live benchmark planned through December",
+      "status": "PUBLISHED_DUMP_IDENTIFIED_SCOPE_NOT_RECONCILED",
+      "url": "https://huggingface.co/RoboArena/datasets",
+      "action": "Check actual archived metadata version versus dump; retrieve relevant native outcomes and protocol."
+    },
+    {
+      "id": "NIST",
+      "held": "Owner six originals archived with exact return reconstruction, observation date 2018-04-18",
+      "latest": null,
+      "status": "HISTORICAL_METHOD_ONLY",
+      "url": "https://doi.org/10.18434/mds2-2361",
+      "action": "Preserve as historical methodological replay; no contemporary frontier calibration."
+    },
+    {
+      "id": "Yao",
+      "held": "2026 paper associated CSVs retrieved; 2025 thesis mentioned by source; collection date unresolved",
+      "latest": null,
+      "status": "COLLECTION_DATE_UNCONFIRMED",
+      "url": "https://doi.org/10.1016/j.asoc.2026.116099"
+    }
+  ],
+  "new_candidates": [
+    {
+      "id": "MOROOP",
+      "doi": "10.71775/kth.vx0cq-w7h93",
+      "url": "https://datarepository.kth.se/records/vx0cq-w7h93",
+      "file": "MoRoOp_V_1_0_1.zip",
+      "download": "https://datarepository.kth.se/records/vx0cq-w7h93/files/MoRoOp_V_1_0_1.zip",
+      "publisher_md5": "818f0b55129e181f3c0fa610b2059c96",
+      "size_reported": "14.9 MB",
+      "observation_start": "2026-07-27",
+      "observation_end": "2026-07-31",
+      "version": "1.0.1 (dependency export bug fixed)",
+      "publication": "record created 2026-09-10; data paper preprint 2026-10-01",
+      "hardware": "wheel.me AMR, lab logistics",
+      "data": "72 h; nine eight-hour shifts per preprint, catalogue ten shift folders; reconcile actual coverage. jobs, operations, dispatch, raw and cleaned robot state, kit catalogue.",
+      "rights": "CC BY 4.0 declared in mirror metadata; official rights and attribution review pending",
+      "status": "RAW_DOWNLOAD_BLOCKED",
+      "attempts": "direct curl DNS failure and container download failure",
+      "priority": "P0",
+      "limit": "Lab production logistics, not field fleet TCO, no human payroll inference. Request original archive."
+    },
+    {
+      "id": "RMPD",
+      "doi": "10.5281/zenodo.18549433",
+      "url": "https://zenodo.org/records/18549433",
+      "observation_start": null,
+      "observation_end": null,
+      "publication": "2026-02-09 dataset; 2026-06-30 paper",
+      "hardware": "ABB IRB 4400, Leica AT960 laser tracker",
+      "data": "31025 trajectories, 103073 segments, nominal 150 GB restored database; sample six trajectories 4 MB, schema 28.6 kB, dump 28.1 GB.",
+      "files": [
+        {
+          "name": "samples.zip",
+          "md5": "5ce44686ac54640776995342809b25e8"
+        },
+        {
+          "name": "schema_rmpd.sql",
+          "md5": "ca407b92ebf12f48bb90f17be3f0ddb7"
+        }
+      ],
+      "status": "METADATA_ONLY",
+      "priority": "P1_SAMPLE_ONLY",
+      "limit": "Observation period unknown, legacy robot; do not acquire huge dump before value/rights/age check; no unit cost."
+    },
+    {
+      "id": "KUHR",
+      "doi": "10.5281/zenodo.17855686",
+      "url": "https://zenodo.org/records/17855686",
+      "publication": "2025-12-08",
+      "observation_start": null,
+      "observation_end": null,
+      "hardware": "seven-axis industrial robot",
+      "data": "Joint motion and energy records, normal and deliberately altered conditions",
+      "file": "robot.data.zip",
+      "publisher_md5": "82b7178a4268bcc0c39625869565968b",
+      "size_reported": "269.2 MB",
+      "status": "METADATA_ONLY",
+      "priority": "P1_VERIFY_DATE_AND_RIGHTS",
+      "limit": "Not observed failure distribution; measurement dates and hardware generation unknown, verify before contemporary inference."
+    }
+  ],
+  "counts": {
+    "monitored_sources": 14,
+    "monitored_with_nonpending_metadata_check": 7,
+    "all_historical_catalog": 79,
+    "all_live_endpoints_checked": false,
+    "raw_new_contemporary_datasets_acquired": 0,
+    "target_processes": 9,
+    "target_inputs_filled": 0,
+    "target_unknown": 140,
+    "obligations": 383
+  },
+  "next": "Acquire MoRoOp 1.0.1 and original Insee Q3 workbook + method, reconcile held releases and all remaining catalogue IDs, retrieve current METR and RoboArena native records; then native replay, rights, target qualification, G3.3; no change to adoption/demand/propagation sequence."
+}
