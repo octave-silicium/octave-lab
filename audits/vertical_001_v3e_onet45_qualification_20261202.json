@@ -1,0 +1,138 @@
+{
+  "id": "V3E-ONET45-QUALIFICATION-20261202",
+  "date": "2026-12-02",
+  "status": "ALL_TABLES_STRUCTURAL_REVIEW_AND_NATIVE_PATH_REPLAY_NOT_ADMITTED",
+  "baseline_commit": "e9ccae8c0abcad3860d8413b9aa3bb628b5ce2db",
+  "source": {
+    "archive": "db_31_0_csv.zip",
+    "sha256": "55033fc68b4c13ec23e7f74dc6378660f6e854e75d55d6e333ae0a761d3987cd",
+    "version": "31.0 August 2026",
+    "license": "CC BY 4.0",
+    "attribution": "Includes information from the O*NET 31.0 Database by USDOL/ETA under CC BY 4.0; reorganized by Octave Lab, not endorsed by USDOL/ETA.",
+    "scope": "US native descriptive reference",
+    "documentation": [
+      "https://www.onetcenter.org/database.html",
+      "https://www.onetcenter.org/dictionary/31.0/csv/work_context.html",
+      "https://www.onetcenter.org/dictionary/31.0/csv/task_ratings.html",
+      "https://www.onetcenter.org/dictionary/31.0/mssql/appendix_incumbent.html",
+      "https://www.onetcenter.org/dictionary/31.0/csv/specific_interest_areas.html"
+    ],
+    "methodology_review": "Selected documentation and README only; full methodology and version-comparison review remains open."
+  },
+  "manifest": "audits/onet31_full_dimension_manifest_20261202.json",
+  "summary": {
+    "tables": 45,
+    "rows": 1120006,
+    "issues_under_selected_checks": 0,
+    "rating_tables": 12,
+    "rating_rows": 921369,
+    "exclusive_flag_dispositions": {
+      "descriptive_only": 590865,
+      "flag_absent": 176496,
+      "no_precision_flag_column": 118791,
+      "not_relevant": 18298,
+      "withheld_low_precision": 16919
+    },
+    "present_category_groups": 73438,
+    "incomplete_or_sum_outside_0_1pp": 0,
+    "groups_not_all_descriptive": 28557,
+    "updated_before_2024": 506101,
+    "updated_before_2022": 374526,
+    "semantic_relation_rows": 1417,
+    "profiles": {
+      "47-2152.00": [
+        21,
+        1376
+      ],
+      "51-6011.00": [
+        22,
+        1383
+      ],
+      "43-3031.00": [
+        22,
+        1456
+      ],
+      "15-1252.00": [
+        21,
+        1628
+      ]
+    }
+  },
+  "native_paths": {
+    "scope": "documentary paths, task -> DWA -> IWA -> GWA <- native element link; ratings remain occupation-level, not task-level values",
+    "hierarchy_projection_exact": true,
+    "paths": 483241,
+    "unique_task_element_candidates": 421549,
+    "tasks": 18838,
+    "occupations": 923,
+    "families": {
+      "abilities": [
+        213839,
+        185558,
+        18838
+      ],
+      "essential_skills": [
+        56576,
+        49459,
+        15145
+      ],
+      "transferable_skills": [
+        54640,
+        49133,
+        11705
+      ],
+      "work_styles": [
+        158186,
+        137399,
+        18838
+      ]
+    },
+    "family_columns": [
+      "paths",
+      "distinct_task_element",
+      "tasks"
+    ],
+    "context_candidates_distinct": 456411,
+    "context_candidate_key": "occupation, context element, dimension table, linked element; includes flagged rows, not independent evidence",
+    "examples": {
+      "accounting": 16,
+      "plumbing": 8,
+      "laundry": 38
+    },
+    "task_specific_ratings": null,
+    "script_sha256": "4e7441cbfda8cca2c986387f492d57d85e503cbe6c4d9c0602a4f0198bf9b1d2",
+    "output_sha256": "94e185fe0e043bf30e986dac920dfe4d88bb696792cfa5a33a9d404189d3d34b",
+    "repeat_identical": true
+  },
+  "implementation": {
+    "module": "pipeline/onet_dimensions.py",
+    "module_blob": "316a535bc8085fdfb25b116a7dca3f2f433bcdae",
+    "tests": "tests/test_onet_dimensions.py",
+    "test_blob": "64b5a8b1c2f52373e3d563ca10ef2b78545deb35",
+    "tests_passed": 8,
+    "qualification_runs_identical": 3,
+    "scope": "Offline audit/projection using existing O*NET identity semantics; no public route or graph replacement. Candidate keys for this release only; full publisher PK validation not claimed. Raw private profiles retain source flags; not delivery payload.",
+    "bundle_sha256": "909b02379b9f938cb917027a2205b1bbd1b4fbbf2a3959e4b516eee11ca46334",
+    "markdown_sha256": "273ee5ef77b3c7c07ec4895e28dd279c6bd9f4279a254ef5a2fbc54d8d68d6d7",
+    "drive_return_hashes_match": true,
+    "bundle_members_verified": 13
+  },
+  "architecture": {
+    "decision": "ARCH-002-ADAPTIVE-20261202",
+    "dispositions": "all 45 tables individually assigned proposed native roles, uses and dependencies; integrate measurements as contextual assertions, categories/scale definitions as references, aliases and semantic relations separately; no indiscriminate graph conversion",
+    "alternatives": "Reject all-as-edges; offline relational projection selected for this tranche; specialized graph/engine only if material benefits justify after benchmark/ADR.",
+    "future": "Reuse existing G2/work_graph/task_ratings/work_explorer and review source-specific semantics before admission. US native data not transferred to France without qualified crosswalk. L01 digital/physical benchmarks keep configuration, protocol, environment, outcomes, costs and dates. L03-L09 require field measurements and identified mechanisms."
+  },
+  "limits": {
+    "obligations": 383,
+    "target_unknown": 140,
+    "processes": 9,
+    "canonical_admission": false,
+    "independent_semantic_review": false,
+    "full_ci": false,
+    "field_transfer": false,
+    "calibration": false,
+    "merge": false,
+    "deployment": false
+  }
+}
