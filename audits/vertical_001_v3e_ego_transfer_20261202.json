@@ -1,0 +1,205 @@
+{
+  "id": "V3E-EGO-TRANSFER-20261202",
+  "date": "2026-12-02",
+  "status": "ORIGINALS_ARCHIVED_SCOPED_REVIEW_NOT_ADMITTED",
+  "sources": [
+    {
+      "id": "arXiv:2602.16710v1",
+      "title": "EgoScale",
+      "url": "https://arxiv.org/abs/2602.16710v1",
+      "bytes": 15019546,
+      "pages": 22,
+      "sha256": "39c691baf374a154e26ffc0098b97037875909495013d4017d97761716ff2735",
+      "rights": "PDF copyright NVIDIA; archive only, no redistribution; underlying data/model rights not established",
+      "observations": {
+        "pretrain_hours": 20854,
+        "egodex_hours": 829,
+        "reported_scenes": 9869,
+        "reported_tasks": 6015,
+        "reported_objects": 43237,
+        "midtrain_human_hours": 50,
+        "midtrain_robot_hours": 4,
+        "midtrain_tasks": 344,
+        "pretrain_gpus": 256,
+        "pretrain_steps": 100000,
+        "posttrain_robot_demos": [
+          20,
+          100,
+          100,
+          100,
+          100
+        ],
+        "figure4": {
+          "mean_completion": [
+            0.24,
+            0.52,
+            0.71,
+            0.83
+          ],
+          "mean_binary_success": [
+            0.02,
+            0.28,
+            0.38,
+            0.56
+          ],
+          "method_order": [
+            "no pretrain",
+            "midtrain only",
+            "human pretrain",
+            "human pretrain and midtrain"
+          ]
+        },
+        "figure5": {
+          "hours": [
+            1000,
+            2000,
+            4000,
+            10000,
+            20000
+          ],
+          "completion": [
+            0.3,
+            0.45,
+            0.48,
+            0.57,
+            0.71
+          ],
+          "reported_r2": 0.9983,
+          "printed_fit": "L=0.024-0.003 ln(D)",
+          "issue": "Text says D hours; literal D=1000 gives 0.00328, D=20000 yields negative loss; figure suggests D in thousands of hours, normalization and unrounded coefficients need author confirmation. No extrapolation."
+        },
+        "one_shot": {
+          "shirt": 0.88,
+          "bottles": 0.55,
+          "human_demos_per_object": 100,
+          "robot_demos_per_object": 1
+        },
+        "g1": {
+          "success": [
+            0.67,
+            0.5
+          ],
+          "baseline_midtrain": [
+            0.3,
+            0.2
+          ],
+          "requires_g1_data": true
+        }
+      },
+      "limitations": [
+        "Figure 4 success +0.54 absolute, not 54% relative. Completion score not success rate.",
+        "Methods text assigns 16 bottle trials to Task III; appendix says Task IV 12 total with four trials for each of four bottles; denominator conflict, no reconstructed binomial counts.",
+        "One-shot uses prior pretraining and midtraining plus 100 aligned human demonstrations per object; no zero-shot inference.",
+        "No measured GPU-hours, cost per training run, field cycle time, availability, accepted unit or labor denominator.",
+        "Shared author Danfei Xu and EgoEngine cites EgoScale: not independent replication."
+      ]
+    },
+    {
+      "id": "arXiv:2606.12604v1",
+      "title": "EgoEngine",
+      "url": "https://arxiv.org/abs/2606.12604v1",
+      "bytes": 44245986,
+      "pages": 27,
+      "sha256": "11345ec8a3aadfe896a10e9bc15cce429eb79ad304129a8ae7bb337b24fa647b",
+      "rights": "Original archived only; reuse rights for paper/data/code not qualified",
+      "observations": {
+        "taco_sequences": 2500,
+        "taco_selected_pairs": 16,
+        "aria_human_videos": 200,
+        "teleop_reference_demos": 200,
+        "table2": {
+          "taco_success_RL_ego": [
+            0.83,
+            0.83
+          ],
+          "aria_success_RL_ego": [
+            0.9,
+            0.9
+          ],
+          "taco_cost_RL_ego": [
+            73675,
+            34842
+          ],
+          "aria_cost_RL_ego": [
+            20237,
+            16560
+          ],
+          "cost_unit": "simulation steps per successful trajectory timestep; successful trajectories only"
+        },
+        "generation_demos_per_hour_RL_ego": [
+          2.36,
+          2.88
+        ],
+        "generation_device": "single RTX 4090, nonparallel, 20 Aria demos",
+        "table3": {
+          "task_order": [
+            "Mustard",
+            "Drawer",
+            "Flower",
+            "Hammer"
+          ],
+          "human": [
+            0,
+            0.1,
+            0,
+            0
+          ],
+          "phantom": [
+            0,
+            0.05,
+            0,
+            0
+          ],
+          "teleop": [
+            0.8,
+            0.8,
+            0.7,
+            0.25
+          ],
+          "ego": [
+            0.4,
+            0.35,
+            0.7,
+            0.6
+          ]
+        },
+        "table4": {
+          "human": 0.03,
+          "visual_only": 0.05,
+          "action_only": 0.43,
+          "full": 0.51
+        }
+      },
+      "derived": {
+        "taco_sim_steps_reduction": 0.5270851713607059,
+        "aria_sim_steps_reduction": 0.18169689183179327,
+        "throughput_gain": 0.22033898305084754,
+        "ego_mean_success": 0.5125,
+        "teleop_mean_success": 0.6375
+      },
+      "limitations": [
+        "Zero-shot defined as no real robot training demos for this pipeline; 200 real teleop comparison demos exist; calibrated workcell, known meshes, 21 hand keypoints, depth and object tracking; not zero data or zero engineering.",
+        "TACO selected subset, simulation bimanual vs real single-arm RB-Y1 with XHand; success definitions differ. No exact real rollout denominator inferred from rounded rates.",
+        "Action optimization dominant, visual alone near zero; pinch grasp and contact timing failure, occlusion/deformable objects/digital twin bottleneck; no field productivity or operational reliability.",
+        "Generation throughput is synthetic demo generation, not robot production throughput or total data pipeline cost."
+      ]
+    }
+  ],
+  "application": {
+    "L01": "bounded task-conditioned capability and learning evidence",
+    "L02": "human motion, object, context and annotations, no paid work duration",
+    "L03_L05": "candidate acquisition/learning cost channels; no calibrated values",
+    "L06_L09": "conditional learning/adoption feedback only, no universal scaling or job substitution",
+    "hubego": "catalog not acquired; user to request access and check commercial terms; no video collection"
+  },
+  "limits": {
+    "obligations": 383,
+    "target_fields_null": 140,
+    "processes": 9,
+    "canonical_admission": false,
+    "independent_validation": false,
+    "full_ci": false,
+    "merge": false,
+    "deployment": false
+  }
+}
