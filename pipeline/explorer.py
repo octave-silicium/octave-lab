@@ -127,7 +127,14 @@ def main():
             if esco is None:raise ValueError("MATRIX_REQUIRES_G2_SNAPSHOT")
             from .fap_matrices import FapMatrices
             fap_matrices=FapMatrices.from_manifest(m["fap_matrices"],esco)
-        work=WorkExplorer(onet,rome,esco,ratings,technology=technology,native_context=native_context,fap_matrices=fap_matrices)
+        onet_dimensions=None
+        if "onet_dimensions" in m:
+            if onet is None:raise ValueError("DIMENSIONS_REQUIRE_ONET")
+            from .onet_dimension_view import DimensionView
+            d=m["onet_dimensions"]
+            if not isinstance(d,dict) or set(d)!={"path","sha256"}:raise ValueError("DIMENSION_MANIFEST")
+            onet_dimensions=DimensionView.from_archive(onet,d["path"],d["sha256"])
+        work=WorkExplorer(onet,rome,esco,ratings,technology=technology,native_context=native_context,fap_matrices=fap_matrices,onet_dimensions=onet_dimensions)
     server=ThreadingHTTPServer(("127.0.0.1",args.port),make_handler(explorer,private,work))
     print(f"Octave Lab local : http://127.0.0.1:{server.server_port} | prêt en {time.perf_counter()-t:.2f}s",flush=True)
     try:
