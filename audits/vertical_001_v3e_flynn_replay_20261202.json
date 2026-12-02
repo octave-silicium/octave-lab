@@ -1,0 +1,160 @@
+{
+  "id": "V3E-FLYNN-REPLAY-20261202",
+  "date": "2026-12-02",
+  "status": "SCOPED_REPLAY_NOT_ADMITTED",
+  "baseline_commit": "194c3b4a51330b34b49fb8027003f44c2f9a06d9",
+  "source": {
+    "doi": "10.3390/data11050101",
+    "dataset_doi": "10.5281/zenodo.19180972",
+    "publication": "2026-05-01",
+    "observation": "2024-12-31 to 2025-12-31; separately metered robots commissioned November 2025",
+    "license": "CC BY 4.0 stated by article and package README/LICENSE; canonical use review pending",
+    "scope": "one Irish manufacturing facility; Gold 15-min aggregate release, no Bronze/Silver or accepted-output counts"
+  },
+  "integrity": {
+    "bytes": 218425056,
+    "sha256": "710f09609955f6037c2784d18640201bd47669db06d556f5ef23403e0d56fd2a",
+    "md5": "acc03fa5cb4b9c54a426440fffe49e74",
+    "private_manifest_match": true,
+    "all_three_fragments_match": true,
+    "crc_all_members_pass": true,
+    "publisher_digest_live_verified": false,
+    "csv_partitions": 10943,
+    "parquet_partitions": 10943,
+    "partition_path_sets_match": true,
+    "assets": 43,
+    "descriptor_pages": 23,
+    "visual_check": "page 19 rendered from recovered PDF; publisher web screenshot unavailable"
+  },
+  "replay": {
+    "scope": "all CSV partitions for pr_e, pr_f, pr_k, p_k only",
+    "partitions": 487,
+    "rows": 184760,
+    "all_windows": 46190,
+    "identical_runs": 2,
+    "duplicate_keys": 0,
+    "asset_mismatch": 0,
+    "demand_equals_4_energy_mismatches": 0,
+    "phase_energy_rollup_mismatches": 0,
+    "coverage_rollup_mismatches": 0,
+    "weighted_mean_mismatches": 0,
+    "nonfinite_phase_avgpower": 8620,
+    "nonfinite_avgpower_with_positive_reliable_seconds": 0,
+    "script_sha256": "1cd1b3d8f5993948e2f587e9e584ab7f08ece3c90b06d4543748ba2025d06ea3",
+    "output_sha256": "7e4c3a4d16ab1ea555b9d223430e62c58205cb61395b929df8a224954c1ee829",
+    "method": "Read native CSV by partition, index each asset/UTC-window/phase. Compare ALL energy with sum of phase energy; Demand=4E; native ALL coverage with capped sum of durations; weighted AvgPower with uncapped reliable phase durations. Sensitivity filters require each of L1/L2/L3 reliable seconds >=720 or >=900 respectively. No imputation. All energy and demand numeric finite; NaN AvgPower only with zero reliable seconds. P95 inclusive quantile. Two identical local outputs. Exact replay script and output remain local, no private paths or raw bytes in repository."
+  },
+  "columns": [
+    "asset",
+    "all_windows",
+    "native_reliable",
+    "strict_each_phase_80",
+    "strict_each_phase_100",
+    "native_reliable_but_phase_below80",
+    "energy_kwh_native",
+    "mean_demand_kw_native_all",
+    "mean_demand_kw_strict100",
+    "p95_demand_kw_native"
+  ],
+  "results": [
+    [
+      "pr_e",
+      4067,
+      4066,
+      4066,
+      4018,
+      0,
+      793.7328171583333,
+      0.7806568154987295,
+      0.7840786922681265,
+      3.7681443755555573
+    ],
+    [
+      "pr_f",
+      3968,
+      3968,
+      3967,
+      3921,
+      1,
+      2080.774459130556,
+      2.097554898317093,
+      2.1024005395959087,
+      6.979601022222223
+    ],
+    [
+      "pr_k",
+      4164,
+      4164,
+      1317,
+      1150,
+      2847,
+      2363.633998499999,
+      2.270541785302593,
+      5.387302844888889,
+      5.886544555555557
+    ],
+    [
+      "p_k",
+      33991,
+      33988,
+      28077,
+      27779,
+      5911,
+      207444.5351675205,
+      24.41170135241923,
+      26.817494286407367,
+      50.144768655555566
+    ]
+  ],
+  "findings": [
+    "Authors' build_gold.py ALL coverage caps sum of phase reliable seconds at 900; native ALL can pass when one phase is absent/unreliable. This is a measurement quality issue, not robot operational failure. Strict filters are a new sensitivity choice and not ground truth or a correction for missing energy.",
+    "ALL AvgPower is a reliability-seconds weighted phase average, not total asset power. Use 4E for recorded interval demand; phase ALL and native phases cannot be summed together.",
+    "p_k is press-main/combined context; not an isolated robot and no summation with robot meters without electrical boundary reconciliation. Asset metadata p_k stream begins Jan 1 2025 but CSV starts Dec 31 2024; preserve discrepancy.",
+    "Single site, commissioning staggered, no production state, output quality, throughput, paid labor or invoice tariff. No annualization, state classification or causal comparison. Aggregate energy across all monitored assets may double-count hierarchical meters."
+  ],
+  "parallel_source_discovery": [
+    {
+      "source": "HubEgo-100K",
+      "url": "https://huggingface.co/datasets/HubLabs/HubEgo-100K",
+      "paper": "https://arxiv.org/abs/2611.21938",
+      "release": "2, 2026-11-23",
+      "reported_hours": 20113,
+      "reported_episodes": 124991,
+      "reported_contributors": 21259,
+      "reported_environments": 28104,
+      "disposition": "Metadata reported, native catalog mono/catalog.parquet gated or unavailable; original not acquired. Paper describes v1 only; annotation source and rights review pending; no video collection."
+    },
+    {
+      "source": "EgoScale",
+      "url": "https://arxiv.org/abs/2602.16710",
+      "disposition": "Primary abstract/project page identified; original PDF access fails; reported scaling relation limited to validation loss and tested embodiments, not general productivity."
+    },
+    {
+      "source": "EgoEngine",
+      "url": "https://arxiv.org/abs/2606.12604",
+      "disposition": "Primary abstract/project page identified; PDF too large for retrieval; transfer claim not qualified."
+    },
+    {
+      "source": "METR TH2",
+      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "disposition": "Primary update located; harder suite must be separated from TH1.1. Check prior archived score-point inventory and acquire exact runs/estimator if published; no new native run data."
+    },
+    {
+      "source": "GDPval",
+      "url": "https://huggingface.co/datasets/openai/gdpval",
+      "disposition": "Native gold dataset and v2 release candidate identified; version and rights check needed, no bytes acquired; tasks and rubrics not employment measurements."
+    }
+  ],
+  "limits": {
+    "target_fields_null": 140,
+    "processes": 9,
+    "obligations": 383,
+    "canonical_admission": false,
+    "calibration": false,
+    "independent_validation": false,
+    "gates_promoted": false,
+    "merge": false,
+    "deployment": false,
+    "remaining": "Verify live publisher digest, cross-read Parquet vs CSV, full global replay, exact meter topology and quality log, source code and local archive rights, independent review, matched process denominator. Obtain HubEgo catalog via legitimate access, primary transfer papers, native GDPval/TH2 and other current digital evidence. Continue G3.3/adoption/demand/rebound/propagation/V4."
+  }
+}
