@@ -1,0 +1,110 @@
+{
+  "id": "V3E-HUBEGO-CATALOG-20261202",
+  "date": "2026-12-02",
+  "status": "NATIVE_CATALOG_ARCHIVED_SCOPED_DECODE_NOT_ADMITTED",
+  "source": {
+    "url": "https://huggingface.co/datasets/HubLabs/HubEgo-100K",
+    "path": "mono/catalog.parquet",
+    "paper": "https://arxiv.org/abs/2611.21938",
+    "release": "2 (2026-11-23), consistent with published counts; exact upstream git revision and digest not verified",
+    "acquired": "2026-12-02, owner supplied",
+    "bytes": 16538779,
+    "sha256": "c2cfef8dace77991fde6f1fe3746f7d50eb21235cb458a271d2ff7fb2ad388fa",
+    "drive_roundtrip_sha_match": true,
+    "license": "CC BY 4.0, including commercial use with attribution, link and changes identified, verified from official LICENSE.md and card; privacy and other rights not waived",
+    "attribution": "HubEgo-100K, Hub Labs (Hub Data, Inc.), https://huggingface.co/datasets/HubLabs/HubEgo-100K, CC BY 4.0"
+  },
+  "replay": {
+    "rows": 124991,
+    "row_groups": 1,
+    "columns": 34,
+    "decoded_columns": [
+      "category",
+      "contributor_id",
+      "duration_s",
+      "episode_index",
+      "frames",
+      "frames_repeated",
+      "hands_share",
+      "hands_share_both",
+      "part",
+      "recorded_date",
+      "recording_end_s",
+      "recording_start_s",
+      "source_fps",
+      "task"
+    ],
+    "episode_unique": 124991,
+    "contributors": 21259,
+    "tasks": 56,
+    "categories": 30,
+    "recorded_date_min": "2026-10-08",
+    "recorded_date_max": "2026-11-20",
+    "hours": 20113.11433928577,
+    "min_duration_s": 28.97,
+    "max_duration_s": 1919.896666,
+    "nonpositive_durations": 0,
+    "frames": 2171480379,
+    "frame_duration_difference_gt_1s_at_30fps": 3860,
+    "segment_duration_difference_gt_1s": 0,
+    "source_fps_counts": {
+      "30": 113390,
+      "60": 11601
+    },
+    "duration_weighted_hands_share_observed": 0.9537162760419191,
+    "null_counts": {
+      "time_of_day": 388,
+      "frames_repeated": 113304,
+      "hands_share": 5,
+      "hands_share_both": 885
+    },
+    "method": "Local scoped Thrift Compact + libsnappy decoder of flat optional columns, dictionary and plain DataPageV1 values, hybrid RLE/bitpacking. Footer null counts, min/max, lengths, page boundaries verified for decoded columns. Two identical results, second from Drive readback. Standard pyarrow/duckdb/polars unavailable; package install failed; no independent reader or generalized parser claimed.",
+    "script_sha256": "1c361a04d6469929ef76de8d6ff7764796c7ab3231b6bdcffcbc4ec871756ecf",
+    "output_sha256": "e32791077e0c8d18253cc11fa40d9ac798352d419d93f38181e68b355097e42f",
+    "script_and_output_storage": "local only unless separately archived"
+  },
+  "examples": [
+    [
+      "Building site & renovation crew",
+      9264,
+      1421.4105281977777
+    ],
+    [
+      "Garment & shoe workshop",
+      4752,
+      1094.176764898426
+    ],
+    [
+      "Farm & grounds crew work",
+      5122,
+      985.7731242393577
+    ],
+    [
+      "Building systems trades",
+      4277,
+      937.9107668698148
+    ],
+    [
+      "Phone & electronics repair bench",
+      1822,
+      418.51136748814815
+    ]
+  ],
+  "limits": [
+    "Catalog episode labels are broad groupings, not occupational time weights, individual productivity, paid hours or validated robot capabilities.",
+    "No environment type field, timed step annotations, action family, skill group or difficulty in this catalog schema; reported 28104 environments not independently checked. Need exact meta/subtasks.parquet and meta/subtask_occurrences.parquet plus episode annotations/index and documentation, not videos.",
+    "No individual IDs, device metadata, paths or source records published. Contributor count only.",
+    "Frames_repeated missing on 113304 episodes, not zero. 3860 discrepancies in frames/30 vs duration >1s require semantics/quality investigation, not automatic exclusion.",
+    "No calibrated automation percentage, TCO, employment share or target field."
+  ],
+  "continuity": {
+    "obligations": 383,
+    "target_unknown": 140,
+    "processes": 9,
+    "canonical_admission": false,
+    "independent_validation": false,
+    "full_ci": false,
+    "merge": false,
+    "deployment": false
+  }
+}
