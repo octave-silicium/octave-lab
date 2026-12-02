@@ -16,3 +16,6 @@ Preserve existing collection and rights controls; actual output authorization, r
 
 ## Acceptance and residuals
 Static guard and integrated regression, compatibility with existing routes/imports and native vintage replay; preserve scientific code, POSTLAB and six collection definitions. No gate promoted. Independent security, runtime traces, browser E2E, performance, rights, backup/restore and empirical qualification belong to existing SEC, QA, C2 and V3e. No new milestone or change in priority.
+
+## Adaptive topology clarification — 02/12/2026
+[ARCH-002-ADAPTIVE-20261202](ARCH-002.md) supersedes a permanent reading of historical component-count restrictions. Logical specialized graphs, models and engines may be extended, composed or added after a documented comparison, measurable benefit, dependency/semantic and replay/compatibility checks under the existing ADR/BENCH/architecture guard. Distinguish logical decomposition from physical deployment; common versioned identities and assertion provenance, no duplicate scientific state. Modular monolith remains the default; storage or service separation only with measured need. No topology change implemented in this decision.
