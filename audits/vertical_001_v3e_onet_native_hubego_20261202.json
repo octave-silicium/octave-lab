@@ -1,0 +1,125 @@
+{
+  "id": "V3E-ONET-NATIVE-HUBEGO-20261202",
+  "date": "2026-12-02",
+  "status": "NATIVE_GRAPH_REPLAY_AND_RELATED_CANDIDATES_NOT_ADMITTED",
+  "baseline_commit": "5e297ad89c35ae003416b48dae11faae51be6bc0",
+  "source": {
+    "archive": "db_31_0_csv.zip",
+    "bytes": 16237378,
+    "sha256": "55033fc68b4c13ec23e7f74dc6378660f6e854e75d55d6e333ae0a761d3987cd",
+    "archive_roundtrip_sha_match": true,
+    "readme": "O*NET 31.0 Database, August 2026 Release, CC BY 4.0",
+    "url": "https://www.onetcenter.org/database.html",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Includes information from the O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), under CC BY 4.0. O*NET is a trademark of USDOL/ETA. Octave Lab has reorganized the data; USDOL/ETA has not approved, endorsed or tested these modifications.",
+    "csv_count": 45,
+    "csv_rows": 1120006,
+    "inventory": "full file hashes, headers, counts and width checks privately archived, zero malformed widths or duplicate headers; no claim of semantic qualification for all tables",
+    "historical_pins": {
+      "occupation_data": "a09eae1d6609686e44e05b7290993a1c8b523d8ca224bc0eedc194c855c3ee02",
+      "task_statements": "4568e14d8db6f05551ad37e056e909b13ebae4a26bcb5ff915bb5f281d582c57",
+      "gwas_to_iwas_to_dwas": "ae4e9f166187bfe8e6328a21470689ed188e7ed831090ace2a21c66cebb31a49",
+      "tasks_to_dwas": "15624d31acb85627736a87dc7c485edffe30361262571c8242fad4ae9e7678a6"
+    },
+    "upstream_archive_digest": "not independently verified; four exact historical table pins verified"
+  },
+  "graph": {
+    "nodes": {
+      "occupation": 1016,
+      "task": 18838,
+      "gwa": 41,
+      "iwa": 332,
+      "dwa": 2087
+    },
+    "edges": {
+      "OCCUPATION_TASK": 18838,
+      "GWA_IWA": 332,
+      "IWA_DWA": 2087,
+      "TASK_DWA": 24087
+    },
+    "node_total": 22314,
+    "edge_total": 45344,
+    "occupations_with_tasks": 923,
+    "without_tasks": 93,
+    "task_multi_dwa": 4475,
+    "used_dwa": 2085,
+    "exact_replay_of_historical_counts": true
+  },
+  "crosswalk": {
+    "scope": "full 892465 label and 2973402 occurrence replay with existing bounded four-rule screening; distinct label/context pairs, source file digest and private key locator, existing Crosswalk contract RELATED/PROPOSED only; no graph admission",
+    "rows": [
+      {
+        "rule": "shirt-fold",
+        "occurrences": 2048,
+        "episodes": 475,
+        "labels": 289,
+        "pairs": 292,
+        "proposed_links": 292,
+        "target": "onet:31.0:task:51-6011.00:12119",
+        "native_row": 16599,
+        "native_dwa": [
+          "4.A.1.b.2.f.4",
+          "4.A.2.a.2.b.5"
+        ],
+        "note": "Compound task mentions folding but existing DWA links only counting/sorting; no inferred DWA folding edge."
+      },
+      {
+        "rule": "plumbing-rotation",
+        "occurrences": 220,
+        "episodes": 120,
+        "labels": 125,
+        "pairs": 133,
+        "proposed_links": 133,
+        "target": "onet:31.0:task:47-2152.00:23467",
+        "native_row": 14099,
+        "native_dwa": [
+          "4.A.3.a.2.aq.3"
+        ],
+        "note": "Related to broad installation task; no matching robotic benchmark or field transfer."
+      },
+      {
+        "rule": "bottle-cap-unscrew",
+        "occurrences": 1,
+        "pairs": 1,
+        "proposed_links": 0,
+        "target": null
+      },
+      {
+        "rule": "hammer-nail",
+        "occurrences": 597,
+        "pairs": 161,
+        "proposed_links": 0,
+        "target": null
+      }
+    ],
+    "proposed_links": 425,
+    "linked_occurrences": 2268,
+    "unlinked_specific_occurrences": 598,
+    "confirmed_links": 0
+  },
+  "implementation": {
+    "module": "pipeline/work_graph.py",
+    "blob": "9995040d5ccfbfac3624a8b8cabf475673c2caf2",
+    "test": "tests/test_work_native_archive.py",
+    "test_blob": "f26b61c2989779085e726672d4e8e964fbf42e73",
+    "tests_passed": 13,
+    "scope": "8 existing screening + 5 archive adapter local tests, two full replays exact JSON equality, no network fallback, no production route changes",
+    "audit_sha256": "fb93e5ea663856d78e399cd02142acaa3ac6ed060627f6dbd202aba74aa052a6",
+    "private_bundle_sha256": "a884cba2fe0576fcecf17d6aff458521d94baa1791e36e71d425fe2f364979fc",
+    "private_bundle_roundtrip_sha_match": true
+  },
+  "limits": {
+    "obligations": 383,
+    "target_unknown": 140,
+    "processes": 9,
+    "canonical_admission": false,
+    "independent_semantic_validation": false,
+    "standard_reader_parity": false,
+    "full_ci": false,
+    "field_transfer": false,
+    "calibration": false,
+    "merge": false,
+    "deployment": false,
+    "next": "Independently review candidates, validate missing context and DWA gaps; qualify more native O*NET tables, ESCO/ROME mappings and actual cost/quality evidence; wire reviewed links through existing G2/G3.3; no scores or prevalence inference."
+  }
+}
