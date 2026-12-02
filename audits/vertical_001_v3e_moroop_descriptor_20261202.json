@@ -1,0 +1,117 @@
+{
+  "id": "V3E-MOROOP-DESCRIPTOR-20261202",
+  "date": "2026-12-02",
+  "baseline_commit": "dd9ac232b4281128cb973fd350da486f6f6b719b",
+  "publication": "BLOCK_PUBLICATION",
+  "scope": "Full primary descriptor review and native output-boundary reconciliation; preserve prior replay and correct its interpretation, no new model.",
+  "paper": {
+    "arxiv": "2610.02428v1",
+    "doi": "10.48550/arXiv.2610.02428",
+    "date": "2026-10-01",
+    "pages": 27,
+    "bytes": 1774853,
+    "sha256": "2f2de90946e138a9653cac126cbf10a23ed186143bcd24835cf985e385553e74",
+    "private_return_verified": true,
+    "publisher_binary_comparison": false,
+    "preprint": true
+  },
+  "protocol": {
+    "source": "MoRoOp 1.0.1 DOI 10.71775/kth.vx0cq-w7h93",
+    "locators": [
+      "pp.3–4, 6–7",
+      "pp.9–11 table 1",
+      "pp.12–17",
+      "pp.18–19 figs 5–6",
+      "pp.20–22 table 7",
+      "p.23"
+    ],
+    "resource": "single wheel.me AMR, laboratory, four stations, generated requests and fixed rule-based dispatch, real navigation and obstructions, no generalist agent evaluation or fleet interaction",
+    "waiting": "Station processing times sampled, not measured human work.",
+    "interarrival_tri_seconds": [
+      225,
+      250,
+      275
+    ],
+    "due_offset_tri_seconds": [
+      275,
+      285,
+      295
+    ],
+    "refill_threshold": 3,
+    "charge_ceiling_start_end_percent": [
+      75,
+      40
+    ],
+    "charge_deficit_percentage_points": 5,
+    "final_charge": "Appended after pending operations, no target SoC; plausible contributor to telemetry span over nominal shift, exact capture boundaries still unresolved.",
+    "sampling": "1 Hz polling, event-triggered persistence, UTC, technical exclusions only, no interpolation or smoothing."
+  },
+  "selection": {
+    "planned_shifts": 10,
+    "retained_shifts": 9,
+    "excluded": "2026-07-30 evening",
+    "reason": "Refill timeout followed by generator state not reset; subsequent refill jobs not generated. Protocol deviation, material to whole-system reliability.",
+    "published_excluded_counts": {
+      "jobs": 121,
+      "operations": 468,
+      "dispatch_events": 1873,
+      "raw_states": 12217
+    },
+    "excluded_outcomes_available": false,
+    "scope": "1374/1382 job SUCCESS applies only to retained shifts; cannot estimate full-campaign reliability.",
+    "catalogue_discrepancy": "KTH record still describes ten folders; paper explains release of nine.",
+    "table7_exact_cells": 45
+  },
+  "boundary_replay": {
+    "kit_jobs": 1038,
+    "expected_order_all": 1038,
+    "ordered_goals": [
+      "warehouse",
+      "kitting",
+      "assembly",
+      "warehouse"
+    ],
+    "job_success": 1030,
+    "job_finish_late": 198,
+    "successful_jobs_late": 190,
+    "failed_jobs_late": 8,
+    "assembly_success": 1036,
+    "assembly_success_ontime": 858,
+    "assembly_success_late": 178,
+    "assembly_failed": 2,
+    "assembly_ontime_job_late": 18,
+    "failed_job_assembly_success": 6,
+    "assembly_success_release_to_finish_median_s": 124.755,
+    "observed_due_offset_range_s": [
+      275.28,
+      294.79
+    ],
+    "observed_within_shift_release_interval_range_s": [
+      225.42,
+      486.53
+    ],
+    "interpretation": "Assembly operation finish includes assigned unloading wait; software SUCCESS not independent accepted-output quality, not exact delivery timestamp. Job finish includes final warehouse return. Six job failures with assembly SUCCESS include upstream failures; cannot infer accepted kit. Release interval upper end outside nominal sampling interval, generator polling/execution details unresolved; no distribution mismatch conclusion without generator logs."
+  },
+  "reproducibility": {
+    "prior_native_replay": "audits/vertical_001_v3e_moroop_replay_20261202.json",
+    "private_review_archive_sha256": "a17c6c81a3aa165c540765ce3bcc7844b09b866252ce6060cfd0b3d8c9a59072",
+    "private_review_return_verified": true,
+    "metrics_sha256": "e362a9612df3d2509b6b203ca4e555e1c5e02e8700210f81ea04a0230b29848c",
+    "repeat_output_identical": true,
+    "standard_reader": false,
+    "toolkit_doi": "10.5281/zenodo.22809725",
+    "toolkit_version": "v1.0.0",
+    "toolkit_access": "Exact tag fetch 404, Zenodo record inaccessible; current GitHub README only; no author toolkit executed."
+  },
+  "limits": [
+    "No source rights final qualification; KTH official text did not expose exact license name, mirror declaration insufficient.",
+    "No field industrial TCO, actual human times, independent quality, energy meter, fleet or current generalist-agent assessment.",
+    "No transfer to nine target processes, no canonical DATA-VAULT admission, calibration, G3.3 application, publication or gate."
+  ],
+  "target": {
+    "processes": 9,
+    "unknown_fields": 140,
+    "filled": 0
+  },
+  "next": "Standard-reader comparison and exact toolkit when accessible; reconcile selection/telemetry boundaries and rights before admission; prioritize contemporary installed costs, power/energy, maintenance, paid human reference and accepted-output data. No change to existing sequence."
+}
