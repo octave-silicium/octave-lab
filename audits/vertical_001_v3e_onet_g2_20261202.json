@@ -1,0 +1,114 @@
+{
+  "id": "V3E-ONET-G2-DIMENSIONS-20261202",
+  "date": "2026-12-02",
+  "status": "G2_NATIVE_DISPATCH_LOCAL_VERIFIED_NOT_ADMITTED",
+  "baseline_commit": "e9af2062959e87417b7ff5fe88493597b739c7a8",
+  "source": {
+    "archive_sha256": "55033fc68b4c13ec23e7f74dc6378660f6e854e75d55d6e333ae0a761d3987cd",
+    "version": "31.0",
+    "geography": "US",
+    "license": "CC BY 4.0",
+    "previous": "audits/vertical_001_v3e_onet45_qualification_20261202.json"
+  },
+  "architecture": {
+    "choice": "Optional indexed read projection on existing G2 graph; shared native paths; compact LRU of 16 keys, not second graph; no new route path.",
+    "future": "Measure latency and memory for persistent indexing decision; preserve native scale, source flags, context and temporal distinctions for L01/L02/E01, no automatic transfer to L03+ or French data."
+  },
+  "implementation": {
+    "module_blob": "9e42e5459651ff5f933a85dbf0624456dbce6f46",
+    "work_explorer_blob": "ea2cf3b1d31215e687fc604a654f023518b496df",
+    "explorer_blob": "95c3fa6ceda7a56bada1ff4e36979c1dc917d0fa",
+    "test_blobs": [
+      "ba992e75d4f6f26865cc351ac201fd93acfd20ad",
+      "223287ad4e0eed52cae7bdcfb19b4b5bc79dd7d5"
+    ],
+    "local_tests": 19,
+    "scope": "8 previous qualification, 7 new view/cache, 4 actual G2 dispatch fixture tests; unused ROME/ESCO loaders stubbed only in local harness; no HTTP startup, UI or cross-source tests."
+  },
+  "native_replay": {
+    "nodes": 22314,
+    "edges": 45344,
+    "paths": 483241,
+    "unique_pairs": 421549,
+    "exact_forward_reverse_sets": true,
+    "elapsed_seconds": [
+      16.828581527000097,
+      16.0792937239994
+    ],
+    "rss_kib": [
+      1549328,
+      1548828
+    ],
+    "identical_json_sha256": "c815b175c5f68e83cfb7cc903231c33213dbb7bcdec7ea396c569f87ca59ee0f"
+  },
+  "g2_dispatch": {
+    "archive_and_graph_pins_checked": true,
+    "occupations": 1016,
+    "legacy_profiles_exact_equal": 1016,
+    "occupation_tables": 23,
+    "indexed_rows": 1111776,
+    "unique_locators": 1111776,
+    "table_page_requests": 28417,
+    "table_presence": {
+      "present": 19753,
+      "absent": 3615
+    },
+    "rating_rows": 921369,
+    "dispositions": {
+      "DESCRIPTIVE_ONLY": 590865,
+      "REVIEW_REQUIRED_FLAG_ABSENT": 176496,
+      "SOURCE_RATING_NO_PRECISION_FLAG": 118791,
+      "NOT_RELEVANT": 18298,
+      "WITHHELD_LOW_PRECISION": 16919
+    },
+    "non_descriptive_visible": 0,
+    "reciprocal_samples": {
+      "accounting": [
+        16,
+        16
+      ],
+      "plumbing": [
+        8,
+        8
+      ],
+      "laundry": [
+        29,
+        38
+      ]
+    },
+    "seconds": 21.680816037000113,
+    "peak_rss_kib": 1610472,
+    "sha256": "bebb96f2c4593f53a864e3efbdea6dc2222ef69ec09197f41f05384b64e07e1e"
+  },
+  "ci": {
+    "commit": "21016dfd06eb8fe7458e9a0163c5c7f511c60f85",
+    "postlab": 46830473722,
+    "data": 46830473732,
+    "conclusion": "success",
+    "limitation": "Neither workflow ran new G2 tests; full CI not attested."
+  },
+  "archives": {
+    "bundle_sha256": "e0441d680c29527e4b237eafe5ddc3546f9168b5e70f60e07a30814d7bc26e94",
+    "markdown_sha256": "7c7ea58c86828df6de0ea5714247dbc645208dcea0d0713bc92513e333b539b6",
+    "roundtrip_hashes_match": true,
+    "verified_members": 20
+  },
+  "limits": {
+    "obligations": 383,
+    "target_unknown": 140,
+    "processes": 9,
+    "publication": "BLOCK_PUBLICATION",
+    "task_requirement_value": null,
+    "automation_score": null,
+    "task_time_weights": null,
+    "other_tables": "22 tables preserved; not all directly queried, context links still not integrated in this view",
+    "independent_semantic_review": false,
+    "full_ci": false,
+    "http_startup": false,
+    "ui": false,
+    "admission": false,
+    "calibration": false,
+    "merge": false,
+    "deployment": false
+  }
+}
