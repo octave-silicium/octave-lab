@@ -464,7 +464,7 @@
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
       "status": "IN_PROGRESS",
-      "next_action": "Qualify actual digital usage and invoice reconciliation, independent review/rework and error outcomes, paid labor avoidability, integration budgets and apply to G3.3 with category reconciliation; qualify robotic capital/maintenance and capacity. Complete calibration and independent validation. Contracting-reference helper added; qualify actual incentive regimes and avoid double counting transfer wages; independent proof/numerical review open. Robotic conditional cell contract implemented; obtain and qualify actual installed cost, maintenance, power by state, operating logs, quality and intervention payroll; apply to G3.3, calibrate and independently validate. Two primary texts recovered and scoped arithmetic checked; obtain source data/code and resolve dimensional/denominator issues before applying reliability or TCO parameters. Use 140-field acquisition disposition; prioritize NIST PLC/robot logs and exact source documentation, energy and matched labor/quality/cost measurements; keep target null until transfer qualified. Apply owner-approved freshness checks: distinguish collection, release, revision, acquisition, version and observation coverage; prioritize current native evidence, retain historic vintages, obtain MoRoOp and remaining target measurements without transfer. MoRoOp native July 2026 experimental replay available; obtain full descriptor, independently compare standard decoder/author toolkit, reconcile nominal/telemetry span, qualify rights and exact target equivalence; do not transfer job success, state time or charging flags to industrial costs. Full MoRoOp descriptor reconciled; retained-shift reliability conditional on exclusion, job versus assembly operation endpoint distinct, station waits simulated. Exact toolkit/standard decoder, rights and actual accepted-output and economic evidence remain open.",
+      "next_action": "Qualify actual digital usage and invoice reconciliation, independent review/rework and error outcomes, paid labor avoidability, integration budgets and apply to G3.3 with category reconciliation; qualify robotic capital/maintenance and capacity. Complete calibration and independent validation. Contracting-reference helper added; qualify actual incentive regimes and avoid double counting transfer wages; independent proof/numerical review open. Robotic conditional cell contract implemented; obtain and qualify actual installed cost, maintenance, power by state, operating logs, quality and intervention payroll; apply to G3.3, calibrate and independently validate. Two primary texts recovered and scoped arithmetic checked; obtain source data/code and resolve dimensional/denominator issues before applying reliability or TCO parameters. Use 140-field acquisition disposition; prioritize NIST PLC/robot logs and exact source documentation, energy and matched labor/quality/cost measurements; keep target null until transfer qualified. Apply owner-approved freshness checks: distinguish collection, release, revision, acquisition, version and observation coverage; prioritize current native evidence, retain historic vintages, obtain MoRoOp and remaining target measurements without transfer. MoRoOp native July 2026 experimental replay available; obtain full descriptor, independently compare standard decoder/author toolkit, reconcile nominal/telemetry span, qualify rights and exact target equivalence; do not transfer job success, state time or charging flags to industrial costs. Full MoRoOp descriptor reconciled; retained-shift reliability conditional on exclusion, job versus assembly operation endpoint distinct, station waits simulated. Exact toolkit/standard decoder, rights and actual accepted-output and economic evidence remain open. Obtain exact Flynn 2025 industrial meter records and full descriptor, TED/DECP native lot records and revisions, site-specific tariffs, maintenance and matched human/accepted-output data; resolve documentary amount/denominator conflicts before using cost inputs. No implicit transfer or annualization.",
       "steps": {
         "original_references": {
           "status": "IN_PROGRESS",
@@ -516,6 +516,12 @@
               "criterion": "Full 27-page primary preprint reviewed, table 7 45 retained-shift counts reconciled, excluded shift explained, 1038 ordered operations chains replayed and due-boundary interpretation refined; no accepted output, calibration, admission or whole-system reliability claim.",
               "date": "2026-12-02",
               "reviewer": "Assistant — primary descriptor and native boundary reconciliation"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_robot_economic_sources_20261202.json",
+              "criterion": "Contemporary primary documentary review of awarded procurement, aggregate tariffs and experimental comparison; explicit numerical conflicts and excluded sources, 2025 industrial robot-energy candidate with dated meter commissioning; raw payloads and final rights not acquired, no target calibration.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — economic source discovery and scoped numerical reconciliation"
             }
           ]
         },
@@ -575,6 +581,12 @@
               "criterion": "Full 27-page primary preprint reviewed, table 7 45 retained-shift counts reconciled, excluded shift explained, 1038 ordered operations chains replayed and due-boundary interpretation refined; no accepted output, calibration, admission or whole-system reliability claim.",
               "date": "2026-12-02",
               "reviewer": "Assistant — primary descriptor and native boundary reconciliation"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_robot_economic_sources_20261202.json",
+              "criterion": "Contemporary primary documentary review of awarded procurement, aggregate tariffs and experimental comparison; explicit numerical conflicts and excluded sources, 2025 industrial robot-energy candidate with dated meter commissioning; raw payloads and final rights not acquired, no target calibration.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — economic source discovery and scoped numerical reconciliation"
             }
           ]
         },
@@ -1471,7 +1483,7 @@
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
       "status": "IN_PROGRESS",
-      "next_action": "Qualify benchmark/task protocols and target context; acquire actual process quality, time, cost, permissions and field outcomes, expand contextual links and independent validation. Two primary texts recovered and scoped arithmetic checked; obtain source data/code and resolve dimensional/denominator issues before applying reliability or TCO parameters. Use 140-field acquisition disposition; prioritize NIST PLC/robot logs and exact source documentation, energy and matched labor/quality/cost measurements; keep target null until transfer qualified. Apply owner-approved freshness checks: distinguish collection, release, revision, acquisition, version and observation coverage; prioritize current native evidence, retain historic vintages, obtain MoRoOp and remaining target measurements without transfer. MoRoOp native July 2026 experimental replay available; obtain full descriptor, independently compare standard decoder/author toolkit, reconcile nominal/telemetry span, qualify rights and exact target equivalence; do not transfer job success, state time or charging flags to industrial costs. Full MoRoOp descriptor reconciled; retained-shift reliability conditional on exclusion, job versus assembly operation endpoint distinct, station waits simulated. Exact toolkit/standard decoder, rights and actual accepted-output and economic evidence remain open.",
+      "next_action": "Qualify benchmark/task protocols and target context; acquire actual process quality, time, cost, permissions and field outcomes, expand contextual links and independent validation. Two primary texts recovered and scoped arithmetic checked; obtain source data/code and resolve dimensional/denominator issues before applying reliability or TCO parameters. Use 140-field acquisition disposition; prioritize NIST PLC/robot logs and exact source documentation, energy and matched labor/quality/cost measurements; keep target null until transfer qualified. Apply owner-approved freshness checks: distinguish collection, release, revision, acquisition, version and observation coverage; prioritize current native evidence, retain historic vintages, obtain MoRoOp and remaining target measurements without transfer. MoRoOp native July 2026 experimental replay available; obtain full descriptor, independently compare standard decoder/author toolkit, reconcile nominal/telemetry span, qualify rights and exact target equivalence; do not transfer job success, state time or charging flags to industrial costs. Full MoRoOp descriptor reconciled; retained-shift reliability conditional on exclusion, job versus assembly operation endpoint distinct, station waits simulated. Exact toolkit/standard decoder, rights and actual accepted-output and economic evidence remain open. Obtain exact Flynn 2025 industrial meter records and full descriptor, TED/DECP native lot records and revisions, site-specific tariffs, maintenance and matched human/accepted-output data; resolve documentary amount/denominator conflicts before using cost inputs. No implicit transfer or annualization.",
       "steps": {
         "original_references": {
           "status": "IN_PROGRESS",
@@ -1576,6 +1588,12 @@
               "criterion": "Full 27-page primary preprint reviewed, table 7 45 retained-shift counts reconciled, excluded shift explained, 1038 ordered operations chains replayed and due-boundary interpretation refined; no accepted output, calibration, admission or whole-system reliability claim.",
               "date": "2026-12-02",
               "reviewer": "Assistant — primary descriptor and native boundary reconciliation"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_robot_economic_sources_20261202.json",
+              "criterion": "Contemporary primary documentary review of awarded procurement, aggregate tariffs and experimental comparison; explicit numerical conflicts and excluded sources, 2025 industrial robot-energy candidate with dated meter commissioning; raw payloads and final rights not acquired, no target calibration.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — economic source discovery and scoped numerical reconciliation"
             }
           ]
         },
