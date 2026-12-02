@@ -2729,7 +2729,33 @@
     "csv_schema_finite_unique": 4,
     "field_count_and_unique_keys": true,
     "all_target_values_null": true,
-    "no_new_model_code": true
+    "no_new_model_code": true,
+    "readback": {
+      "process_field_rows": 140,
+      "unique_keys": 140,
+      "all_target_values_null": true,
+      "source_references_resolved": true,
+      "old_obligations": 383,
+      "new_obligations": 383,
+      "receipt_rows": 383,
+      "prior_labels_steps_status_evidence_preserved": true,
+      "docs_verified": [
+        "G3-FIRM",
+        "DATA-ACQUISITION-001",
+        "DATA-VAULT",
+        "ARCH-002",
+        "PRODUCT-FIRST-001",
+        "ROADMAP"
+      ]
+    },
+    "ci": {
+      "tested_commit": "c7d621de43e416d1cab8e1071507381eec645b50",
+      "postlab_run": 46776901722,
+      "data_run": 46776901728,
+      "status": "SUCCESS",
+      "job": 143104645785,
+      "log_review": "383 items, milestone receipt listed, 11/11 existing robot-cell contract tests passed; not scientific validation or CI replay of new source data."
+    }
   },
   "next": "Acquire NIST exact PLC and robot logs with checksums, read original documentation, replay per-device and process timing only within native scope; prioritize energy, field installed costs and human time/quality; preserve independent digital gaps. No public activation or paid procurement; use existing DATA-VAULT admission rules and G3.3 only after proof."
 }
