@@ -101,9 +101,93 @@ def run(sources,scheduled=False,day=None,checker=check):
     due=[s for s in sources if not scheduled or s["frequency"]=="daily" or s["frequency"]=="weekly" and day.weekday()==0 or s["frequency"]=="monthly" and day.day==1]
     with ThreadPoolExecutor(max_workers=3) as pool:results=list(pool.map(checker,due))
     return {"version":"0.1","at":now(),"mode":"METADATA_MONITOR","registered":len(sources),"due":len(due),"not_due":len(sources)-len(due),"statuses":dict(Counter(r["status"] for r in results)),"results":results,"automatic_promotion":False,"vault_provisioned":False}
+# Candidate-only technology metadata: separate from admitted/native source collection.
+def read_technology_candidates(path=REGISTRY):
+    d=json.loads(Path(path).read_text())
+    rows=d.get("technology_metadata_candidates",[])
+    ids=[s["id"] for s in rows]
+    if len(ids)!=len(set(ids)) or set(ids)&{s["id"] for s in d["sources"]}:
+        raise ValueError("TECHNOLOGY_IDS")
+    for s in rows:
+        if not re.fullmatch(r"[a-z0-9_]+",s["id"]) or s["frequency"] not in {"daily","weekly","monthly"}:
+            raise ValueError("TECHNOLOGY_SPEC")
+        if s.get("rights")!="METADATA_ONLY_REVIEW_REQUIRED":
+            raise ValueError("TECHNOLOGY_RIGHTS")
+    return rows
+
+def _technology_stamp(value):
+    if not isinstance(value,str):
+        raise ValueError("MISSING_TIMESTAMP")
+    dt=datetime.fromisoformat(value.replace("Z","+00:00"))
+    if dt.tzinfo is None:
+        raise ValueError("UNZONED_TIMESTAMP")
+    return dt.astimezone(timezone.utc).isoformat()
+
+def check_technology(s,fetcher=fetch):
+    from urllib.parse import urlsplit,unquote
+    result={"id":s["id"],"checked_at":now(),"mode":"CANDIDATE_METADATA_ONLY",
+            "publication":"BLOCK_PUBLICATION","promotion":"NOT_PERFORMED",
+            "observation_freshness":"UNKNOWN","latest_data_verified":False}
+    try:
+        if s.get("rights")!="METADATA_ONLY_REVIEW_REQUIRED":
+            raise ValueError("RIGHTS_SCOPE")
+        kind=s["kind"]
+        allowed={"hub_dataset_metadata":"huggingface.co","crossref_work_metadata":"api.crossref.org",
+                 "zenodo_record_metadata":"zenodo.org"}[kind]
+        origin=urlsplit(s["url"])
+        if origin.scheme!="https" or origin.netloc!=allowed:
+            raise ValueError("ORIGIN")
+        raw,ctype,final=fetcher(s["url"],2_000_000)
+        end=urlsplit(final)
+        if end.scheme!="https" or end.netloc!=allowed or len(raw)>2_000_000:
+            raise ValueError("RESPONSE_ORIGIN_OR_SIZE")
+        if "application/json" not in ctype.lower():
+            raise ValueError("CONTENT_TYPE")
+        d=json.loads(raw)
+        if not isinstance(d,dict):
+            raise ValueError("SCHEMA")
+        if kind=="hub_dataset_metadata":
+            if d.get("id")!=s["repository"] or d.get("private") is not False:
+                raise ValueError("REPOSITORY_OR_ACCESS")
+            sha=d["sha"]
+            if not isinstance(sha,str) or not re.fullmatch(r"[0-9a-f]{40,64}",sha):
+                raise ValueError("REVISION")
+            gated=d.get("gated")
+            if gated not in (False,True,"auto","manual"):
+                raise ValueError("GATING_UNKNOWN")
+            meta={"repository":s["repository"],"revision":sha,
+                  "repository_modified":_technology_stamp(d["lastModified"]),"gated":gated}
+        elif kind=="crossref_work_metadata":
+            m=d["message"]
+            if d.get("status")!="ok" or m["DOI"].lower()!=s["doi"].lower():
+                raise ValueError("DOI")
+            meta={"doi":s["doi"],"deposited":_technology_stamp(m["deposited"]["date-time"])}
+        else:
+            if str(d["id"])!=s["record_id"]:
+                raise ValueError("RECORD")
+            access=d.get("metadata",{}).get("access_right")
+            if access not in ("open","embargoed","restricted","closed"):
+                raise ValueError("ACCESS_UNKNOWN")
+            latest=d.get("links",{}).get("latest")
+            # Latest link is an opaque reference; never follow it automatically.
+            if latest is not None and (not isinstance(latest,str) or len(latest)>300 or
+                urlsplit(latest).scheme!="https" or urlsplit(latest).netloc!="zenodo.org" or
+                not re.fullmatch(r"/api/records/[0-9]+",urlsplit(latest).path)):
+                raise ValueError("LATEST_LINK")
+            meta={"record_id":s["record_id"],"updated":_technology_stamp(d["updated"]),
+                  "access_right":access,"latest_record_link":latest}
+        fingerprint=digest(json.dumps(meta,sort_keys=True,separators=(",",":")).encode())
+        baseline=s.get("baseline_metadata_sha256")
+        status="UNCHANGED_VS_PIN" if baseline==fingerprint else "CHANGE_REVIEW_REQUIRED" if baseline else "UNPINNED_METADATA_REVIEW"
+        return {**result,"status":status,"metadata":meta,"metadata_sha256":fingerprint,
+                "bytes":len(raw),"admission":"NOT_PERFORMED"}
+    except Exception as exc:
+        return {**result,"status":"FAILED","error_type":type(exc).__name__}
+
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--scheduled",action="store_true");a=p.parse_args()
-    r=run(read_registry(),a.scheduled)
+    p=argparse.ArgumentParser();p.add_argument("--scheduled",action="store_true");p.add_argument("--technology-metadata",action="store_true");a=p.parse_args()
+    r=run(read_technology_candidates(),a.scheduled,checker=check_technology) if a.technology_metadata else run(read_registry(),a.scheduled)
+    if a.technology_metadata:r["mode"]="TECHNOLOGY_CANDIDATE_METADATA";r["latest_data_verified"]=False
     print(json.dumps(r,ensure_ascii=False,indent=2))
     if r["statuses"].get("FAILED") or r["statuses"].get("REVIEW_REQUIRED"):raise SystemExit(2)
 if __name__=="__main__":main()
