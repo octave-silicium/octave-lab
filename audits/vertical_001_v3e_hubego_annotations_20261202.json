@@ -1,0 +1,80 @@
+{
+  "id": "V3E-HUBEGO-ANNOTATIONS-20261202",
+  "date": "2026-12-02",
+  "status": "FOUR_PRIORITY_TABLES_ACQUIRED_ANNOTATION_JOIN_REPLAYED_NOT_ADMITTED",
+  "source": {
+    "url": "https://huggingface.co/datasets/HubLabs/HubEgo-100K",
+    "path": "mono/meta/annotations.parquet",
+    "release": "consistent with release 2; exact upstream revision and publisher checksum pending",
+    "bytes": 18917884,
+    "sha256": "867f7a2e1509db6d87435c83ae90face8e14e43011fc954a967a7a2df33697be",
+    "drive_roundtrip_sha_match": true,
+    "license": "CC BY 4.0 as previously qualified; attribution HubEgo-100K, Hub Labs (Hub Data, Inc.), dataset URL; other rights and privacy retained"
+  },
+  "replay": {
+    "rows": 124991,
+    "row_groups": 1,
+    "columns": [
+      "episode_index",
+      "description",
+      "task_instruction",
+      "action_family",
+      "skill_group",
+      "difficulty",
+      "environment",
+      "on_task_share"
+    ],
+    "decoded_all_columns": true,
+    "unique_episode_ids": 124991,
+    "missing_catalog_episodes": 0,
+    "orphan_rows": 0,
+    "duplicate_ids": 0,
+    "null_values": 0,
+    "empty_texts": 0,
+    "distinct_descriptions": 106900,
+    "distinct_instructions": 124945,
+    "action_families": 35,
+    "skill_groups": 18,
+    "environment_types": 11,
+    "difficulty_counts": {
+      "easy": 36805,
+      "medium": 59228,
+      "hard": 28958
+    },
+    "catalog_hours": 20113.11433928577,
+    "on_task_share": {
+      "min": 0,
+      "max": 1,
+      "outside_0_1": 0,
+      "mean": 0.9593240457312926,
+      "duration_weighted": 0.971840966489465,
+      "zero": 28,
+      "one": 48449
+    },
+    "method": "Bounded existing Thrift Compact/Snappy reader, footer checks, full episode-key join to catalog; second replay with returned Drive copies equal as parsed JSON objects (key order not guaranteed). Independent standard reader unavailable.",
+    "script_sha256": "e10b44ecfac1a9b735ef254de2138fdada7e4b5d502d15eac6fa86728285c060",
+    "output_sha256": "29b81ddc551c1b2232a2a4f82c0cf6ba64194e804d738eeab479e1fdf0f7fc37",
+    "private_script_and_output": "uploaded, destination and size metadata verified; full byte readback not performed"
+  },
+  "prior_steps": {
+    "audit": "audits/vertical_001_v3e_hubego_steps_20261202.json",
+    "occurrences": 2973402,
+    "unique_texts": 892465
+  },
+  "interpretation": [
+    "Episode labels and on_task_share are automatic annotations, not human-validated difficulty, paid time or directly observed productive utilization. 11 environment types do not mean 11 distinct physical locations. Full episode hours assigned to its label are not duration of individual skills.",
+    "Preserve all original labels and uncertainty; map to existing L01/L02/E01 by contextual evidence, abstain on ambiguous cases, no automatic substitution or employment share. No raw identifiers or free text in public audit.",
+    "Four priority files acquired, not entire dataset; no new bulk video request. Standard reader, upstream revision and semantic validation pending; target field evidence still needed."
+  ],
+  "continuity": {
+    "obligations": 383,
+    "target_unknown": 140,
+    "processes": 9,
+    "canonical_admission": false,
+    "calibration": false,
+    "independent_validation": false,
+    "full_ci": false,
+    "merge": false,
+    "deployment": false
+  }
+}
