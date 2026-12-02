@@ -122,6 +122,34 @@ def build(fetcher=fetch,strict=True):
                         "rows":len(tables[name]),"retrieved_at":datetime.now(timezone.utc).isoformat()}
     return Graph(tables,manifest)
 
+def build_from_archive(path, expected_hashes):
+    """Offline replay of the same graph with four explicit, pinned native CSVs.
+
+    No network fallback, no extraction and no new admissions. Pins must match
+    the expected 31.0 source files; archive identity alone does not establish them.
+    """
+    import zipfile
+    if set(expected_hashes) != set(FILES) or any(
+            not isinstance(v,str) or not re.fullmatch(r"[0-9a-f]{64}",v)
+            for v in expected_hashes.values()):
+        raise ValueError("ARCHIVE_PINS")
+    with zipfile.ZipFile(path) as z:
+        names=z.namelist()
+        if len(names)!=len(set(names)) or z.testzip() is not None:
+            raise ValueError("ARCHIVE_INTEGRITY")
+        prefix="db_31_0_csv/"
+        readme=z.read(prefix+"Read Me.txt").decode("utf-8-sig")
+        if not readme.startswith("O*NET 31.0 Database"):
+            raise ValueError("ARCHIVE_VERSION")
+        def pinned(name):
+            info=z.getinfo(prefix+name+".csv")
+            if info.file_size>20_000_000:raise ValueError("SIZE")
+            raw=z.read(info)
+            if hashlib.sha256(raw).hexdigest()!=expected_hashes[name]:
+                raise ValueError("ARCHIVE_PIN_MISMATCH_"+name)
+            return raw
+        return build(fetcher=pinned,strict=True)
+
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("--search")
