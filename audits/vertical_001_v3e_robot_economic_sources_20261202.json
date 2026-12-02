@@ -1,0 +1,218 @@
+{
+  "id": "V3E-ROBOT-ECONOMIC-SOURCES-20261202",
+  "date": "2026-12-02",
+  "baseline_commit": "792675e6f58560fdc1ab7415a22bf7eea867ad44",
+  "scope": "Scoped contemporary economic evidence discovery and numerical reconciliation; no acquisition of original native payloads or calibration.",
+  "publication": "BLOCK_PUBLICATION",
+  "procurement": {
+    "source_routes": [
+      {
+        "id": "TED",
+        "url": "https://docs.ted.europa.eu/api/latest/search.html",
+        "scope": "Published notices and downloadable XML, unauthenticated search API per official docs; execution and rights review pending."
+      },
+      {
+        "id": "DECP",
+        "url": "https://www.data.gouv.fr/datasets/donnees-essentielles-de-la-commande-publique-fichiers-consolides",
+        "scope": "Open Licence 2.0 stated; monthly source files include November 2026; use current decp-2022-marches-valides rather than deprecated decp_augmente; scoped CPV/keywords and date extraction required, not acquired."
+      }
+    ],
+    "notices": [
+      {
+        "id": "643069-2025",
+        "url": "https://ted.europa.eu/udl?uri=TED%3ANOTICE%3A643069-2025%3APDF%3AEN%3AHTML",
+        "country": "IE",
+        "publication": "2025-10-01",
+        "buyer": "Education Procurement Service / TUS",
+        "locator": "sections 5, 6, pp.2–5",
+        "award_total_eur": 234286.85,
+        "lot_sum_eur": 234386.85,
+        "delta_eur": 100,
+        "lots": [
+          {
+            "id": "LOT-0001",
+            "contract": "429017",
+            "signed": "2025-09-12",
+            "award_offer_eur": 69100,
+            "scope": "One cobot-assisted vision inspection system with integrated vision, mobile workstation, supply/delivery/installation tender scope.",
+            "robot_count": 1
+          },
+          {
+            "id": "LOT-0002",
+            "contract": "429018",
+            "signed": "2025-09-11",
+            "award_offer_eur": 165286.85,
+            "scope": "Three 5kg cobots, one 12.5kg cobot, mobile workstation, end-of-arm tools, supply/delivery/installation tender scope.",
+            "robot_count": 4
+          }
+        ],
+        "status": "DOCUMENTARY_QUARANTINE_RECONCILIATION",
+        "limit": "Award offers, not actual payments or split capital costs; no unit cost from bundled offer; total differs from sum. PDF text read, screenshot failed, original bytes and correction notices not acquired."
+      },
+      {
+        "id": "BOAMP-26-41480",
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-41480",
+        "country": "FR",
+        "signed": "2026-04-23",
+        "locator": "section 6, p3/5 of BOAMP extract",
+        "award_total_eur": 277425,
+        "award_offer_eur": 2774258,
+        "delta_eur": 2496833,
+        "scope": "Cobots, mobile conveying, simulation and localization system; one lot, quantity unconfirmed.",
+        "status": "DOCUMENTARY_QUARANTINE_RECONCILIATION",
+        "limit": "Do not select or correct either number; tax/scope and signed contract not confirmed. PDF extract not official full format; screenshot failed; originals not acquired."
+      },
+      {
+        "id": "DECP-252025",
+        "url": "https://data.economie.gouv.fr/explore/dataset/decp-2022-marches-valides/table/?q=%22252025%22",
+        "country": "FR",
+        "notification": "2025-04-30",
+        "published": "2025-05-05",
+        "amount_eur": 129000,
+        "scope": "Supply, installation, commissioning of laundry folding robot and relocation of existing robot; fixed-price contract per official indexed table.",
+        "status": "INDEXED_OFFICIAL_ROW_ONLY",
+        "limit": "Native row not downloaded, scope is bundle with relocation, not robot price; no payment evidence."
+      },
+      {
+        "id": "606272-2026",
+        "url": "https://op.europa.eu/en/web/public-procurement/procurement-details/-/procurement/4aa433cc-9587-4e11-a135-7d15270919cc",
+        "publication": "2026-09-03",
+        "scope": "Collaborative robot payload >=30 kg, potential dual-robot cooperation/linear axis.",
+        "status": "METADATA_ONLY",
+        "amount_eur": null
+      },
+      {
+        "id": "FLANDERS-MAKE-AMR-2026",
+        "url": "https://op.europa.eu/en/web/public-procurement/procurement-details/-/procurement/04c1a1e5-c5d6-4e5a-b677-9b9449e92bf0",
+        "scope": "AMR with integrated articulated industrial robot.",
+        "status": "METADATA_ONLY",
+        "amount_eur": null,
+        "limit": "Third-party award amounts not admitted; original lot structure unavailable."
+      }
+    ],
+    "contract_mapping": "Keep source notice/version, procedure/lot/contract identifiers, award versus estimated/framework maximum/actual payment, contract date, currency/tax, exact quantity and included services, corrections and source conflicts. No annualization, double counting, or sector representativeness. Map only to existing robot_cell_cost capital components when split and same scope proven; bundle remains a separate documentary amount."
+  },
+  "energy": {
+    "tariff": {
+      "source": "Eurostat nrg_pc_205",
+      "url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261104-1",
+      "publication": "2026-11-04",
+      "period": "2026-S1",
+      "population": "EU non-household annual consumption 500–2000 MWh",
+      "eur_per_kwh": 0.18,
+      "tax_basis": "including non-recoverable taxes",
+      "prior_2025_s1": 0.1903,
+      "prior_2025_s2": 0.1837,
+      "limit": "Aggregate band, not French site or marginal tariff; France native cell not fetched; never apply to foreign plant or experimental robot implicitly.",
+      "status": "PRIMARY_TABLE_CONTEXT_ONLY"
+    },
+    "standard": {
+      "id": "ISO/TS 25213:2026",
+      "url": "https://www.iso.org/fr/standard/89447.html",
+      "published": "2026-09",
+      "scope": "Six-axis articulated industrial robots, excludes AMR, SCARA, DELTA, medical and service robots.",
+      "status": "OFFICIAL_ABSTRACT_ONLY",
+      "limit": "Full paid text not acquired, no ISO compliance claimed; no purchase."
+    },
+    "candidates": [
+      {
+        "id": "FLYNN-2026",
+        "doi": "10.3390/data11050101",
+        "dataset": "10.5281/zenodo.19180972",
+        "publication": "2026-05-01",
+        "observation_start": "2024-12-31T07:30:00Z",
+        "observation_end": "2025-12-31T23:45:00Z",
+        "assets": 43,
+        "all_phase_windows": 1039873,
+        "reported_total_kwh": 2960000,
+        "coverage_mean_percent": 99.99,
+        "reliable_windows_percent": 97.72,
+        "source_asset_rows": [
+          {
+            "id": "pr_e",
+            "label": "Press Robot",
+            "start": "2025-11-19"
+          },
+          {
+            "id": "pr_f",
+            "label": "Press Robot",
+            "start": "2025-11-20"
+          },
+          {
+            "id": "pr_k",
+            "label": "Press Robot",
+            "start": "2025-11-18"
+          },
+          {
+            "id": "p_k",
+            "label": "Press Main and Robot",
+            "start": "2025-01-01"
+          }
+        ],
+        "rights": "CC BY 4.0 stated by paper; dataset licence/attribution still to verify from repository.",
+        "status": "P0_ORIGINAL_ACCESS_BLOCKED",
+        "limit": "15min Gold aggregates only, raw high-frequency not published, no specific robot generation or output count, staged commissioning, aggregate assets may overlap (do not sum upstream and downstream or ALL + phases); 2.96 GWh is reported total, not robot-only energy. Derived mirror not original. Source abstract/table snippets read, full paper not reviewed. Zenodo open failed and direct API DNS failed. Request original data package with metadata and PDF; prefer robot asset partitions if possible."
+      },
+      {
+        "id": "KUHR-2025",
+        "doi": "10.5281/zenodo.17855686",
+        "published": "2025-12-08",
+        "measurement_period": null,
+        "archive_size": "269.2 MB",
+        "status": "HOLD_DATE_RIGHTS_UNKNOWN",
+        "limit": "Metadata only; deliberately altered states not observed maintenance distribution; no request yet."
+      },
+      {
+        "id": "ECHO-2026",
+        "doi": "10.5281/zenodo.21693621",
+        "published": "2026-07-30",
+        "measurement_period": null,
+        "status": "RESTRICTED",
+        "limit": "Six representative raw logs, academic/noncommercial permission only; commercial use requires permission; do not request restricted data as open."
+      },
+      {
+        "id": "SPARK",
+        "doi": "10.35097/bjdg3m3rg5jv3skk",
+        "published": "2026-01-12",
+        "measurement_period": "2018–2024",
+        "status": "HISTORICAL_ONLY",
+        "limit": "Industrial research facility, not contemporary robot frontier."
+      }
+    ]
+  },
+  "labor": {
+    "id": "PAPADIMITRIOU-2025",
+    "doi": "10.1007/s00170-025-16938-1",
+    "published": "2025-11-13",
+    "measurement_period": null,
+    "scope": "Publisher abstract: real warehouse, 20 novice pickers, two AMRs, identical order sets; human remains in process.",
+    "manual_cycle_s": 316,
+    "assisted_cycle_s": 253,
+    "reported_reduction_percent": 25,
+    "relative_reduction_from_displayed_means_percent": 19.936708860759495,
+    "reverse_ratio_percent": 24.901185770750978,
+    "manual_idle_s": 24.6,
+    "assisted_idle_s": 9.8,
+    "manual_lines_per_hour": 111,
+    "assisted_lines_per_hour": 162,
+    "relative_throughput_increase_percent": 45.945945945945944,
+    "reported_error_manual_percent": 1.4,
+    "reported_error_assisted_percent": 0.6,
+    "status": "ABSTRACT_ONLY_NOT_CALIBRATED",
+    "limit": "Reduction label not reproducible from displayed means, may use another estimator/denominator; full paper paywalled, data privacy restricted, no claim of actual labor cash or target time; no paid purchase. 2026 SHRS paper DOI 10.1007/s00170-026-19118-x simulated results from real WMS, not a measured robot effect."
+  },
+  "checks": {
+    "ted_sum_replay": true,
+    "boamp_discrepancy_replay": true,
+    "picker_denominator_replay": true,
+    "originals_downloaded": 0,
+    "screenshots_failed": true,
+    "live_api_execution": false
+  },
+  "target": {
+    "processes": 9,
+    "unknown_fields": 140,
+    "filled": 0
+  },
+  "next": "Acquire Flynn original data and descriptor, exact DECP/TED rows and corrections, country/band tariff cells; continue maintenance and paid human time evidence, quality and matching; qualify rights/measurement boundaries before G3.3. No new model, admission, calibration, or gate."
+}
