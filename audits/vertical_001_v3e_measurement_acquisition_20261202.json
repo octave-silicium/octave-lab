@@ -1,0 +1,2735 @@
+{
+  "id": "V3E-MEASUREMENT-ACQUISITION-20261202",
+  "date": "2026-12-02",
+  "baseline_commit": "f48a36a5e1246af3a0e2d7762ccba1053718ba97",
+  "publication": "BLOCK_PUBLICATION",
+  "scope": "Field-level acquisition disposition in existing milestone audit (not parallel registry), exact native source replay of positioning errors and candidate identification; no target values or calibration.",
+  "source_code": {
+    "path": "pipeline/vertical_process_fr_context.py",
+    "sha": "ce933fad49b369307d9dbabb24bfd6e09ec94427"
+  },
+  "process_baseline": "audits/vertical_001_v3e_process_fr_context_20261201.json",
+  "counts": {
+    "processes": 9,
+    "digital": 4,
+    "physical": 5,
+    "common_field_occurrences": 117,
+    "specific_field_occurrences": 23,
+    "rows": 140,
+    "target_filled": 0,
+    "with_candidate": 135,
+    "without_candidate": 5,
+    "source_native_pose_observations": 1256
+  },
+  "sources": {
+    "PRIOR_FR_CONTEXT": {
+      "status": "EXISTING_REVIEWED_CONTEXT",
+      "ref": "audits/vertical_001_v3e_process_fr_context_20261201.json",
+      "limit": "Proposed work graph, no observed process."
+    },
+    "PRIOR_METR_TIMING": {
+      "status": "EXISTING_PINNED_REPLAY",
+      "ref": "audits/vertical_001_v3e_process_measurement_20261201.json",
+      "limit": "Selected OSS tasks, cohort-specific, not equivalent to target."
+    },
+    "PRIOR_METR_TH1": {
+      "status": "EXISTING_PINNED_REPLAY",
+      "ref": "audits/vertical_001_v3e_process_cost_20261201.json",
+      "limit": "Historical benchmark attempt costs, zeros unqualified, no target invoices."
+    },
+    "PRIOR_SUPERVISION": {
+      "status": "EXISTING_REVIEWED_CONTEXT",
+      "ref": "audits/vertical_001_v3e_supervision_integration_20261201.json",
+      "limit": "Conditional or experimental, no observed target payroll/workflow."
+    },
+    "PRIOR_TARIFFS": {
+      "status": "EXISTING_DOCUMENTARY",
+      "ref": "audits/vertical_001_v3e_process_cost_20261201.json",
+      "limit": "Tariffs not invoices."
+    },
+    "PRIOR_ROBOARENA": {
+      "status": "EXISTING_PINNED_CONTEXT",
+      "ref": "audits/l01_l02_context_20261201.json",
+      "limit": "Small contextual task benchmark groups; no workplace equivalence."
+    },
+    "PRIOR_AUTOEVAL": {
+      "status": "EXISTING_DOCUMENTARY",
+      "ref": "audits/vertical_001_v3e_robot_cost_20261202.json",
+      "limit": "One drawer evaluation cell, not productive labor."
+    },
+    "PRIOR_ROBOT_COST": {
+      "status": "EXISTING_SYNTHETIC_CONTRACT",
+      "ref": "audits/vertical_001_v3e_robot_cost_20261202.json",
+      "limit": "Arithmetic contract not empirical evidence."
+    },
+    "PRIOR_G1_G2": {
+      "status": "EXISTING_CONTEXT",
+      "ref": "docs/DATA-VAULT.md",
+      "limit": "Aggregate sector/occupation context; no task-level volume, wages or elasticity inferred."
+    },
+    "STUHLENMILLER": {
+      "status": "EXISTING_PRIMARY_REVIEW",
+      "ref": "audits/vertical_001_v3e_robot_references_20261202.json",
+      "limit": "Simulation; costs assumed, availability 100%."
+    },
+    "LANDSCHEIDT": {
+      "status": "EXISTING_PRIMARY_REVIEW",
+      "ref": "audits/vertical_001_v3e_robot_references_20261202.json",
+      "limit": "20 welding robots in one company, no raw ERP, CC BY-NC-ND."
+    },
+    "YAO_POSE": {
+      "status": "RAW_FETCHED_AND_REPLAYED_NOT_ARCHIVED",
+      "repository": "pauljac7700/serial_robots_datasets",
+      "commit": "cbfbcb35c0257297bb479ff371fc110b95f3ef3e",
+      "doi": "10.1016/j.asoc.2026.116099",
+      "license": "MIT per pinned README and LICENSE; use subject to notice, canonical rights review pending",
+      "files": [
+        {
+          "path": "README.md",
+          "bytes": 6477,
+          "git_blob_sha1": "bd071ef40bfaba028452f7799d607ca454ae640d",
+          "independently_verified": true
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1068,
+          "git_blob_sha1": "a54627344c6e087f82bc5347c6f042210d8d0ce7",
+          "independently_verified": true
+        },
+        {
+          "path": "UR5/3D_UR5_uncalibrated_grid_cleaned.csv",
+          "bytes": 231624,
+          "git_blob_sha1": "258137a56aae5b1ab7b1de39991d99d28ecb8301",
+          "independently_verified": true,
+          "n": 1000,
+          "header": [
+            "step_order",
+            "x_t",
+            "y_t",
+            "z_t",
+            "x_dif",
+            "y_dif",
+            "z_dif",
+            "joint_1",
+            "joint_2",
+            "joint_3",
+            "joint_4",
+            "joint_5",
+            "joint_6"
+          ],
+          "mean_mm": 2.634953957027566,
+          "rms_mm": 2.6615039982835347,
+          "median_mm": 2.5477503108141923,
+          "p95_mm": 3.3942495064446323,
+          "min_mm": 2.039300002850207,
+          "max_mm": 4.4093870155431585,
+          "at_or_below_1mm": 0,
+          "at_or_below_3mm": 861
+        },
+        {
+          "path": "UR5/3D_UR5_uncalibrated_random_cleaned.csv",
+          "bytes": 4701,
+          "git_blob_sha1": "ed302f8a4e17ec1b63ca2e07e537383d67d8a05e",
+          "independently_verified": true,
+          "n": 20,
+          "header": [
+            "step_order",
+            "x_t",
+            "y_t",
+            "z_t",
+            "x_dif",
+            "y_dif",
+            "z_dif",
+            "joint_1",
+            "joint_2",
+            "joint_3",
+            "joint_4",
+            "joint_5",
+            "joint_6"
+          ],
+          "mean_mm": 2.5646659353107104,
+          "rms_mm": 2.57956125611686,
+          "median_mm": 2.5471490572851523,
+          "p95_mm": 2.913189643609893,
+          "min_mm": 2.1328882032315275,
+          "max_mm": 3.379095072074413,
+          "at_or_below_1mm": 0,
+          "at_or_below_3mm": 19
+        },
+        {
+          "path": "WAM/3D_WAM_uncalibrated_grid_cleaned.csv",
+          "bytes": 53070,
+          "git_blob_sha1": "d70786b21ceeca64f133ce3dbfd5d1b8742b06a3",
+          "independently_verified": true,
+          "n": 216,
+          "header": [
+            "step_order",
+            "x_t",
+            "y_t",
+            "z_t",
+            "x_dif",
+            "y_dif",
+            "z_dif",
+            "joint_1",
+            "joint_2",
+            "joint_3",
+            "joint_4",
+            "joint_5",
+            "joint_6",
+            "joint_7"
+          ],
+          "mean_mm": 17.114335823240665,
+          "rms_mm": 17.457949664506405,
+          "median_mm": 17.471167420556583,
+          "p95_mm": 22.49490677770637,
+          "min_mm": 8.277090256826746,
+          "max_mm": 24.721186842946988,
+          "at_or_below_1mm": 0,
+          "at_or_below_3mm": 0
+        },
+        {
+          "path": "WAM/3D_WAM_uncalibrated_random_cleaned.csv",
+          "bytes": 4956,
+          "git_blob_sha1": "9f048adc6704de8bbeb06b1670befbac3d82cd76",
+          "independently_verified": true,
+          "n": 20,
+          "header": [
+            "step_order",
+            "x_t",
+            "y_t",
+            "z_t",
+            "x_dif",
+            "y_dif",
+            "z_dif",
+            "joint_1",
+            "joint_2",
+            "joint_3",
+            "joint_4",
+            "joint_5",
+            "joint_6",
+            "joint_7"
+          ],
+          "mean_mm": 17.62343487022906,
+          "rms_mm": 17.746370811745653,
+          "median_mm": 18.438220868652714,
+          "p95_mm": 20.175685638137846,
+          "min_mm": 13.207998821911268,
+          "max_mm": 20.62008835629234,
+          "at_or_below_1mm": 0,
+          "at_or_below_3mm": 0
+        }
+      ],
+      "measurements": 1256,
+      "limit": "Uncalibrated static position-only observations, two individual experimental robots, no industrial quality/throughput/cost. Grid and held-out samples distinct. P95 linear interpolation. 1/3 mm illustrative thresholds are not target tolerances. Full paper not retrieved/reviewed. Source bytes accessed via base64 connector and exact Git object hashes independently verified; no local/private archive or DATA admission."
+    },
+    "NIST_CELL": {
+      "status": "METADATA_REVIEWED_RAW_BLOCKED",
+      "doi": "10.18434/mds2-2361",
+      "url": "https://catalog.data.gov/dataset/process-and-robot-data-from-a-two-robot-workcell-representative-performing-representative-",
+      "license": "NIST non-SRD terms conditional attribution, modification notice and third-party review; no final rights qualification",
+      "files": [
+        "PLC Data.zip",
+        "UR3RTDE.zip",
+        "UR5RTDE.zip",
+        "README.txt",
+        "Setup and Testplan.txt",
+        "UseCaseTimeline.pdf",
+        "corresponding .sha256 files"
+      ],
+      "facts": "60 test runs per catalogue description; two robot nominal experimental cell; 14 PLC part-state timestamps, unsynchronized device clocks, simulated precision operation",
+      "limit": "Direct DNS and web/download failure; setup page accessible as text summary only. No raw timing, no failure/repair or cost data; not actual plant production."
+    },
+    "SDU_ENERGY": {
+      "status": "METADATA_ONLY",
+      "doi": [
+        "10.21227/xz5d-mg81",
+        "10.21227/9wnt-8v86"
+      ],
+      "facts": "UR3e six experiments; UR3e/UR10e time/trajectory, currents/voltages and joint data.",
+      "limit": "IEEE DataPort rights/raw files not acquired; no power integration, price, good output or field transfer."
+    },
+    "INSEE_2025": {
+      "status": "OFFICIAL_TABLE_READ_RAW_NOT_ACQUIRED",
+      "url": "https://www.insee.fr/fr/statistiques/9036065",
+      "period": "2025, extraction 2026-08-28, published 2026-09-18",
+      "unit": "EUR/hour",
+      "france": {
+        "industry_ex_construction": 47.7,
+        "construction": 39.9,
+        "market_services": 44.2,
+        "market_B_N": 44.7
+      },
+      "population": "EU, firms >=10 employees, market B–N NAF rev2, employee FTE cost",
+      "limit": "Not loaded cost of target roles or payroll avoidability. Source already reviewed previously; XLSX access failed this tranche."
+    },
+    "EUROSTAT_ROBOTS": {
+      "status": "METADATA_ONLY",
+      "url": "https://ec.europa.eu/eurostat/databrowser/product/view/ISOC_EB_P3D",
+      "limit": "Enterprise usage shares not task adoption or price elasticity. Raw native observations and vintage rights pending."
+    }
+  },
+  "dispositions": [
+    {
+      "process_id": "octave:process:portfolio-checkpoint-fix-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "accepted_output_definition",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_FR_CONTEXT"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Checkpoint recovery and correction; distinguish restored state and regression pass from a generic completed coding task.",
+      "required_evidence": "Approved task-specific acceptance rules, independent final inspection or release with traceable output IDs; count rejects, rework and accepted output.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-checkpoint-fix-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "baseline_human_seconds_per_accepted_output",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_METR_TIMING"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Checkpoint recovery and correction; distinguish restored state and regression pass from a generic completed coding task.",
+      "required_evidence": "Matched human-only process timings including verification, failures and rework, with final accepted units.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-checkpoint-fix-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "target_human_seconds_per_accepted_output",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_SUPERVISION",
+        "PRIOR_METR_TIMING"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Checkpoint recovery and correction; distinguish restored state and regression pass from a generic completed coding task.",
+      "required_evidence": "Time logs for human active work, oversight, intervention and recovery, final acceptance, paid time separately.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-checkpoint-fix-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "target_system_seconds_per_attempt",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_METR_TH1"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Checkpoint recovery and correction; distinguish restored state and regression pass from a generic completed coding task.",
+      "required_evidence": "Native start/end timestamps for all attempts, including failed attempts, synchronized to same process boundary.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-checkpoint-fix-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "target_first_pass_acceptance",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_METR_TIMING",
+        "PRIOR_SUPERVISION"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Checkpoint recovery and correction; distinguish restored state and regression pass from a generic completed coding task.",
+      "required_evidence": "Independent quality label for every first attempt and denominator, tolerance and context; distinguish geometric error from product acceptance.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-checkpoint-fix-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "target_rework_seconds",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_SUPERVISION",
+        "PRIOR_METR_TIMING"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Checkpoint recovery and correction; distinguish restored state and regression pass from a generic completed coding task.",
+      "required_evidence": "Matched rework start/end, corrective action, final acceptance and repeated attempts, no double counting.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-checkpoint-fix-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "target_escalation_seconds",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_SUPERVISION",
+        "PRIOR_METR_TIMING"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Checkpoint recovery and correction; distinguish restored state and regression pass from a generic completed coding task.",
+      "required_evidence": "Escalation timestamps, human takeover/resolution, cause and output IDs, including unsuccessful cases.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-checkpoint-fix-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "target_volume_and_mix",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Checkpoint recovery and correction; distinguish restored state and regression pass from a generic completed coding task.",
+      "required_evidence": "Actual process volume by task/product variant and period, accepted vs attempted, no occupation or sector proxy.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-checkpoint-fix-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "loaded_human_cost_per_hour",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "INSEE_2025",
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Checkpoint recovery and correction; distinguish restored state and regression pass from a generic completed coding task.",
+      "required_evidence": "Actual loaded labor by role/site/period/currency and paid vs active hours; official sector average only a contextual comparator.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-checkpoint-fix-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "system_cost_per_attempt",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_METR_TH1",
+        "PRIOR_TARIFFS"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Checkpoint recovery and correction; distinguish restored state and regression pass from a generic completed coding task.",
+      "required_evidence": "Matched attempt-level actual charges/metered energy/consumables, all attempts, consistent currency and date.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-checkpoint-fix-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "integration_and_recurring_fixed_cost",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_SUPERVISION",
+        "PRIOR_TARIFFS"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Checkpoint recovery and correction; distinguish restored state and regression pass from a generic completed coding task.",
+      "required_evidence": "Installed-price quotations/contracts/invoices; transition, recurring costs, support, training and depreciation/cash separate.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-checkpoint-fix-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "capacity_and_bottleneck",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_METR_TH1"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Checkpoint recovery and correction; distinguish restored state and regression pass from a generic completed coding task.",
+      "required_evidence": "Observed stage timestamps, blocked/starved/idle time, throughput, utilization, capacity upstream/downstream and demand.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-checkpoint-fix-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "demand_price_response",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "EUROSTAT_ROBOTS",
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Checkpoint recovery and correction; distinguish restored state and regression pass from a generic completed coding task.",
+      "required_evidence": "Observed price/quantity/mix and controls, identifiable demand response with uncertainty; no automatic adoption-to-demand conversion.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-checkpoint-fix-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "security_and_release_acceptance",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_SUPERVISION",
+        "PRIOR_METR_TIMING"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Checkpoint recovery and correction; distinguish restored state and regression pass from a generic completed coding task.",
+      "required_evidence": "Authorized release policy, actual regression/security/approval results, independent final verification.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-checkpoint-fix-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "software_access_permissions",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_FR_CONTEXT"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Checkpoint recovery and correction; distinguish restored state and regression pass from a generic completed coding task.",
+      "required_evidence": "Actual granted role/tool access, security scope and escalation policy with authorized evidence.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-diagnose-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:14661",
+      "field": "accepted_output_definition",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_FR_CONTEXT"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Diagnosis; independently confirmed root cause, not simply a generated proposed fix.",
+      "required_evidence": "Approved task-specific acceptance rules, independent final inspection or release with traceable output IDs; count rejects, rework and accepted output.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-diagnose-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:14661",
+      "field": "baseline_human_seconds_per_accepted_output",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_METR_TIMING"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Diagnosis; independently confirmed root cause, not simply a generated proposed fix.",
+      "required_evidence": "Matched human-only process timings including verification, failures and rework, with final accepted units.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-diagnose-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:14661",
+      "field": "target_human_seconds_per_accepted_output",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_SUPERVISION",
+        "PRIOR_METR_TIMING"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Diagnosis; independently confirmed root cause, not simply a generated proposed fix.",
+      "required_evidence": "Time logs for human active work, oversight, intervention and recovery, final acceptance, paid time separately.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-diagnose-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:14661",
+      "field": "target_system_seconds_per_attempt",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_METR_TH1"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Diagnosis; independently confirmed root cause, not simply a generated proposed fix.",
+      "required_evidence": "Native start/end timestamps for all attempts, including failed attempts, synchronized to same process boundary.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-diagnose-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:14661",
+      "field": "target_first_pass_acceptance",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_METR_TIMING",
+        "PRIOR_SUPERVISION"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Diagnosis; independently confirmed root cause, not simply a generated proposed fix.",
+      "required_evidence": "Independent quality label for every first attempt and denominator, tolerance and context; distinguish geometric error from product acceptance.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-diagnose-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:14661",
+      "field": "target_rework_seconds",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_SUPERVISION",
+        "PRIOR_METR_TIMING"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Diagnosis; independently confirmed root cause, not simply a generated proposed fix.",
+      "required_evidence": "Matched rework start/end, corrective action, final acceptance and repeated attempts, no double counting.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-diagnose-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:14661",
+      "field": "target_escalation_seconds",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_SUPERVISION",
+        "PRIOR_METR_TIMING"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Diagnosis; independently confirmed root cause, not simply a generated proposed fix.",
+      "required_evidence": "Escalation timestamps, human takeover/resolution, cause and output IDs, including unsuccessful cases.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-diagnose-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:14661",
+      "field": "target_volume_and_mix",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Diagnosis; independently confirmed root cause, not simply a generated proposed fix.",
+      "required_evidence": "Actual process volume by task/product variant and period, accepted vs attempted, no occupation or sector proxy.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-diagnose-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:14661",
+      "field": "loaded_human_cost_per_hour",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "INSEE_2025",
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Diagnosis; independently confirmed root cause, not simply a generated proposed fix.",
+      "required_evidence": "Actual loaded labor by role/site/period/currency and paid vs active hours; official sector average only a contextual comparator.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-diagnose-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:14661",
+      "field": "system_cost_per_attempt",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_METR_TH1",
+        "PRIOR_TARIFFS"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Diagnosis; independently confirmed root cause, not simply a generated proposed fix.",
+      "required_evidence": "Matched attempt-level actual charges/metered energy/consumables, all attempts, consistent currency and date.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-diagnose-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:14661",
+      "field": "integration_and_recurring_fixed_cost",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_SUPERVISION",
+        "PRIOR_TARIFFS"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Diagnosis; independently confirmed root cause, not simply a generated proposed fix.",
+      "required_evidence": "Installed-price quotations/contracts/invoices; transition, recurring costs, support, training and depreciation/cash separate.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-diagnose-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:14661",
+      "field": "capacity_and_bottleneck",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_METR_TH1"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Diagnosis; independently confirmed root cause, not simply a generated proposed fix.",
+      "required_evidence": "Observed stage timestamps, blocked/starved/idle time, throughput, utilization, capacity upstream/downstream and demand.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-diagnose-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:14661",
+      "field": "demand_price_response",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "EUROSTAT_ROBOTS",
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Diagnosis; independently confirmed root cause, not simply a generated proposed fix.",
+      "required_evidence": "Observed price/quantity/mix and controls, identifiable demand response with uncertainty; no automatic adoption-to-demand conversion.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-diagnose-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:14661",
+      "field": "security_and_release_acceptance",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_SUPERVISION",
+        "PRIOR_METR_TIMING"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Diagnosis; independently confirmed root cause, not simply a generated proposed fix.",
+      "required_evidence": "Authorized release policy, actual regression/security/approval results, independent final verification.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-diagnose-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:14661",
+      "field": "software_access_permissions",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_FR_CONTEXT"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Diagnosis; independently confirmed root cause, not simply a generated proposed fix.",
+      "required_evidence": "Actual granted role/tool access, security scope and escalation policy with authorized evidence.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:software-maintenance-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:21680",
+      "field": "accepted_output_definition",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_FR_CONTEXT"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Maintenance; issue resolution and approved release, review overhead and regression checks.",
+      "required_evidence": "Approved task-specific acceptance rules, independent final inspection or release with traceable output IDs; count rejects, rework and accepted output.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:software-maintenance-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:21680",
+      "field": "baseline_human_seconds_per_accepted_output",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_METR_TIMING"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Maintenance; issue resolution and approved release, review overhead and regression checks.",
+      "required_evidence": "Matched human-only process timings including verification, failures and rework, with final accepted units.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:software-maintenance-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:21680",
+      "field": "target_human_seconds_per_accepted_output",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_SUPERVISION",
+        "PRIOR_METR_TIMING"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Maintenance; issue resolution and approved release, review overhead and regression checks.",
+      "required_evidence": "Time logs for human active work, oversight, intervention and recovery, final acceptance, paid time separately.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:software-maintenance-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:21680",
+      "field": "target_system_seconds_per_attempt",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_METR_TH1"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Maintenance; issue resolution and approved release, review overhead and regression checks.",
+      "required_evidence": "Native start/end timestamps for all attempts, including failed attempts, synchronized to same process boundary.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:software-maintenance-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:21680",
+      "field": "target_first_pass_acceptance",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_METR_TIMING",
+        "PRIOR_SUPERVISION"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Maintenance; issue resolution and approved release, review overhead and regression checks.",
+      "required_evidence": "Independent quality label for every first attempt and denominator, tolerance and context; distinguish geometric error from product acceptance.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:software-maintenance-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:21680",
+      "field": "target_rework_seconds",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_SUPERVISION",
+        "PRIOR_METR_TIMING"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Maintenance; issue resolution and approved release, review overhead and regression checks.",
+      "required_evidence": "Matched rework start/end, corrective action, final acceptance and repeated attempts, no double counting.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:software-maintenance-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:21680",
+      "field": "target_escalation_seconds",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_SUPERVISION",
+        "PRIOR_METR_TIMING"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Maintenance; issue resolution and approved release, review overhead and regression checks.",
+      "required_evidence": "Escalation timestamps, human takeover/resolution, cause and output IDs, including unsuccessful cases.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:software-maintenance-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:21680",
+      "field": "target_volume_and_mix",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Maintenance; issue resolution and approved release, review overhead and regression checks.",
+      "required_evidence": "Actual process volume by task/product variant and period, accepted vs attempted, no occupation or sector proxy.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:software-maintenance-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:21680",
+      "field": "loaded_human_cost_per_hour",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "INSEE_2025",
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Maintenance; issue resolution and approved release, review overhead and regression checks.",
+      "required_evidence": "Actual loaded labor by role/site/period/currency and paid vs active hours; official sector average only a contextual comparator.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:software-maintenance-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:21680",
+      "field": "system_cost_per_attempt",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_METR_TH1",
+        "PRIOR_TARIFFS"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Maintenance; issue resolution and approved release, review overhead and regression checks.",
+      "required_evidence": "Matched attempt-level actual charges/metered energy/consumables, all attempts, consistent currency and date.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:software-maintenance-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:21680",
+      "field": "integration_and_recurring_fixed_cost",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_SUPERVISION",
+        "PRIOR_TARIFFS"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Maintenance; issue resolution and approved release, review overhead and regression checks.",
+      "required_evidence": "Installed-price quotations/contracts/invoices; transition, recurring costs, support, training and depreciation/cash separate.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:software-maintenance-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:21680",
+      "field": "capacity_and_bottleneck",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_METR_TH1"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Maintenance; issue resolution and approved release, review overhead and regression checks.",
+      "required_evidence": "Observed stage timestamps, blocked/starved/idle time, throughput, utilization, capacity upstream/downstream and demand.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:software-maintenance-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:21680",
+      "field": "demand_price_response",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "EUROSTAT_ROBOTS",
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Maintenance; issue resolution and approved release, review overhead and regression checks.",
+      "required_evidence": "Observed price/quantity/mix and controls, identifiable demand response with uncertainty; no automatic adoption-to-demand conversion.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:software-maintenance-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:21680",
+      "field": "security_and_release_acceptance",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_SUPERVISION",
+        "PRIOR_METR_TIMING"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Maintenance; issue resolution and approved release, review overhead and regression checks.",
+      "required_evidence": "Authorized release policy, actual regression/security/approval results, independent final verification.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:software-maintenance-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1253.00:21680",
+      "field": "software_access_permissions",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_FR_CONTEXT"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Maintenance; issue resolution and approved release, review overhead and regression checks.",
+      "required_evidence": "Actual granted role/tool access, security scope and escalation policy with authorized evidence.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-handle-flexible-cable",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:49-9052.00:20807",
+      "field": "accepted_output_definition",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_FR_CONTEXT"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Cable handling; flexible deformation, fixture geometry, routing, damage and safe handling; rigid-object experiments not equivalent.",
+      "required_evidence": "Approved task-specific acceptance rules, independent final inspection or release with traceable output IDs; count rejects, rework and accepted output.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-handle-flexible-cable",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:49-9052.00:20807",
+      "field": "baseline_human_seconds_per_accepted_output",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [],
+      "relation": "NO_SOURCE_IDENTIFIED_IN_SCOPE",
+      "process_context": "Cable handling; flexible deformation, fixture geometry, routing, damage and safe handling; rigid-object experiments not equivalent.",
+      "required_evidence": "Matched human-only process timings including verification, failures and rework, with final accepted units.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Seek direct field measurement or task-matched original study."
+    },
+    {
+      "process_id": "octave:process:portfolio-handle-flexible-cable",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:49-9052.00:20807",
+      "field": "target_human_seconds_per_accepted_output",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_AUTOEVAL"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Cable handling; flexible deformation, fixture geometry, routing, damage and safe handling; rigid-object experiments not equivalent.",
+      "required_evidence": "Time logs for human active work, oversight, intervention and recovery, final acceptance, paid time separately.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-handle-flexible-cable",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:49-9052.00:20807",
+      "field": "target_system_seconds_per_attempt",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_ROBOARENA"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Cable handling; flexible deformation, fixture geometry, routing, damage and safe handling; rigid-object experiments not equivalent.",
+      "required_evidence": "Native start/end timestamps for all attempts, including failed attempts, synchronized to same process boundary.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-handle-flexible-cable",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:49-9052.00:20807",
+      "field": "target_first_pass_acceptance",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_ROBOARENA"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Cable handling; flexible deformation, fixture geometry, routing, damage and safe handling; rigid-object experiments not equivalent.",
+      "required_evidence": "Independent quality label for every first attempt and denominator, tolerance and context; distinguish geometric error from product acceptance.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-handle-flexible-cable",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:49-9052.00:20807",
+      "field": "target_rework_seconds",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_AUTOEVAL"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Cable handling; flexible deformation, fixture geometry, routing, damage and safe handling; rigid-object experiments not equivalent.",
+      "required_evidence": "Matched rework start/end, corrective action, final acceptance and repeated attempts, no double counting.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-handle-flexible-cable",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:49-9052.00:20807",
+      "field": "target_escalation_seconds",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_AUTOEVAL"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Cable handling; flexible deformation, fixture geometry, routing, damage and safe handling; rigid-object experiments not equivalent.",
+      "required_evidence": "Escalation timestamps, human takeover/resolution, cause and output IDs, including unsuccessful cases.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-handle-flexible-cable",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:49-9052.00:20807",
+      "field": "target_volume_and_mix",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Cable handling; flexible deformation, fixture geometry, routing, damage and safe handling; rigid-object experiments not equivalent.",
+      "required_evidence": "Actual process volume by task/product variant and period, accepted vs attempted, no occupation or sector proxy.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-handle-flexible-cable",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:49-9052.00:20807",
+      "field": "loaded_human_cost_per_hour",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "INSEE_2025",
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Cable handling; flexible deformation, fixture geometry, routing, damage and safe handling; rigid-object experiments not equivalent.",
+      "required_evidence": "Actual loaded labor by role/site/period/currency and paid vs active hours; official sector average only a contextual comparator.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-handle-flexible-cable",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:49-9052.00:20807",
+      "field": "system_cost_per_attempt",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "SDU_ENERGY",
+        "STUHLENMILLER",
+        "PRIOR_ROBOT_COST"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Cable handling; flexible deformation, fixture geometry, routing, damage and safe handling; rigid-object experiments not equivalent.",
+      "required_evidence": "Matched attempt-level actual charges/metered energy/consumables, all attempts, consistent currency and date.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-handle-flexible-cable",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:49-9052.00:20807",
+      "field": "integration_and_recurring_fixed_cost",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "LANDSCHEIDT",
+        "STUHLENMILLER",
+        "PRIOR_ROBOT_COST"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Cable handling; flexible deformation, fixture geometry, routing, damage and safe handling; rigid-object experiments not equivalent.",
+      "required_evidence": "Installed-price quotations/contracts/invoices; transition, recurring costs, support, training and depreciation/cash separate.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-handle-flexible-cable",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:49-9052.00:20807",
+      "field": "capacity_and_bottleneck",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_ROBOARENA"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Cable handling; flexible deformation, fixture geometry, routing, damage and safe handling; rigid-object experiments not equivalent.",
+      "required_evidence": "Observed stage timestamps, blocked/starved/idle time, throughput, utilization, capacity upstream/downstream and demand.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-handle-flexible-cable",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:49-9052.00:20807",
+      "field": "demand_price_response",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "EUROSTAT_ROBOTS",
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Cable handling; flexible deformation, fixture geometry, routing, damage and safe handling; rigid-object experiments not equivalent.",
+      "required_evidence": "Observed price/quantity/mix and controls, identifiable demand response with uncertainty; no automatic adoption-to-demand conversion.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-handle-flexible-cable",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:49-9052.00:20807",
+      "field": "site_safety_validation",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_FR_CONTEXT"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Cable handling; flexible deformation, fixture geometry, routing, damage and safe handling; rigid-object experiments not equivalent.",
+      "required_evidence": "Site risk assessment and competent safety review for actual robot/cell/workpiece, not lab performance.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-handle-flexible-cable",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:49-9052.00:20807",
+      "field": "setup_changeover_and_downtime",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_ROBOARENA"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Cable handling; flexible deformation, fixture geometry, routing, damage and safe handling; rigid-object experiments not equivalent.",
+      "required_evidence": "Time-stamped changeover/maintenance/stops, planned vs faults vs waiting, site context.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-handle-flexible-cable",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:49-9052.00:20807",
+      "field": "capital_utilization_and_maintenance",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "LANDSCHEIDT",
+        "STUHLENMILLER",
+        "PRIOR_ROBOT_COST"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Cable handling; flexible deformation, fixture geometry, routing, damage and safe handling; rigid-object experiments not equivalent.",
+      "required_evidence": "Actual machine-hours, load, maintenance records, repair durations, spares, economic lifetime and utilization; separate physical and economic life.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-modify-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "accepted_output_definition",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_FR_CONTEXT"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Requested code modification; task acceptance and security/regression checks.",
+      "required_evidence": "Approved task-specific acceptance rules, independent final inspection or release with traceable output IDs; count rejects, rework and accepted output.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-modify-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "baseline_human_seconds_per_accepted_output",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_METR_TIMING"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Requested code modification; task acceptance and security/regression checks.",
+      "required_evidence": "Matched human-only process timings including verification, failures and rework, with final accepted units.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-modify-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "target_human_seconds_per_accepted_output",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_SUPERVISION",
+        "PRIOR_METR_TIMING"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Requested code modification; task acceptance and security/regression checks.",
+      "required_evidence": "Time logs for human active work, oversight, intervention and recovery, final acceptance, paid time separately.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-modify-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "target_system_seconds_per_attempt",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_METR_TH1"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Requested code modification; task acceptance and security/regression checks.",
+      "required_evidence": "Native start/end timestamps for all attempts, including failed attempts, synchronized to same process boundary.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-modify-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "target_first_pass_acceptance",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_METR_TIMING",
+        "PRIOR_SUPERVISION"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Requested code modification; task acceptance and security/regression checks.",
+      "required_evidence": "Independent quality label for every first attempt and denominator, tolerance and context; distinguish geometric error from product acceptance.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-modify-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "target_rework_seconds",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_SUPERVISION",
+        "PRIOR_METR_TIMING"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Requested code modification; task acceptance and security/regression checks.",
+      "required_evidence": "Matched rework start/end, corrective action, final acceptance and repeated attempts, no double counting.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-modify-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "target_escalation_seconds",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_SUPERVISION",
+        "PRIOR_METR_TIMING"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Requested code modification; task acceptance and security/regression checks.",
+      "required_evidence": "Escalation timestamps, human takeover/resolution, cause and output IDs, including unsuccessful cases.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-modify-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "target_volume_and_mix",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Requested code modification; task acceptance and security/regression checks.",
+      "required_evidence": "Actual process volume by task/product variant and period, accepted vs attempted, no occupation or sector proxy.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-modify-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "loaded_human_cost_per_hour",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "INSEE_2025",
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Requested code modification; task acceptance and security/regression checks.",
+      "required_evidence": "Actual loaded labor by role/site/period/currency and paid vs active hours; official sector average only a contextual comparator.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-modify-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "system_cost_per_attempt",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_METR_TH1",
+        "PRIOR_TARIFFS"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Requested code modification; task acceptance and security/regression checks.",
+      "required_evidence": "Matched attempt-level actual charges/metered energy/consumables, all attempts, consistent currency and date.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-modify-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "integration_and_recurring_fixed_cost",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_SUPERVISION",
+        "PRIOR_TARIFFS"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Requested code modification; task acceptance and security/regression checks.",
+      "required_evidence": "Installed-price quotations/contracts/invoices; transition, recurring costs, support, training and depreciation/cash separate.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-modify-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "capacity_and_bottleneck",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_METR_TH1"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Requested code modification; task acceptance and security/regression checks.",
+      "required_evidence": "Observed stage timestamps, blocked/starved/idle time, throughput, utilization, capacity upstream/downstream and demand.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-modify-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "demand_price_response",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "EUROSTAT_ROBOTS",
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Requested code modification; task acceptance and security/regression checks.",
+      "required_evidence": "Observed price/quantity/mix and controls, identifiable demand response with uncertainty; no automatic adoption-to-demand conversion.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-modify-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "security_and_release_acceptance",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_SUPERVISION",
+        "PRIOR_METR_TIMING"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Requested code modification; task acceptance and security/regression checks.",
+      "required_evidence": "Authorized release policy, actual regression/security/approval results, independent final verification.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-modify-code-candidate",
+      "modality": "DIGITAL",
+      "native_task": "onet:31.0:task:15-1252.00:21670",
+      "field": "software_access_permissions",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_FR_CONTEXT"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Requested code modification; task acceptance and security/regression checks.",
+      "required_evidence": "Actual granted role/tool access, security scope and escalation policy with authorized evidence.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-position-for-test",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:20304",
+      "field": "accepted_output_definition",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_FR_CONTEXT"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Position for inspection/test; tolerance, fixture, orientation, damage and independent inspection; laser pose evidence relevant only to positional subcomponent.",
+      "required_evidence": "Approved task-specific acceptance rules, independent final inspection or release with traceable output IDs; count rejects, rework and accepted output.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-position-for-test",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:20304",
+      "field": "baseline_human_seconds_per_accepted_output",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [],
+      "relation": "NO_SOURCE_IDENTIFIED_IN_SCOPE",
+      "process_context": "Position for inspection/test; tolerance, fixture, orientation, damage and independent inspection; laser pose evidence relevant only to positional subcomponent.",
+      "required_evidence": "Matched human-only process timings including verification, failures and rework, with final accepted units.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Seek direct field measurement or task-matched original study."
+    },
+    {
+      "process_id": "octave:process:portfolio-position-for-test",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:20304",
+      "field": "target_human_seconds_per_accepted_output",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_AUTOEVAL"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Position for inspection/test; tolerance, fixture, orientation, damage and independent inspection; laser pose evidence relevant only to positional subcomponent.",
+      "required_evidence": "Time logs for human active work, oversight, intervention and recovery, final acceptance, paid time separately.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-position-for-test",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:20304",
+      "field": "target_system_seconds_per_attempt",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_ROBOARENA",
+        "NIST_CELL"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Position for inspection/test; tolerance, fixture, orientation, damage and independent inspection; laser pose evidence relevant only to positional subcomponent.",
+      "required_evidence": "Native start/end timestamps for all attempts, including failed attempts, synchronized to same process boundary.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-position-for-test",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:20304",
+      "field": "target_first_pass_acceptance",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "YAO_POSE",
+        "PRIOR_ROBOARENA",
+        "NIST_CELL"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Position for inspection/test; tolerance, fixture, orientation, damage and independent inspection; laser pose evidence relevant only to positional subcomponent.",
+      "required_evidence": "Independent quality label for every first attempt and denominator, tolerance and context; distinguish geometric error from product acceptance.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-position-for-test",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:20304",
+      "field": "target_rework_seconds",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_AUTOEVAL"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Position for inspection/test; tolerance, fixture, orientation, damage and independent inspection; laser pose evidence relevant only to positional subcomponent.",
+      "required_evidence": "Matched rework start/end, corrective action, final acceptance and repeated attempts, no double counting.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-position-for-test",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:20304",
+      "field": "target_escalation_seconds",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_AUTOEVAL"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Position for inspection/test; tolerance, fixture, orientation, damage and independent inspection; laser pose evidence relevant only to positional subcomponent.",
+      "required_evidence": "Escalation timestamps, human takeover/resolution, cause and output IDs, including unsuccessful cases.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-position-for-test",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:20304",
+      "field": "target_volume_and_mix",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Position for inspection/test; tolerance, fixture, orientation, damage and independent inspection; laser pose evidence relevant only to positional subcomponent.",
+      "required_evidence": "Actual process volume by task/product variant and period, accepted vs attempted, no occupation or sector proxy.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-position-for-test",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:20304",
+      "field": "loaded_human_cost_per_hour",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "INSEE_2025",
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Position for inspection/test; tolerance, fixture, orientation, damage and independent inspection; laser pose evidence relevant only to positional subcomponent.",
+      "required_evidence": "Actual loaded labor by role/site/period/currency and paid vs active hours; official sector average only a contextual comparator.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-position-for-test",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:20304",
+      "field": "system_cost_per_attempt",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "SDU_ENERGY",
+        "STUHLENMILLER",
+        "PRIOR_ROBOT_COST"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Position for inspection/test; tolerance, fixture, orientation, damage and independent inspection; laser pose evidence relevant only to positional subcomponent.",
+      "required_evidence": "Matched attempt-level actual charges/metered energy/consumables, all attempts, consistent currency and date.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-position-for-test",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:20304",
+      "field": "integration_and_recurring_fixed_cost",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "LANDSCHEIDT",
+        "STUHLENMILLER",
+        "PRIOR_ROBOT_COST"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Position for inspection/test; tolerance, fixture, orientation, damage and independent inspection; laser pose evidence relevant only to positional subcomponent.",
+      "required_evidence": "Installed-price quotations/contracts/invoices; transition, recurring costs, support, training and depreciation/cash separate.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-position-for-test",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:20304",
+      "field": "capacity_and_bottleneck",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_ROBOARENA",
+        "NIST_CELL"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Position for inspection/test; tolerance, fixture, orientation, damage and independent inspection; laser pose evidence relevant only to positional subcomponent.",
+      "required_evidence": "Observed stage timestamps, blocked/starved/idle time, throughput, utilization, capacity upstream/downstream and demand.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-position-for-test",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:20304",
+      "field": "demand_price_response",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "EUROSTAT_ROBOTS",
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Position for inspection/test; tolerance, fixture, orientation, damage and independent inspection; laser pose evidence relevant only to positional subcomponent.",
+      "required_evidence": "Observed price/quantity/mix and controls, identifiable demand response with uncertainty; no automatic adoption-to-demand conversion.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-position-for-test",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:20304",
+      "field": "site_safety_validation",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_FR_CONTEXT"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Position for inspection/test; tolerance, fixture, orientation, damage and independent inspection; laser pose evidence relevant only to positional subcomponent.",
+      "required_evidence": "Site risk assessment and competent safety review for actual robot/cell/workpiece, not lab performance.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-position-for-test",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:20304",
+      "field": "setup_changeover_and_downtime",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_ROBOARENA",
+        "NIST_CELL"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Position for inspection/test; tolerance, fixture, orientation, damage and independent inspection; laser pose evidence relevant only to positional subcomponent.",
+      "required_evidence": "Time-stamped changeover/maintenance/stops, planned vs faults vs waiting, site context.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-position-for-test",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:20304",
+      "field": "capital_utilization_and_maintenance",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "LANDSCHEIDT",
+        "STUHLENMILLER",
+        "PRIOR_ROBOT_COST"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Position for inspection/test; tolerance, fixture, orientation, damage and independent inspection; laser pose evidence relevant only to positional subcomponent.",
+      "required_evidence": "Actual machine-hours, load, maintenance records, repair durations, spares, economic lifetime and utilization; separate physical and economic life.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-appearance",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:12493",
+      "field": "accepted_output_definition",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_FR_CONTEXT"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Appearance sorting; class labels, lighting, defects, visual uncertainty, reject/rework; geometry alone does not measure classification.",
+      "required_evidence": "Approved task-specific acceptance rules, independent final inspection or release with traceable output IDs; count rejects, rework and accepted output.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-appearance",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:12493",
+      "field": "baseline_human_seconds_per_accepted_output",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [],
+      "relation": "NO_SOURCE_IDENTIFIED_IN_SCOPE",
+      "process_context": "Appearance sorting; class labels, lighting, defects, visual uncertainty, reject/rework; geometry alone does not measure classification.",
+      "required_evidence": "Matched human-only process timings including verification, failures and rework, with final accepted units.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Seek direct field measurement or task-matched original study."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-appearance",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:12493",
+      "field": "target_human_seconds_per_accepted_output",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_AUTOEVAL"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Appearance sorting; class labels, lighting, defects, visual uncertainty, reject/rework; geometry alone does not measure classification.",
+      "required_evidence": "Time logs for human active work, oversight, intervention and recovery, final acceptance, paid time separately.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-appearance",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:12493",
+      "field": "target_system_seconds_per_attempt",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_ROBOARENA"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Appearance sorting; class labels, lighting, defects, visual uncertainty, reject/rework; geometry alone does not measure classification.",
+      "required_evidence": "Native start/end timestamps for all attempts, including failed attempts, synchronized to same process boundary.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-appearance",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:12493",
+      "field": "target_first_pass_acceptance",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_ROBOARENA"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Appearance sorting; class labels, lighting, defects, visual uncertainty, reject/rework; geometry alone does not measure classification.",
+      "required_evidence": "Independent quality label for every first attempt and denominator, tolerance and context; distinguish geometric error from product acceptance.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-appearance",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:12493",
+      "field": "target_rework_seconds",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_AUTOEVAL"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Appearance sorting; class labels, lighting, defects, visual uncertainty, reject/rework; geometry alone does not measure classification.",
+      "required_evidence": "Matched rework start/end, corrective action, final acceptance and repeated attempts, no double counting.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-appearance",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:12493",
+      "field": "target_escalation_seconds",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_AUTOEVAL"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Appearance sorting; class labels, lighting, defects, visual uncertainty, reject/rework; geometry alone does not measure classification.",
+      "required_evidence": "Escalation timestamps, human takeover/resolution, cause and output IDs, including unsuccessful cases.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-appearance",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:12493",
+      "field": "target_volume_and_mix",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Appearance sorting; class labels, lighting, defects, visual uncertainty, reject/rework; geometry alone does not measure classification.",
+      "required_evidence": "Actual process volume by task/product variant and period, accepted vs attempted, no occupation or sector proxy.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-appearance",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:12493",
+      "field": "loaded_human_cost_per_hour",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "INSEE_2025",
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Appearance sorting; class labels, lighting, defects, visual uncertainty, reject/rework; geometry alone does not measure classification.",
+      "required_evidence": "Actual loaded labor by role/site/period/currency and paid vs active hours; official sector average only a contextual comparator.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-appearance",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:12493",
+      "field": "system_cost_per_attempt",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "SDU_ENERGY",
+        "STUHLENMILLER",
+        "PRIOR_ROBOT_COST"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Appearance sorting; class labels, lighting, defects, visual uncertainty, reject/rework; geometry alone does not measure classification.",
+      "required_evidence": "Matched attempt-level actual charges/metered energy/consumables, all attempts, consistent currency and date.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-appearance",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:12493",
+      "field": "integration_and_recurring_fixed_cost",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "LANDSCHEIDT",
+        "STUHLENMILLER",
+        "PRIOR_ROBOT_COST"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Appearance sorting; class labels, lighting, defects, visual uncertainty, reject/rework; geometry alone does not measure classification.",
+      "required_evidence": "Installed-price quotations/contracts/invoices; transition, recurring costs, support, training and depreciation/cash separate.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-appearance",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:12493",
+      "field": "capacity_and_bottleneck",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_ROBOARENA"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Appearance sorting; class labels, lighting, defects, visual uncertainty, reject/rework; geometry alone does not measure classification.",
+      "required_evidence": "Observed stage timestamps, blocked/starved/idle time, throughput, utilization, capacity upstream/downstream and demand.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-appearance",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:12493",
+      "field": "demand_price_response",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "EUROSTAT_ROBOTS",
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Appearance sorting; class labels, lighting, defects, visual uncertainty, reject/rework; geometry alone does not measure classification.",
+      "required_evidence": "Observed price/quantity/mix and controls, identifiable demand response with uncertainty; no automatic adoption-to-demand conversion.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-appearance",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:12493",
+      "field": "site_safety_validation",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_FR_CONTEXT"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Appearance sorting; class labels, lighting, defects, visual uncertainty, reject/rework; geometry alone does not measure classification.",
+      "required_evidence": "Site risk assessment and competent safety review for actual robot/cell/workpiece, not lab performance.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-appearance",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:12493",
+      "field": "setup_changeover_and_downtime",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_ROBOARENA"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Appearance sorting; class labels, lighting, defects, visual uncertainty, reject/rework; geometry alone does not measure classification.",
+      "required_evidence": "Time-stamped changeover/maintenance/stops, planned vs faults vs waiting, site context.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-appearance",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9061.00:12493",
+      "field": "capital_utilization_and_maintenance",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "LANDSCHEIDT",
+        "STUHLENMILLER",
+        "PRIOR_ROBOT_COST"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Appearance sorting; class labels, lighting, defects, visual uncertainty, reject/rework; geometry alone does not measure classification.",
+      "required_evidence": "Actual machine-hours, load, maintenance records, repair durations, spares, economic lifetime and utilization; separate physical and economic life.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-size",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9198.00:12704",
+      "field": "accepted_output_definition",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_FR_CONTEXT"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Size sorting; calibrated dimension measurement, class boundaries, occlusion, product mix; no selected competence support previously.",
+      "required_evidence": "Approved task-specific acceptance rules, independent final inspection or release with traceable output IDs; count rejects, rework and accepted output.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-size",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9198.00:12704",
+      "field": "baseline_human_seconds_per_accepted_output",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [],
+      "relation": "NO_SOURCE_IDENTIFIED_IN_SCOPE",
+      "process_context": "Size sorting; calibrated dimension measurement, class boundaries, occlusion, product mix; no selected competence support previously.",
+      "required_evidence": "Matched human-only process timings including verification, failures and rework, with final accepted units.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Seek direct field measurement or task-matched original study."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-size",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9198.00:12704",
+      "field": "target_human_seconds_per_accepted_output",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_AUTOEVAL"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Size sorting; calibrated dimension measurement, class boundaries, occlusion, product mix; no selected competence support previously.",
+      "required_evidence": "Time logs for human active work, oversight, intervention and recovery, final acceptance, paid time separately.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-size",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9198.00:12704",
+      "field": "target_system_seconds_per_attempt",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_ROBOARENA"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Size sorting; calibrated dimension measurement, class boundaries, occlusion, product mix; no selected competence support previously.",
+      "required_evidence": "Native start/end timestamps for all attempts, including failed attempts, synchronized to same process boundary.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-size",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9198.00:12704",
+      "field": "target_first_pass_acceptance",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_ROBOARENA"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Size sorting; calibrated dimension measurement, class boundaries, occlusion, product mix; no selected competence support previously.",
+      "required_evidence": "Independent quality label for every first attempt and denominator, tolerance and context; distinguish geometric error from product acceptance.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-size",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9198.00:12704",
+      "field": "target_rework_seconds",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_AUTOEVAL"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Size sorting; calibrated dimension measurement, class boundaries, occlusion, product mix; no selected competence support previously.",
+      "required_evidence": "Matched rework start/end, corrective action, final acceptance and repeated attempts, no double counting.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-size",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9198.00:12704",
+      "field": "target_escalation_seconds",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_AUTOEVAL"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Size sorting; calibrated dimension measurement, class boundaries, occlusion, product mix; no selected competence support previously.",
+      "required_evidence": "Escalation timestamps, human takeover/resolution, cause and output IDs, including unsuccessful cases.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-size",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9198.00:12704",
+      "field": "target_volume_and_mix",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Size sorting; calibrated dimension measurement, class boundaries, occlusion, product mix; no selected competence support previously.",
+      "required_evidence": "Actual process volume by task/product variant and period, accepted vs attempted, no occupation or sector proxy.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-size",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9198.00:12704",
+      "field": "loaded_human_cost_per_hour",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "INSEE_2025",
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Size sorting; calibrated dimension measurement, class boundaries, occlusion, product mix; no selected competence support previously.",
+      "required_evidence": "Actual loaded labor by role/site/period/currency and paid vs active hours; official sector average only a contextual comparator.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-size",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9198.00:12704",
+      "field": "system_cost_per_attempt",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "SDU_ENERGY",
+        "STUHLENMILLER",
+        "PRIOR_ROBOT_COST"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Size sorting; calibrated dimension measurement, class boundaries, occlusion, product mix; no selected competence support previously.",
+      "required_evidence": "Matched attempt-level actual charges/metered energy/consumables, all attempts, consistent currency and date.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-size",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9198.00:12704",
+      "field": "integration_and_recurring_fixed_cost",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "LANDSCHEIDT",
+        "STUHLENMILLER",
+        "PRIOR_ROBOT_COST"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Size sorting; calibrated dimension measurement, class boundaries, occlusion, product mix; no selected competence support previously.",
+      "required_evidence": "Installed-price quotations/contracts/invoices; transition, recurring costs, support, training and depreciation/cash separate.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-size",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9198.00:12704",
+      "field": "capacity_and_bottleneck",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_ROBOARENA"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Size sorting; calibrated dimension measurement, class boundaries, occlusion, product mix; no selected competence support previously.",
+      "required_evidence": "Observed stage timestamps, blocked/starved/idle time, throughput, utilization, capacity upstream/downstream and demand.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-size",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9198.00:12704",
+      "field": "demand_price_response",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "EUROSTAT_ROBOTS",
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Size sorting; calibrated dimension measurement, class boundaries, occlusion, product mix; no selected competence support previously.",
+      "required_evidence": "Observed price/quantity/mix and controls, identifiable demand response with uncertainty; no automatic adoption-to-demand conversion.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-size",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9198.00:12704",
+      "field": "site_safety_validation",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_FR_CONTEXT"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Size sorting; calibrated dimension measurement, class boundaries, occlusion, product mix; no selected competence support previously.",
+      "required_evidence": "Site risk assessment and competent safety review for actual robot/cell/workpiece, not lab performance.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-size",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9198.00:12704",
+      "field": "setup_changeover_and_downtime",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_ROBOARENA"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Size sorting; calibrated dimension measurement, class boundaries, occlusion, product mix; no selected competence support previously.",
+      "required_evidence": "Time-stamped changeover/maintenance/stops, planned vs faults vs waiting, site context.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-by-size",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:51-9198.00:12704",
+      "field": "capital_utilization_and_maintenance",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "LANDSCHEIDT",
+        "STUHLENMILLER",
+        "PRIOR_ROBOT_COST"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Size sorting; calibrated dimension measurement, class boundaries, occlusion, product mix; no selected competence support previously.",
+      "required_evidence": "Actual machine-hours, load, maintenance records, repair durations, spares, economic lifetime and utilization; separate physical and economic life.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-rigid-products",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:53-7064.00:3222",
+      "field": "accepted_output_definition",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_FR_CONTEXT"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Rigid product sorting; grasp/release, product identifiers, bins, damage, mixed items; nominal NIST transport is only analogous.",
+      "required_evidence": "Approved task-specific acceptance rules, independent final inspection or release with traceable output IDs; count rejects, rework and accepted output.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-rigid-products",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:53-7064.00:3222",
+      "field": "baseline_human_seconds_per_accepted_output",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [],
+      "relation": "NO_SOURCE_IDENTIFIED_IN_SCOPE",
+      "process_context": "Rigid product sorting; grasp/release, product identifiers, bins, damage, mixed items; nominal NIST transport is only analogous.",
+      "required_evidence": "Matched human-only process timings including verification, failures and rework, with final accepted units.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Seek direct field measurement or task-matched original study."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-rigid-products",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:53-7064.00:3222",
+      "field": "target_human_seconds_per_accepted_output",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_AUTOEVAL"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Rigid product sorting; grasp/release, product identifiers, bins, damage, mixed items; nominal NIST transport is only analogous.",
+      "required_evidence": "Time logs for human active work, oversight, intervention and recovery, final acceptance, paid time separately.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-rigid-products",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:53-7064.00:3222",
+      "field": "target_system_seconds_per_attempt",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_ROBOARENA",
+        "NIST_CELL"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Rigid product sorting; grasp/release, product identifiers, bins, damage, mixed items; nominal NIST transport is only analogous.",
+      "required_evidence": "Native start/end timestamps for all attempts, including failed attempts, synchronized to same process boundary.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-rigid-products",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:53-7064.00:3222",
+      "field": "target_first_pass_acceptance",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_ROBOARENA"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Rigid product sorting; grasp/release, product identifiers, bins, damage, mixed items; nominal NIST transport is only analogous.",
+      "required_evidence": "Independent quality label for every first attempt and denominator, tolerance and context; distinguish geometric error from product acceptance.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-rigid-products",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:53-7064.00:3222",
+      "field": "target_rework_seconds",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_AUTOEVAL"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Rigid product sorting; grasp/release, product identifiers, bins, damage, mixed items; nominal NIST transport is only analogous.",
+      "required_evidence": "Matched rework start/end, corrective action, final acceptance and repeated attempts, no double counting.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-rigid-products",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:53-7064.00:3222",
+      "field": "target_escalation_seconds",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_AUTOEVAL"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Rigid product sorting; grasp/release, product identifiers, bins, damage, mixed items; nominal NIST transport is only analogous.",
+      "required_evidence": "Escalation timestamps, human takeover/resolution, cause and output IDs, including unsuccessful cases.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-rigid-products",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:53-7064.00:3222",
+      "field": "target_volume_and_mix",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Rigid product sorting; grasp/release, product identifiers, bins, damage, mixed items; nominal NIST transport is only analogous.",
+      "required_evidence": "Actual process volume by task/product variant and period, accepted vs attempted, no occupation or sector proxy.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-rigid-products",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:53-7064.00:3222",
+      "field": "loaded_human_cost_per_hour",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "INSEE_2025",
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Rigid product sorting; grasp/release, product identifiers, bins, damage, mixed items; nominal NIST transport is only analogous.",
+      "required_evidence": "Actual loaded labor by role/site/period/currency and paid vs active hours; official sector average only a contextual comparator.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-rigid-products",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:53-7064.00:3222",
+      "field": "system_cost_per_attempt",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "SDU_ENERGY",
+        "STUHLENMILLER",
+        "PRIOR_ROBOT_COST"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Rigid product sorting; grasp/release, product identifiers, bins, damage, mixed items; nominal NIST transport is only analogous.",
+      "required_evidence": "Matched attempt-level actual charges/metered energy/consumables, all attempts, consistent currency and date.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-rigid-products",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:53-7064.00:3222",
+      "field": "integration_and_recurring_fixed_cost",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "LANDSCHEIDT",
+        "STUHLENMILLER",
+        "PRIOR_ROBOT_COST"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Rigid product sorting; grasp/release, product identifiers, bins, damage, mixed items; nominal NIST transport is only analogous.",
+      "required_evidence": "Installed-price quotations/contracts/invoices; transition, recurring costs, support, training and depreciation/cash separate.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-rigid-products",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:53-7064.00:3222",
+      "field": "capacity_and_bottleneck",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_ROBOARENA",
+        "NIST_CELL"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Rigid product sorting; grasp/release, product identifiers, bins, damage, mixed items; nominal NIST transport is only analogous.",
+      "required_evidence": "Observed stage timestamps, blocked/starved/idle time, throughput, utilization, capacity upstream/downstream and demand.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-rigid-products",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:53-7064.00:3222",
+      "field": "demand_price_response",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "EUROSTAT_ROBOTS",
+        "PRIOR_G1_G2"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Rigid product sorting; grasp/release, product identifiers, bins, damage, mixed items; nominal NIST transport is only analogous.",
+      "required_evidence": "Observed price/quantity/mix and controls, identifiable demand response with uncertainty; no automatic adoption-to-demand conversion.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-rigid-products",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:53-7064.00:3222",
+      "field": "site_safety_validation",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_FR_CONTEXT"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Rigid product sorting; grasp/release, product identifiers, bins, damage, mixed items; nominal NIST transport is only analogous.",
+      "required_evidence": "Site risk assessment and competent safety review for actual robot/cell/workpiece, not lab performance.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-rigid-products",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:53-7064.00:3222",
+      "field": "setup_changeover_and_downtime",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "PRIOR_ROBOARENA",
+        "NIST_CELL"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Rigid product sorting; grasp/release, product identifiers, bins, damage, mixed items; nominal NIST transport is only analogous.",
+      "required_evidence": "Time-stamped changeover/maintenance/stops, planned vs faults vs waiting, site context.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    },
+    {
+      "process_id": "octave:process:portfolio-sort-rigid-products",
+      "modality": "PHYSICAL",
+      "native_task": "onet:31.0:task:53-7064.00:3222",
+      "field": "capital_utilization_and_maintenance",
+      "existing_value": null,
+      "proposed_value": null,
+      "status": "UNKNOWN_TARGET",
+      "candidate_source_refs": [
+        "LANDSCHEIDT",
+        "STUHLENMILLER",
+        "PRIOR_ROBOT_COST"
+      ],
+      "relation": "CONTEXT_OR_ANALOGY_ONLY",
+      "process_context": "Rigid product sorting; grasp/release, product identifiers, bins, damage, mixed items; nominal NIST transport is only analogous.",
+      "required_evidence": "Actual machine-hours, load, maintenance records, repair durations, spares, economic lifetime and utilization; separate physical and economic life.",
+      "transfer_condition": "Same versioned task and output, site or justified transportability, measurement boundary, denominator, population/period/units, rights and independent qualification; otherwise retain null.",
+      "next_action": "Review candidate native data against required evidence; acquire matching process observations; no automatic transfer."
+    }
+  ],
+  "tests": {
+    "source_git_blob_verification": 6,
+    "csv_schema_finite_unique": 4,
+    "field_count_and_unique_keys": true,
+    "all_target_values_null": true,
+    "no_new_model_code": true
+  },
+  "next": "Acquire NIST exact PLC and robot logs with checksums, read original documentation, replay per-device and process timing only within native scope; prioritize energy, field installed costs and human time/quality; preserve independent digital gaps. No public activation or paid procurement; use existing DATA-VAULT admission rules and G3.3 only after proof."
+}
