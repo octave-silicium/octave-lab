@@ -434,8 +434,19 @@
         "Flynn Crossref",
         "Flynn Zenodo"
       ],
-      "status": "CODE_AND_FIXTURES_WRITTEN_CI_PENDING",
-      "limit": "No full original acquisition through these endpoints, no live confirmation, no durable state or auto-pin, comparison only against explicit optional fingerprint. Public metadata only; no private data, secrets or videos."
+      "status": "SCOPED_FIXTURE_CI_PASS_NOT_DEPLOYED",
+      "limit": "No full original acquisition through these endpoints, no live confirmation, no durable state or auto-pin, comparison only against explicit optional fingerprint. Public metadata only; no private data, secrets or videos.",
+      "ci": {
+        "tested_commit": "a9bff59cd097b6787d4ad357ab91f31d06d6966b",
+        "postlab_run": 46788145786,
+        "data_run": 46788145731,
+        "job": 143143371946,
+        "success": true,
+        "observatory_tests": 13,
+        "new_technology_tests": 8,
+        "log_reviewed": true,
+        "live_calls_validated": false
+      }
     },
     "future": "Extend candidate routes and native adapters inside existing DATA-002/DATA-REFRESH/DATA-VAULT/DATA-MAINTENANCE; durable private scheduler, historical comparison, admission queue, dependency-aware reruns, observability and alert delivery. Manual route for access blocked; request original from owner. Never guarantee zero lag."
   },
@@ -454,7 +465,18 @@
     "obligations": 383,
     "new_engine": false,
     "new_gate": false,
-    "merge": false
+    "merge": false,
+    "readback": {
+      "historical_sources_unchanged": true,
+      "all_383_ids_labels_status_steps_prior_evidence_preserved": true,
+      "receipt_unique": 383,
+      "changed_rows": [
+        "A1-MO04",
+        "A1-DA08",
+        "A2-MO04"
+      ],
+      "seven_docs_verified": true
+    }
   },
   "next": "Complete targeted CI, obtain current HubEgo annotations and primary transfer-study protocols, qualify Flynn native energy and rights, acquire installed cost/human/maintenance/quality, extend digital work evaluations and monitor endpoints. Existing G3.3/adoption/demand/propagation/G1-G2/V4 sequence retained."
 }
