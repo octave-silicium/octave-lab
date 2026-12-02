@@ -464,7 +464,7 @@
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
       "status": "IN_PROGRESS",
-      "next_action": "Qualify actual digital usage and invoice reconciliation, independent review/rework and error outcomes, paid labor avoidability, integration budgets and apply to G3.3 with category reconciliation; qualify robotic capital/maintenance and capacity. Complete calibration and independent validation. Contracting-reference helper added; qualify actual incentive regimes and avoid double counting transfer wages; independent proof/numerical review open. Robotic conditional cell contract implemented; obtain and qualify actual installed cost, maintenance, power by state, operating logs, quality and intervention payroll; apply to G3.3, calibrate and independently validate. Two primary texts recovered and scoped arithmetic checked; obtain source data/code and resolve dimensional/denominator issues before applying reliability or TCO parameters. Use 140-field acquisition disposition; prioritize NIST PLC/robot logs and exact source documentation, energy and matched labor/quality/cost measurements; keep target null until transfer qualified. Apply owner-approved freshness checks: distinguish collection, release, revision, acquisition, version and observation coverage; prioritize current native evidence, retain historic vintages, obtain MoRoOp and remaining target measurements without transfer.",
+      "next_action": "Qualify actual digital usage and invoice reconciliation, independent review/rework and error outcomes, paid labor avoidability, integration budgets and apply to G3.3 with category reconciliation; qualify robotic capital/maintenance and capacity. Complete calibration and independent validation. Contracting-reference helper added; qualify actual incentive regimes and avoid double counting transfer wages; independent proof/numerical review open. Robotic conditional cell contract implemented; obtain and qualify actual installed cost, maintenance, power by state, operating logs, quality and intervention payroll; apply to G3.3, calibrate and independently validate. Two primary texts recovered and scoped arithmetic checked; obtain source data/code and resolve dimensional/denominator issues before applying reliability or TCO parameters. Use 140-field acquisition disposition; prioritize NIST PLC/robot logs and exact source documentation, energy and matched labor/quality/cost measurements; keep target null until transfer qualified. Apply owner-approved freshness checks: distinguish collection, release, revision, acquisition, version and observation coverage; prioritize current native evidence, retain historic vintages, obtain MoRoOp and remaining target measurements without transfer. MoRoOp native July 2026 experimental replay available; obtain full descriptor, independently compare standard decoder/author toolkit, reconcile nominal/telemetry span, qualify rights and exact target equivalence; do not transfer job success, state time or charging flags to industrial costs.",
       "steps": {
         "original_references": {
           "status": "IN_PROGRESS",
@@ -504,6 +504,12 @@
               "criterion": "Exact 140-field acquisition disposition against existing code and nine processes, six independently checked Git blobs and native uncalibrated laser-position replay; no target transfer, source admission or calibration.",
               "date": "2026-12-02",
               "reviewer": "Assistant — source acquisition and scoped replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_moroop_replay_20261202.json",
+              "criterion": "Exact publisher-matching MoRoOp 1.0.1 archive, 46 native Parquet tables decoded, 2199 footer checks and scoped time/outcome/event reconciliation; experimental context only, no target calibration or rights admission.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native operational replay"
             }
           ]
         },
@@ -551,6 +557,12 @@
               "criterion": "Owner-approved data freshness rule; exact refresh inventory 14 IDs; seven scoped metadata checks; historical NIST classified as method-only; contemporary MoRoOp collection dates verified, raw access blocked; no target data or calibration.",
               "date": "2026-12-02",
               "reviewer": "Assistant — scoped source-vintage review"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_moroop_replay_20261202.json",
+              "criterion": "Exact publisher-matching MoRoOp 1.0.1 archive, 46 native Parquet tables decoded, 2199 footer checks and scoped time/outcome/event reconciliation; experimental context only, no target calibration or rights admission.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native operational replay"
             }
           ]
         },
@@ -1447,7 +1459,7 @@
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
       "status": "IN_PROGRESS",
-      "next_action": "Qualify benchmark/task protocols and target context; acquire actual process quality, time, cost, permissions and field outcomes, expand contextual links and independent validation. Two primary texts recovered and scoped arithmetic checked; obtain source data/code and resolve dimensional/denominator issues before applying reliability or TCO parameters. Use 140-field acquisition disposition; prioritize NIST PLC/robot logs and exact source documentation, energy and matched labor/quality/cost measurements; keep target null until transfer qualified. Apply owner-approved freshness checks: distinguish collection, release, revision, acquisition, version and observation coverage; prioritize current native evidence, retain historic vintages, obtain MoRoOp and remaining target measurements without transfer.",
+      "next_action": "Qualify benchmark/task protocols and target context; acquire actual process quality, time, cost, permissions and field outcomes, expand contextual links and independent validation. Two primary texts recovered and scoped arithmetic checked; obtain source data/code and resolve dimensional/denominator issues before applying reliability or TCO parameters. Use 140-field acquisition disposition; prioritize NIST PLC/robot logs and exact source documentation, energy and matched labor/quality/cost measurements; keep target null until transfer qualified. Apply owner-approved freshness checks: distinguish collection, release, revision, acquisition, version and observation coverage; prioritize current native evidence, retain historic vintages, obtain MoRoOp and remaining target measurements without transfer. MoRoOp native July 2026 experimental replay available; obtain full descriptor, independently compare standard decoder/author toolkit, reconcile nominal/telemetry span, qualify rights and exact target equivalence; do not transfer job success, state time or charging flags to industrial costs.",
       "steps": {
         "original_references": {
           "status": "IN_PROGRESS",
@@ -1475,6 +1487,12 @@
               "criterion": "Exact 140-field acquisition disposition against existing code and nine processes, six independently checked Git blobs and native uncalibrated laser-position replay; no target transfer, source admission or calibration.",
               "date": "2026-12-02",
               "reviewer": "Assistant — source acquisition and scoped replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_moroop_replay_20261202.json",
+              "criterion": "Exact publisher-matching MoRoOp 1.0.1 archive, 46 native Parquet tables decoded, 2199 footer checks and scoped time/outcome/event reconciliation; experimental context only, no target calibration or rights admission.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native operational replay"
             }
           ]
         },
@@ -1528,6 +1546,12 @@
               "criterion": "Owner-approved data freshness rule; exact refresh inventory 14 IDs; seven scoped metadata checks; historical NIST classified as method-only; contemporary MoRoOp collection dates verified, raw access blocked; no target data or calibration.",
               "date": "2026-12-02",
               "reviewer": "Assistant — scoped source-vintage review"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_moroop_replay_20261202.json",
+              "criterion": "Exact publisher-matching MoRoOp 1.0.1 archive, 46 native Parquet tables decoded, 2199 footer checks and scoped time/outcome/event reconciliation; experimental context only, no target calibration or rights admission.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native operational replay"
             }
           ]
         },
