@@ -1,0 +1,164 @@
+{
+  "id": "V3E-MOROOP-REPLAY-20261202",
+  "date": "2026-12-02",
+  "baseline_commit": "95447596ce5bde025501c179951f48f31282b07e",
+  "publication": "BLOCK_PUBLICATION",
+  "scope": "Native experimental AMR record replay, not an economic calibration or a new engine.",
+  "source": {
+    "doi": "10.71775/kth.vx0cq-w7h93",
+    "version": "1.0.1",
+    "observation_start": "2026-07-27",
+    "observation_end": "2026-07-31",
+    "release": "2026-09-10",
+    "archive_bytes": 14917680,
+    "md5": "818f0b55129e181f3c0fa610b2059c96",
+    "sha256": "68ef9d9c8b233975b4c0d7c0a365cb7c21068f95ab63bea8f31bfb8ab8b88bcb",
+    "publisher_md5_match": true,
+    "owner_archive_return_verified": true,
+    "zip_crc": true,
+    "descriptor": "https://arxiv.org/abs/2610.02428",
+    "descriptor_scope": "Producer catalogue and abstract reviewed; full original text not retrieved, official toolkit not executed.",
+    "rights": "CC BY 4.0 indicated by producer mirror; official terms and output qualification pending."
+  },
+  "replay": {
+    "scope": "Narrow private decoder for exact flat schemas, SNAPPY, v1 data pages and dictionary/plain encodings, hybrid RLE/bitpack. Thrift compact and system libsnappy, no PyArrow/DuckDB available. No generic parser or production dependency.",
+    "files": 46,
+    "metadata_checks": 2199,
+    "tests_passed": 10,
+    "repeat_output_byte_identical": true,
+    "metrics_sha256": "6804e73e5cf853cef77fd5de52160aa91aeb8dd15b108f113ea7250f68d7f571",
+    "decoder_sha256": "daf096f22c8e5df1e46e6160efe26119600b11e018dbfefbab656bf2982f01f4",
+    "metrics_code_sha256": "ddf61a0f0d259f90a026eeaebee3d08633794623d88dd579270861aca08e9104",
+    "test_sha256": "5240ef033d8e52acd73c49358b7e327f64080b3eec22008875ce145b54c3d2a6",
+    "private_replay_bundle_sha256": "ee451fd8df0ae0102f28267a9d98e8cd7afe2abdfb6612129fe6c38033b68a56",
+    "private_replay_bundle_return_verified": true,
+    "independent_standard_reader": false
+  },
+  "counts": {
+    "shifts": 9,
+    "nominal_hours": 72,
+    "jobs": 1382,
+    "operations": 4815,
+    "dispatch_events": 19352,
+    "robot_state_raw": 140386,
+    "robot_state_cleaned": 137427,
+    "kits_rows": 88,
+    "total_rows": 303450,
+    "job_success": 1374,
+    "job_failure": 8,
+    "operation_success": 4807,
+    "operation_failure": 8,
+    "operation_timeouts": 8,
+    "operation_retry_count_zero": 4815,
+    "kit_supply": 1038,
+    "kit_supply_success": 1030,
+    "kit_supply_late_including_failure": 198,
+    "empty_box_refill": 319,
+    "charging": 25,
+    "start_requests": 4854,
+    "start_denied": 39,
+    "operation_started": 4815,
+    "completion_events": 4805,
+    "failure_events": 8,
+    "missing_completion_events": 2
+  },
+  "durations_seconds": {
+    "definition": "finish_time minus start_time; native UTC microsecond timestamps, all outcomes, linear interpolation quantile",
+    "kit_supply": {
+      "n": 1038,
+      "median": 162.425,
+      "mean": 170.08691714836223,
+      "p95": 200.225,
+      "max": 3407.66
+    },
+    "kit_supply_success": {
+      "n": 1030,
+      "median": 162.205,
+      "mean": 164.96566019417475,
+      "p95": 198.3185,
+      "max": 232.33
+    },
+    "empty_box_refill": {
+      "n": 319,
+      "median": 105.36,
+      "p95": 114.897
+    },
+    "charging": {
+      "n": 25,
+      "median": 699.42,
+      "p95": 757.236
+    },
+    "kit_release_to_start": {
+      "n": 1038,
+      "median": 1.08,
+      "mean": 133.20202312138727,
+      "p95": 641.6805,
+      "max": 3145.21
+    }
+  },
+  "integrity": {
+    "globally_unique_job_operation_event_ids": true,
+    "exact_job_operation_sets": 1382,
+    "operations_with_nonempty_dependencies": 3488,
+    "event_nonnull_operation_refs": 19336,
+    "event_refs_resolved": 19336,
+    "event_null_operation_refs": 16,
+    "raw_clean_rows_removed": 2959,
+    "retained_cells_exact": true,
+    "terminal_discrepancies": [
+      {
+        "shift": "2026_07_29_morning",
+        "goal": "charging",
+        "record": "SUCCESS",
+        "missing": "operation_completed"
+      },
+      {
+        "shift": "2026_07_30_morning",
+        "goal": "charging",
+        "record": "SUCCESS",
+        "missing": "operation_completed"
+      }
+    ]
+  },
+  "telemetry": {
+    "definition": "sum first-to-last timestamps per shift, prior-state hold until next timestamp, no cross-shift interpolation. Event-triggered rows not equally spaced; sensitivity is not measured uptime or paid labor.",
+    "raw_span_seconds": 262715.04,
+    "max_gap_seconds": 189.99,
+    "raw_prior_hold_seconds": {
+      "Navigating": 144721.71,
+      "Idle": 117889.09,
+      "Autonomous": 262591.39,
+      "Joystick": 12.16,
+      "charging": 10920.67,
+      "stuck_reason": 762.45
+    },
+    "gap_cap_5s": {
+      "excluded_seconds": 83767.62,
+      "navigating_seconds": 137530.04,
+      "charging_seconds": 3390.93,
+      "stuck_reason_seconds": 385.19
+    },
+    "gap_cap_60s": {
+      "excluded_seconds": 5642.64,
+      "navigating_seconds": 143659.87,
+      "charging_seconds": 10905.6,
+      "stuck_reason_seconds": 652.48
+    },
+    "clean_uncapped_navigating_seconds": 144718.2,
+    "clean_uncapped_charging_seconds": 10920.67
+  },
+  "limits": [
+    "Single AMR, laboratory generated job requests, not representative plant production or human comparison; catalogue ten folders conflicts with actual nine and abstract nine.",
+    "Eight-hour nominal shifts vs 72.9764 h summed telemetry span; no correction without source boundary reconciliation.",
+    "Software outcome not independent accepted-output quality. Timeouts not mechanical failures, no MTBF or repair distribution; start denials not failed jobs or human intervention.",
+    "Zero retry field not zero reattempts; distinguish event counts and state transitions.",
+    "Telemetry charging flag/SoC not energy meter; operating mode/joystick not verified human effort, labor avoidance or total supervision.",
+    "No full descriptor, no independent standard decoder, no official toolkit replay, no canonical DATA admission or final rights. No target process equivalence; no transfer to G3.3, output cost or current industrial frontier."
+  ],
+  "target": {
+    "processes": 9,
+    "unknown_fields": 140,
+    "filled": 0
+  },
+  "next": "Acquire descriptor v1 original PDF and verify full protocol, exact shift boundaries and disturbance/termination conventions, replay via standard reader and toolkit, qualify rights and native records. Continue current robot energy, installed cost, maintenance, paid human reference and quality acquisition before G3.3; no new model."
+}

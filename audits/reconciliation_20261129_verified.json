@@ -1,0 +1,39 @@
+{
+  "id": "RECONCILIATION-20261129-VERIFIED",
+  "date": "2026-11-29",
+  "tested_commit": "9d003dd56715de4672b6a89bc0ef6b7be0dc1592",
+  "tree": "b49ad9c29a0357c1c3e861c013d5b07533eced2e",
+  "main_baseline": "17d248610dc7fa1ed23ea97fcad29aaa0f5ae5fc",
+  "qualification_baseline": "bb643a0134749a38f78cc0b3feb9dd3b7535e51a",
+  "run_url": "https://github.com/octave-silicium/octave-lab/actions/runs/46293357596",
+  "job_id": 141441716880,
+  "conclusion": "success",
+  "combined_tests": 798,
+  "targeted_governance_tests": 61,
+  "overlap_note": "Targeted tests also included in combined suite; do not sum.",
+  "job_seconds": 93,
+  "combined_tests_seconds": 69.726,
+  "postlab_entries_preserved": 383,
+  "postlab_dispositions_validated": 383,
+  "postlab_disposition": "OUT_OF_SCOPE administrative integration; no advancement",
+  "exact_imports": 36,
+  "source_tree_blobs": 534,
+  "main_paths_deleted": 0,
+  "collection_workflows_unchanged": 6,
+  "publication_block_verified": true,
+  "publication_authorized": false,
+  "artifacts": [
+    {
+      "id": 15322932824,
+      "name": "limitations-audit",
+      "digest": "sha256:9f13b038238d88e0314b5366d012c244625682d3d745f959426eb379fe795350",
+      "expires_at": "2026-12-29T18:08:21Z"
+    }
+  ],
+  "limitations": [
+    "No live collection or deployment; six workflow migrations remain deferred.",
+    "No gate, empirical qualification, or publication promoted.",
+    "Historical matrices still pinned; C2 reconciliation pending.",
+    "Administrative permissions and private repository remain open."
+  ]
+}

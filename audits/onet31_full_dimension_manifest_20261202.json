@@ -1,0 +1,2092 @@
+{
+  "geography": "US",
+  "occupation_table_coverage": {
+    "10": 4,
+    "11": 6,
+    "12": 2,
+    "15": 1,
+    "18": 7,
+    "19": 23,
+    "2": 93,
+    "20": 12,
+    "21": 516,
+    "22": 313,
+    "23": 39
+  },
+  "publication": "BLOCK_PUBLICATION",
+  "rows": 1120006,
+  "summary": {
+    "distributions": 73438,
+    "distributions_not_all_descriptive": 28557,
+    "native_semantic_relation_rows": 1417,
+    "profiles": {
+      "15-1252.00": {
+        "rows": 1628,
+        "tables": 21
+      },
+      "43-3031.00": {
+        "rows": 1456,
+        "tables": 22
+      },
+      "47-2152.00": {
+        "rows": 1376,
+        "tables": 21
+      },
+      "51-6011.00": {
+        "rows": 1383,
+        "tables": 22
+      }
+    },
+    "rating_rows": 921369,
+    "rating_status": {
+      "DESCRIPTIVE_ONLY": 590865,
+      "NOT_RELEVANT": 18298,
+      "REVIEW_REQUIRED_FLAG_ABSENT": 176496,
+      "SOURCE_RATING_NO_PRECISION_FLAG": 118791,
+      "WITHHELD_LOW_PRECISION": 16919
+    },
+    "ratings_updated_before_2022": 374526,
+    "ratings_updated_before_2024": 506101,
+    "role_counts": {
+      "COLLECTION_METADATA": 1,
+      "NATIVE_GRAPH_RELATION": 5,
+      "NATIVE_IDENTITY": 2,
+      "NATIVE_SEMANTIC_RELATION": 8,
+      "OCCUPATION_NATIVE_MEASUREMENT": 11,
+      "PREPARATION_CLASS": 1,
+      "REFERENCE": 12,
+      "REVISION_SIGNAL": 1,
+      "SEARCH_ALIAS": 2,
+      "TASK_NATIVE_MEASUREMENT": 1,
+      "TOOL_RELATION": 1
+    },
+    "rows": 1120006,
+    "structural_issues": 0,
+    "tables": 45
+  },
+  "table_count": 45,
+  "tables": {
+    "abilities": {
+      "architecture": "L01/L02/E01",
+      "blank_fields": {
+        "Not Relevant": 47320
+      },
+      "bytes": 12667583,
+      "candidate_key": [
+        "O*NET-SOC Code",
+        "Element ID",
+        "Scale ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {
+        "Analyst": 94640
+      },
+      "fields": [
+        "O*NET-SOC Code",
+        "Title",
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Data Value",
+        "N",
+        "Standard Error",
+        "Lower CI Bound",
+        "Upper CI Bound",
+        "Recommend Suppress",
+        "Not Relevant",
+        "Date",
+        "Domain Source"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 910,
+      "proposed_use": "Importance/niveau des aptitudes au niveau m\u00e9tier, pas de seuil robotique par t\u00e2che.",
+      "rating_status": {
+        "DESCRIPTIVE_ONLY": 87017,
+        "NOT_RELEVANT": 7572,
+        "WITHHELD_LOW_PRECISION": 51
+      },
+      "role": "OCCUPATION_NATIVE_MEASUREMENT",
+      "rows": 94640,
+      "scale_counts": {
+        "IM": 47320,
+        "LV": 47320
+      },
+      "sha256": "7e9cd79791ce6014e1d26d0a449ae5b1e7aa7ef52d39b3934c3bb8d438104b88",
+      "unique_keys": 94640,
+      "update_dates": {
+        "06/2006": 208,
+        "06/2007": 312,
+        "06/2008": 624,
+        "06/2009": 104,
+        "07/2011": 312,
+        "07/2012": 624,
+        "07/2013": 1040,
+        "07/2014": 2080,
+        "07/2015": 3120,
+        "07/2016": 4368,
+        "07/2017": 4576,
+        "08/2018": 4784,
+        "08/2019": 7280,
+        "08/2020": 6864,
+        "08/2021": 9048,
+        "08/2022": 6656,
+        "08/2023": 8840,
+        "08/2024": 9256,
+        "08/2025": 7800,
+        "08/2026": 16328,
+        "12/2004": 104,
+        "12/2005": 208,
+        "12/2006": 104
+      }
+    },
+    "abilities_to_work_activities": {
+      "architecture": "L01/L02/E01",
+      "blank_fields": {},
+      "bytes": 31460,
+      "candidate_key": [
+        "Abilities Element ID",
+        "Work Activities Element ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "Abilities Element ID",
+        "Abilities Element Name",
+        "Work Activities Element ID",
+        "Work Activities Element Name"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 0,
+      "proposed_use": "Relation s\u00e9mantique native entre dimension humaine et activit\u00e9/contexte. Ne fournit ni poids, ni exigence par t\u00e2che, ni \u00e9quivalence technologique.",
+      "rating_status": {},
+      "role": "NATIVE_SEMANTIC_RELATION",
+      "rows": 381,
+      "scale_counts": {},
+      "sha256": "707c6c05f79e92d07dc6e25d40b1de48fb229755529116c518f26d31f076b0f1",
+      "unique_keys": 381,
+      "update_dates": {}
+    },
+    "abilities_to_work_context": {
+      "architecture": "L01/L02/E01",
+      "blank_fields": {},
+      "bytes": 11797,
+      "candidate_key": [
+        "Abilities Element ID",
+        "Work Context Element ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "Abilities Element ID",
+        "Abilities Element Name",
+        "Work Context Element ID",
+        "Work Context Element Name"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 0,
+      "proposed_use": "Relation s\u00e9mantique native entre dimension humaine et activit\u00e9/contexte. Ne fournit ni poids, ni exigence par t\u00e2che, ni \u00e9quivalence technologique.",
+      "rating_status": {},
+      "role": "NATIVE_SEMANTIC_RELATION",
+      "rows": 139,
+      "scale_counts": {},
+      "sha256": "282a94b4b4b7dacb4f4dc5d9df9171489846a77d1062c5f82ecc5df8b0380033",
+      "unique_keys": 139,
+      "update_dates": {}
+    },
+    "career_interest_type_keywords": {
+      "architecture": "L02",
+      "blank_fields": {},
+      "bytes": 2706,
+      "candidate_key": [
+        "Element ID",
+        "Keyword",
+        "Keyword Type"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "Element ID",
+        "Element Name",
+        "Keyword",
+        "Keyword Type"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 0,
+      "proposed_use": "Lexique d\u2019orientation; expansion de recherche, pas \u00e9quivalence.",
+      "rating_status": {},
+      "role": "REFERENCE",
+      "rows": 75,
+      "scale_counts": {},
+      "sha256": "9aa5e9d2a125fc2ff5fadf099365c09d04791c5f70236eb9e1ba3b995bab39a2",
+      "unique_keys": 75,
+      "update_dates": {}
+    },
+    "career_interest_types": {
+      "architecture": "L02/L08",
+      "blank_fields": {},
+      "bytes": 1136078,
+      "candidate_key": [
+        "O*NET-SOC Code",
+        "Element ID",
+        "Scale ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {
+        "Machine Learning": 468,
+        "Machine Learning/Expert": 7839
+      },
+      "fields": [
+        "O*NET-SOC Code",
+        "Title",
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Data Value",
+        "Date",
+        "Domain Source"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 923,
+      "proposed_use": "Orientation et ad\u00e9quation d\u00e9clar\u00e9e/mod\u00e9lis\u00e9e; jamais note de capacit\u00e9 ni profil individuel.",
+      "rating_status": {
+        "SOURCE_RATING_NO_PRECISION_FLAG": 8307
+      },
+      "role": "OCCUPATION_NATIVE_MEASUREMENT",
+      "rows": 8307,
+      "scale_counts": {
+        "IH": 2769,
+        "OI": 5538
+      },
+      "sha256": "19f452d51b81a4d59389b500f85baf252563858f596124fe446dd436a9f41206",
+      "unique_keys": 8307,
+      "update_dates": {
+        "02/2026": 7839,
+        "11/2023": 468
+      }
+    },
+    "content_model_reference": {
+      "architecture": "L01/L02/E01",
+      "blank_fields": {
+        "Description": 2419
+      },
+      "bytes": 235856,
+      "candidate_key": [
+        "Element ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "Element ID",
+        "Element Name",
+        "Description"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 0,
+      "proposed_use": "Dictionnaire de concepts natifs, ancres de jointure, versions.",
+      "rating_status": {},
+      "role": "REFERENCE",
+      "rows": 3006,
+      "scale_counts": {},
+      "sha256": "370033744006dbd5df048431d42a402f6741a00a229b6d0f4e4f4249b6399c04",
+      "unique_keys": 3006,
+      "update_dates": {}
+    },
+    "education": {
+      "architecture": "L02/L08",
+      "blank_fields": {
+        "Category": 683,
+        "Lower CI Bound": 7883,
+        "Recommend Suppress": 3121,
+        "Standard Error": 3121,
+        "Upper CI Bound": 7883
+      },
+      "bytes": 1985398,
+      "candidate_key": [
+        "O*NET-SOC Code",
+        "Element ID",
+        "Scale ID",
+        "Category"
+      ],
+      "distribution_diagnostics": {
+        "NOT_ALL_VISIBLE": 376,
+        "SUM_WITHIN_0_1_PP": 901
+      },
+      "domain_sources": {
+        "Incumbent": 8374,
+        "Occupational Expert": 3121
+      },
+      "fields": [
+        "O*NET-SOC Code",
+        "Title",
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Category",
+        "Data Value",
+        "N",
+        "Standard Error",
+        "Lower CI Bound",
+        "Upper CI Bound",
+        "Recommend Suppress",
+        "Date",
+        "Domain Source"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 901,
+      "proposed_use": "Distribution des exigences \u00e9ducatives; pas un recensement des dipl\u00f4mes des actifs.",
+      "rating_status": {
+        "DESCRIPTIVE_ONLY": 7894,
+        "REVIEW_REQUIRED_FLAG_ABSENT": 3121,
+        "WITHHELD_LOW_PRECISION": 480
+      },
+      "role": "OCCUPATION_NATIVE_MEASUREMENT",
+      "rows": 11495,
+      "scale_counts": {
+        "IM": 683,
+        "RL": 9096,
+        "RQ": 1716
+      },
+      "sha256": "e7a34cc44793ab1d56078fe52414e609b7beb9e276f5e2454df6bd41a8ccb68f",
+      "unique_keys": 11495,
+      "update_dates": {
+        "06/2006": 24,
+        "06/2007": 36,
+        "06/2008": 72,
+        "06/2009": 12,
+        "07/2011": 36,
+        "07/2012": 120,
+        "07/2013": 120,
+        "07/2014": 252,
+        "07/2015": 288,
+        "07/2016": 480,
+        "07/2017": 532,
+        "08/2018": 576,
+        "08/2019": 930,
+        "08/2020": 879,
+        "08/2021": 1128,
+        "08/2022": 819,
+        "08/2023": 1102,
+        "08/2024": 1039,
+        "08/2025": 975,
+        "08/2026": 2039,
+        "12/2005": 24,
+        "12/2006": 12
+      }
+    },
+    "education_categories": {
+      "architecture": "L02/L09",
+      "blank_fields": {},
+      "bytes": 3186,
+      "candidate_key": [
+        "Element ID",
+        "Scale ID",
+        "Category"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Category",
+        "Category Description"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 0,
+      "proposed_use": "D\u00e9finitions de dipl\u00f4me/formation native.",
+      "rating_status": {},
+      "role": "REFERENCE",
+      "rows": 24,
+      "scale_counts": {
+        "RL": 12,
+        "RQ": 12
+      },
+      "sha256": "84b259f9e661d81356afd6f6080535dd0047f363887a574e747d612ee4adddac",
+      "unique_keys": 24,
+      "update_dates": {}
+    },
+    "emerging_tasks": {
+      "architecture": "L02/L09/E06",
+      "blank_fields": {
+        "Original Task": 292,
+        "Original Task ID": 292
+      },
+      "bytes": 54335,
+      "candidate_key": [
+        "O*NET-SOC Code",
+        "Task",
+        "Category",
+        "Original Task ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {
+        "AI/SME": 55,
+        "Incumbent": 173,
+        "Occupational Expert": 110
+      },
+      "fields": [
+        "O*NET-SOC Code",
+        "Title",
+        "Task",
+        "Category",
+        "Original Task ID",
+        "Original Task",
+        "Date",
+        "Domain Source"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 245,
+      "proposed_use": "Signal dat\u00e9 de nouvelle t\u00e2che/r\u00e9vision; pas incidence de cr\u00e9ation d\u2019emploi.",
+      "rating_status": {},
+      "role": "REVISION_SIGNAL",
+      "rows": 338,
+      "scale_counts": {},
+      "sha256": "7b7f304c456617083150cb7b09eb2be885dc11351fce1dbcc33bf0839d6dbfac",
+      "unique_keys": 338,
+      "update_dates": {
+        "05/2025": 55,
+        "06/2007": 1,
+        "06/2008": 6,
+        "07/2011": 1,
+        "07/2012": 4,
+        "07/2013": 2,
+        "07/2014": 15,
+        "07/2015": 7,
+        "07/2016": 14,
+        "07/2017": 10,
+        "08/2018": 9,
+        "08/2019": 18,
+        "08/2020": 15,
+        "08/2021": 16,
+        "08/2022": 5,
+        "08/2023": 13,
+        "08/2024": 42,
+        "08/2025": 45,
+        "08/2026": 60
+      }
+    },
+    "essential_skills": {
+      "architecture": "L01/L02/E01",
+      "blank_fields": {
+        "Not Relevant": 9100
+      },
+      "bytes": 2328135,
+      "candidate_key": [
+        "O*NET-SOC Code",
+        "Element ID",
+        "Scale ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {
+        "Analyst": 18200
+      },
+      "fields": [
+        "O*NET-SOC Code",
+        "Title",
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Data Value",
+        "N",
+        "Standard Error",
+        "Lower CI Bound",
+        "Upper CI Bound",
+        "Recommend Suppress",
+        "Not Relevant",
+        "Date",
+        "Domain Source"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 910,
+      "proposed_use": "Exigences de comp\u00e9tences essentielles; profil et recherche.",
+      "rating_status": {
+        "DESCRIPTIVE_ONLY": 17882,
+        "NOT_RELEVANT": 298,
+        "WITHHELD_LOW_PRECISION": 20
+      },
+      "role": "OCCUPATION_NATIVE_MEASUREMENT",
+      "rows": 18200,
+      "scale_counts": {
+        "IM": 9100,
+        "LV": 9100
+      },
+      "sha256": "68c4d31d8c55077238395dca40cc4e6d32e6a608b5474bb8264b1f98ae415bd7",
+      "unique_keys": 18200,
+      "update_dates": {
+        "06/2010": 320,
+        "07/2011": 60,
+        "07/2012": 120,
+        "07/2013": 200,
+        "07/2014": 400,
+        "07/2015": 600,
+        "07/2016": 840,
+        "07/2017": 880,
+        "08/2018": 920,
+        "08/2019": 1400,
+        "08/2020": 1320,
+        "08/2021": 1740,
+        "08/2022": 1280,
+        "08/2023": 1700,
+        "08/2024": 1780,
+        "08/2025": 1500,
+        "08/2026": 3140
+      }
+    },
+    "essential_skills_to_work_activities": {
+      "architecture": "L01/L02/E01",
+      "blank_fields": {},
+      "bytes": 8466,
+      "candidate_key": [
+        "Essential Skills Element ID",
+        "Work Activities Element ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "Essential Skills Element ID",
+        "Essential Skills Element Name",
+        "Work Activities Element ID",
+        "Work Activities Element Name"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 0,
+      "proposed_use": "Relation s\u00e9mantique native entre dimension humaine et activit\u00e9/contexte. Ne fournit ni poids, ni exigence par t\u00e2che, ni \u00e9quivalence technologique.",
+      "rating_status": {},
+      "role": "NATIVE_SEMANTIC_RELATION",
+      "rows": 110,
+      "scale_counts": {},
+      "sha256": "0b733f28263c6b2975ecb07641ef9f8f03a1d038dcd15746b1a37463e9d12fb1",
+      "unique_keys": 110,
+      "update_dates": {}
+    },
+    "essential_skills_to_work_context": {
+      "architecture": "L01/L02/E01",
+      "blank_fields": {},
+      "bytes": 2891,
+      "candidate_key": [
+        "Essential Skills Element ID",
+        "Work Context Element ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "Essential Skills Element ID",
+        "Essential Skills Element Name",
+        "Work Context Element ID",
+        "Work Context Element Name"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 0,
+      "proposed_use": "Relation s\u00e9mantique native entre dimension humaine et activit\u00e9/contexte. Ne fournit ni poids, ni exigence par t\u00e2che, ni \u00e9quivalence technologique.",
+      "rating_status": {},
+      "role": "NATIVE_SEMANTIC_RELATION",
+      "rows": 39,
+      "scale_counts": {},
+      "sha256": "a6131473197f3ad73512c0cd42b8f79289873356ac21b1864ede0ececa033dc9",
+      "unique_keys": 39,
+      "update_dates": {}
+    },
+    "gwas_to_iwas": {
+      "architecture": "L02/E01",
+      "blank_fields": {},
+      "bytes": 35010,
+      "candidate_key": [
+        "GWA Element ID",
+        "IWA Element ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "GWA Element ID",
+        "GWA Element Name",
+        "IWA Element ID",
+        "IWA Element Name"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 0,
+      "proposed_use": "Hi\u00e9rarchie native et contr\u00f4le de coh\u00e9rence avec la table \u00e0 trois niveaux.",
+      "rating_status": {},
+      "role": "NATIVE_GRAPH_RELATION",
+      "rows": 332,
+      "scale_counts": {},
+      "sha256": "22eb4c388a320f49ce527fb288c5fc3e1ad99dc1afa8083bad419d4ae642a91a",
+      "unique_keys": 332,
+      "update_dates": {}
+    },
+    "gwas_to_iwas_to_dwas": {
+      "architecture": "L02/E01",
+      "blank_fields": {},
+      "bytes": 351780,
+      "candidate_key": [
+        "GWA Element ID",
+        "IWA Element ID",
+        "DWA Element ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "GWA Element ID",
+        "GWA Element Name",
+        "IWA Element ID",
+        "IWA Element Name",
+        "DWA Element ID",
+        "DWA Element Name"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 0,
+      "proposed_use": "Hi\u00e9rarchie GWA/IWA/DWA existante.",
+      "rating_status": {},
+      "role": "NATIVE_GRAPH_RELATION",
+      "rows": 2087,
+      "scale_counts": {},
+      "sha256": "ae4e9f166187bfe8e6328a21470689ed188e7ed831090ace2a21c66cebb31a49",
+      "unique_keys": 2087,
+      "update_dates": {}
+    },
+    "interests_illustrative_activities": {
+      "architecture": "L02",
+      "blank_fields": {},
+      "bytes": 14931,
+      "candidate_key": [
+        "Element ID",
+        "Interest Type",
+        "Activity"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "Element ID",
+        "Element Name",
+        "Interest Type",
+        "Activity"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 0,
+      "proposed_use": "Exemples d\u2019activit\u00e9 illustratifs; pas fr\u00e9quence observ\u00e9e.",
+      "rating_status": {},
+      "role": "REFERENCE",
+      "rows": 188,
+      "scale_counts": {},
+      "sha256": "f2602bb57b1dff64fa91b198685ddf66b6dfdbaa3e83d3c3c606e7a5615ff82c",
+      "unique_keys": 188,
+      "update_dates": {}
+    },
+    "interests_illustrative_occupations": {
+      "architecture": "L02",
+      "blank_fields": {},
+      "bytes": 15034,
+      "candidate_key": [
+        "Element ID",
+        "Interest Type",
+        "O*NET-SOC Code"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "Element ID",
+        "Element Name",
+        "Interest Type",
+        "O*NET-SOC Code",
+        "Title"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 164,
+      "proposed_use": "Exemples de profession illustratifs; pas mobilit\u00e9 mesur\u00e9e.",
+      "rating_status": {},
+      "role": "REFERENCE",
+      "rows": 186,
+      "scale_counts": {},
+      "sha256": "7cd40acf015e603e98f30a599532dbcc56bd2666c0c3b9749ad250719ac454c5",
+      "unique_keys": 186,
+      "update_dates": {}
+    },
+    "job_titles": {
+      "architecture": "L02/E01",
+      "blank_fields": {
+        "Short Title": 49814
+      },
+      "bytes": 4504432,
+      "candidate_key": [
+        "O*NET-SOC Code",
+        "Job Title"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "O*NET-SOC Code",
+        "Title",
+        "Job Title",
+        "Short Title",
+        "Source(s)"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 1016,
+      "proposed_use": "Alias de recherche, non nouvelles professions.",
+      "rating_status": {},
+      "role": "SEARCH_ALIAS",
+      "rows": 54269,
+      "scale_counts": {},
+      "sha256": "75a3b46d6edc5996117c10c9ed488c9a06f7495d02969e9d12873ab14a21540c",
+      "unique_keys": 54269,
+      "update_dates": {}
+    },
+    "job_zone_reference": {
+      "architecture": "L02/L08",
+      "blank_fields": {},
+      "bytes": 3688,
+      "candidate_key": [
+        "Job Zone"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "Job Zone",
+        "Name",
+        "Experience",
+        "Education",
+        "Job Training",
+        "Examples",
+        "SVP Range"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 0,
+      "proposed_use": "D\u00e9finitions des classes de pr\u00e9paration.",
+      "rating_status": {},
+      "role": "REFERENCE",
+      "rows": 4,
+      "scale_counts": {},
+      "sha256": "75e21c0bbe0ec4d70428863b6930fbff0e279537faba1e630d7f2105ba2b6038",
+      "unique_keys": 4,
+      "update_dates": {}
+    },
+    "job_zones": {
+      "architecture": "L02/L08",
+      "blank_fields": {},
+      "bytes": 59908,
+      "candidate_key": [
+        "O*NET-SOC Code"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {
+        "Analyst": 913,
+        "Analyst - Preliminary": 10
+      },
+      "fields": [
+        "O*NET-SOC Code",
+        "Title",
+        "Job Zone",
+        "Date",
+        "Domain Source"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 923,
+      "proposed_use": "Classe de pr\u00e9paration; ne pas convertir en ann\u00e9es sans donn\u00e9e.",
+      "rating_status": {},
+      "role": "PREPARATION_CLASS",
+      "rows": 923,
+      "scale_counts": {},
+      "sha256": "093f01891ac2e602a8cc6c859ecb619b5bc00eb50cd3f3c1134c05b704481944",
+      "unique_keys": 923,
+      "update_dates": {
+        "02/2026": 276,
+        "05/2026": 1,
+        "06/2008": 1,
+        "07/2011": 1,
+        "07/2012": 5,
+        "07/2013": 2,
+        "07/2014": 12,
+        "07/2015": 11,
+        "07/2016": 18,
+        "07/2017": 18,
+        "08/2018": 22,
+        "08/2019": 50,
+        "08/2020": 42,
+        "08/2021": 71,
+        "08/2022": 46,
+        "08/2023": 49,
+        "08/2024": 62,
+        "08/2025": 51,
+        "08/2026": 168,
+        "11/2021": 10,
+        "11/2024": 7
+      }
+    },
+    "knowledge": {
+      "architecture": "L01/L02",
+      "blank_fields": {
+        "Lower CI Bound": 17698,
+        "N": 594,
+        "Not Relevant": 30030,
+        "Recommend Suppress": 16434,
+        "Standard Error": 16962,
+        "Upper CI Bound": 17698
+      },
+      "bytes": 8013560,
+      "candidate_key": [
+        "O*NET-SOC Code",
+        "Element ID",
+        "Scale ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {
+        "Analyst - Transition": 594,
+        "Incumbent": 43098,
+        "Occupational Expert": 16368
+      },
+      "fields": [
+        "O*NET-SOC Code",
+        "Title",
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Data Value",
+        "N",
+        "Standard Error",
+        "Lower CI Bound",
+        "Upper CI Bound",
+        "Recommend Suppress",
+        "Not Relevant",
+        "Date",
+        "Domain Source"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 910,
+      "proposed_use": "Connaissances; niveau m\u00e9tier et contexte de collecte.",
+      "rating_status": {
+        "DESCRIPTIVE_ONLY": 37662,
+        "NOT_RELEVANT": 6082,
+        "REVIEW_REQUIRED_FLAG_ABSENT": 15066,
+        "WITHHELD_LOW_PRECISION": 1250
+      },
+      "role": "OCCUPATION_NATIVE_MEASUREMENT",
+      "rows": 60060,
+      "scale_counts": {
+        "IM": 30030,
+        "LV": 30030
+      },
+      "sha256": "88092e17d16096cdebe292fee4389deb460edda24ae8b4637212c69c71562f55",
+      "unique_keys": 60060,
+      "update_dates": {
+        "06/2006": 132,
+        "06/2007": 198,
+        "06/2008": 396,
+        "06/2009": 66,
+        "07/2011": 198,
+        "07/2012": 396,
+        "07/2013": 594,
+        "07/2014": 1320,
+        "07/2015": 1584,
+        "07/2016": 2640,
+        "07/2017": 2904,
+        "08/2018": 3036,
+        "08/2019": 4620,
+        "08/2020": 4356,
+        "08/2021": 5742,
+        "08/2022": 4158,
+        "08/2023": 5610,
+        "08/2024": 5280,
+        "08/2025": 4950,
+        "08/2026": 11088,
+        "11/2020": 594,
+        "12/2005": 132,
+        "12/2006": 66
+      }
+    },
+    "level_scale_anchors": {
+      "architecture": "L01/L02/L09",
+      "blank_fields": {},
+      "bytes": 45629,
+      "candidate_key": [
+        "Element ID",
+        "Scale ID",
+        "Anchor Value"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Anchor Value",
+        "Anchor Description"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 0,
+      "proposed_use": "Exemples d\u2019ancrage des niveaux; pas calibration de capacit\u00e9 machine.",
+      "rating_status": {},
+      "role": "REFERENCE",
+      "rows": 483,
+      "scale_counts": {
+        "LV": 483
+      },
+      "sha256": "7205657fb54280827d6902b94e06f95ef0b9ed10f1f9f8ed3f02779d4c7a9573",
+      "unique_keys": 483,
+      "update_dates": {}
+    },
+    "occupation_data": {
+      "architecture": "L02/E01",
+      "blank_fields": {},
+      "bytes": 268030,
+      "candidate_key": [
+        "O*NET-SOC Code"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "O*NET-SOC Code",
+        "Title",
+        "Description"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 1016,
+      "proposed_use": "Identit\u00e9s et p\u00e9rim\u00e8tre des professions US; socle existant.",
+      "rating_status": {},
+      "role": "NATIVE_IDENTITY",
+      "rows": 1016,
+      "scale_counts": {},
+      "sha256": "a09eae1d6609686e44e05b7290993a1c8b523d8ca224bc0eedc194c855c3ee02",
+      "unique_keys": 1016,
+      "update_dates": {}
+    },
+    "occupation_level_metadata": {
+      "architecture": "L09",
+      "blank_fields": {
+        "N": 3766,
+        "Percent": 902,
+        "Response": 4668
+      },
+      "bytes": 3780340,
+      "candidate_key": [
+        "O*NET-SOC Code",
+        "Item",
+        "Response",
+        "Date"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "O*NET-SOC Code",
+        "Title",
+        "Item",
+        "Response",
+        "N",
+        "Percent",
+        "Date"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 902,
+      "proposed_use": "M\u00e9tadonn\u00e9es de collecte, taux et secteurs \u00e9chantillonn\u00e9s; pas distribution des emplois par secteur.",
+      "rating_status": {},
+      "role": "COLLECTION_METADATA",
+      "rows": 32280,
+      "scale_counts": {},
+      "sha256": "91b939ab752663ab727c35ba1aef23923eae0dd54102d50fce215f163e606a60",
+      "unique_keys": 32280,
+      "update_dates": {
+        "06/2006": 12,
+        "06/2007": 24,
+        "06/2008": 120,
+        "06/2009": 12,
+        "07/2011": 45,
+        "07/2012": 225,
+        "07/2013": 225,
+        "07/2014": 585,
+        "07/2015": 810,
+        "07/2016": 1521,
+        "07/2017": 1746,
+        "08/2018": 1806,
+        "08/2019": 3084,
+        "08/2020": 2574,
+        "08/2021": 2793,
+        "08/2022": 2163,
+        "08/2023": 2934,
+        "08/2024": 2313,
+        "08/2025": 1941,
+        "08/2026": 7347
+      }
+    },
+    "related_occupations": {
+      "architecture": "L02/L08/E01",
+      "blank_fields": {},
+      "bytes": 2051148,
+      "candidate_key": [
+        "O*NET-SOC Code",
+        "Related O*NET-SOC Code"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "O*NET-SOC Code",
+        "Title",
+        "Related O*NET-SOC Code",
+        "Related Title",
+        "Relatedness Tier",
+        "Index"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 923,
+      "proposed_use": "Relation native orient\u00e9e et rang; hypoth\u00e8ses de mobilit\u00e9, pas probabilit\u00e9 de transition.",
+      "rating_status": {},
+      "role": "NATIVE_GRAPH_RELATION",
+      "rows": 18460,
+      "scale_counts": {},
+      "sha256": "fc2a719a21dbd3805ddfb6d510c013c9e0c366b46273701b88c683a50ef3fe6b",
+      "unique_keys": 18460,
+      "update_dates": {}
+    },
+    "sample_of_reported_titles": {
+      "architecture": "L02/E01",
+      "blank_fields": {},
+      "bytes": 601127,
+      "candidate_key": [
+        "O*NET-SOC Code",
+        "Reported Job Title"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "O*NET-SOC Code",
+        "Title",
+        "Reported Job Title",
+        "Shown in My Next Move"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 915,
+      "proposed_use": "Alias d\u00e9clar\u00e9s; pas poids de pr\u00e9valence.",
+      "rating_status": {},
+      "role": "SEARCH_ALIAS",
+      "rows": 8189,
+      "scale_counts": {},
+      "sha256": "5d76040b7b0602ea217660648f8363e7980edd1870f96574a2eeaa6a822d2666",
+      "unique_keys": 8189,
+      "update_dates": {}
+    },
+    "scales_reference": {
+      "architecture": "L09",
+      "blank_fields": {},
+      "bytes": 1006,
+      "candidate_key": [
+        "Scale ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "Scale ID",
+        "Scale Name",
+        "Minimum",
+        "Maximum"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 0,
+      "proposed_use": "Bornes/unit\u00e9s natives, garder toutes les \u00e9chelles distinctes.",
+      "rating_status": {},
+      "role": "REFERENCE",
+      "rows": 33,
+      "scale_counts": {
+        "AO": 1,
+        "CF": 1,
+        "CN": 1,
+        "CT": 1,
+        "CTP": 1,
+        "CX": 1,
+        "CXP": 1,
+        "DR": 1,
+        "DS": 1,
+        "EX": 1,
+        "FM": 1,
+        "FT": 1,
+        "HW": 1,
+        "IH": 1,
+        "IJ": 1,
+        "IM": 1,
+        "IP": 1,
+        "LC": 1,
+        "LV": 1,
+        "OI": 1,
+        "OJ": 1,
+        "PT": 1,
+        "PX": 1,
+        "RE": 1,
+        "RL": 1,
+        "RQ": 1,
+        "RT": 1,
+        "RW": 1,
+        "SR": 1,
+        "TI": 1,
+        "VH": 1,
+        "WI": 1,
+        "WS": 1
+      },
+      "sha256": "bcba23858ce21ecaacbde303a8993e35d46724b4afb8c9ec2b10e04f42adcfc9",
+      "unique_keys": 33,
+      "update_dates": {}
+    },
+    "software_skills": {
+      "architecture": "L01/L02/L03",
+      "blank_fields": {},
+      "bytes": 3557545,
+      "candidate_key": [
+        "O*NET-SOC Code",
+        "Workplace Example",
+        "Element ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "O*NET-SOC Code",
+        "Title",
+        "Workplace Example",
+        "Element ID",
+        "Element Name",
+        "Hot Technology",
+        "In Demand"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 923,
+      "proposed_use": "Exemples logiciels et cat\u00e9gories natives; Hot/In Demand non mesures de p\u00e9n\u00e9tration.",
+      "rating_status": {},
+      "role": "TOOL_RELATION",
+      "rows": 31821,
+      "scale_counts": {},
+      "sha256": "6aabb96b464288db849580e6510530efff3f80e25dde2bb23f1fc36bb526b016",
+      "unique_keys": 31821,
+      "update_dates": {}
+    },
+    "specific_interest_areas": {
+      "architecture": "L02/L08",
+      "blank_fields": {},
+      "bytes": 8712834,
+      "candidate_key": [
+        "O*NET-SOC Code",
+        "Element ID",
+        "Scale ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {
+        "AI/Expert": 73062
+      },
+      "fields": [
+        "O*NET-SOC Code",
+        "Title",
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Data Value",
+        "Date",
+        "Domain Source"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 891,
+      "proposed_use": "Int\u00e9r\u00eats d\u00e9taill\u00e9s; distinction score OI et rang DS; ne pas traiter le rang comme intervalle.",
+      "rating_status": {
+        "SOURCE_RATING_NO_PRECISION_FLAG": 73062
+      },
+      "role": "OCCUPATION_NATIVE_MEASUREMENT",
+      "rows": 73062,
+      "scale_counts": {
+        "DS": 36531,
+        "OI": 36531
+      },
+      "sha256": "3c59c823f228d4ee5e066560a4fc39676c5cfd956355ad9d19bf8f552f87f0eb",
+      "unique_keys": 73062,
+      "update_dates": {
+        "05/2026": 73062
+      }
+    },
+    "specific_interest_areas_to_career_interest_types": {
+      "architecture": "L02/E01",
+      "blank_fields": {},
+      "bytes": 2489,
+      "candidate_key": [
+        "Specific Interest Areas Element ID",
+        "Career Interest Types Element ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "Specific Interest Areas Element ID",
+        "Specific Interest Areas Element Name",
+        "Career Interest Types Element ID",
+        "Career Interest Types Element Name"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 0,
+      "proposed_use": "Relation native entre int\u00e9r\u00eats sp\u00e9cifiques et types; pas causalit\u00e9.",
+      "rating_status": {},
+      "role": "NATIVE_GRAPH_RELATION",
+      "rows": 53,
+      "scale_counts": {},
+      "sha256": "a8353fb7aa28042b04be9d75e8456c8a101fb87900107e94d71e67991fa73b79",
+      "unique_keys": 53,
+      "update_dates": {}
+    },
+    "survey_booklet_locations": {
+      "architecture": "L09",
+      "blank_fields": {},
+      "bytes": 13365,
+      "candidate_key": [
+        "Element ID",
+        "Scale ID",
+        "Survey Item Number"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "Element ID",
+        "Element Name",
+        "Survey Item Number",
+        "Scale ID",
+        "Scale Name"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 0,
+      "proposed_use": "Locateur questionnaire, v\u00e9rifier historique; ne pas interpr\u00e9ter comme r\u00e9ponse.",
+      "rating_status": {},
+      "role": "REFERENCE",
+      "rows": 211,
+      "scale_counts": {
+        "AO": 1,
+        "CF": 30,
+        "CN": 1,
+        "FM": 2,
+        "HW": 1,
+        "IJ": 6,
+        "IM": 76,
+        "IP": 1,
+        "LC": 1,
+        "LV": 74,
+        "OJ": 1,
+        "PT": 1,
+        "PX": 1,
+        "RE": 2,
+        "RL": 1,
+        "RW": 1,
+        "SR": 1,
+        "TI": 9,
+        "WS": 1
+      },
+      "sha256": "13e36d83dcab3cc8a43ede45dbb583bfaad5e3f2630896a1798ae9ad4b3fe61a",
+      "unique_keys": 211,
+      "update_dates": {}
+    },
+    "task_categories": {
+      "architecture": "L02/L09",
+      "blank_fields": {},
+      "bytes": 446,
+      "candidate_key": [
+        "Scale ID",
+        "Category"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "Scale ID",
+        "Scale Name",
+        "Category",
+        "Category Description"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 0,
+      "proposed_use": "D\u00e9finitions de fr\u00e9quence FT; % r\u00e9pondants, pas dur\u00e9e.",
+      "rating_status": {},
+      "role": "REFERENCE",
+      "rows": 7,
+      "scale_counts": {
+        "FT": 7
+      },
+      "sha256": "675ee2007335624ab2df2b292669a690486d942415216fa24a8f523f7ab12bf9",
+      "unique_keys": 7,
+      "update_dates": {}
+    },
+    "task_ratings": {
+      "architecture": "L02/L03",
+      "blank_fields": {
+        "Category": 36840,
+        "Lower CI Bound": 60587,
+        "N": 1521,
+        "Recommend Suppress": 46971,
+        "Standard Error": 47907,
+        "Upper CI Bound": 60587
+      },
+      "bytes": 39006755,
+      "candidate_key": [
+        "O*NET-SOC Code",
+        "Task ID",
+        "Scale ID",
+        "Category"
+      ],
+      "distribution_diagnostics": {
+        "NOT_ALL_VISIBLE": 6053,
+        "SUM_WITHIN_0_1_PP": 18420
+      },
+      "domain_sources": {
+        "Analyst - Transition": 1521,
+        "Incumbent": 117873,
+        "Occupational Expert": 46386
+      },
+      "fields": [
+        "O*NET-SOC Code",
+        "Title",
+        "Task ID",
+        "Task",
+        "Scale ID",
+        "Scale Name",
+        "Category",
+        "Data Value",
+        "N",
+        "Standard Error",
+        "Lower CI Bound",
+        "Upper CI Bound",
+        "Recommend Suppress",
+        "Date",
+        "Domain Source"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 911,
+      "proposed_use": "Fr\u00e9quence, importance, pertinence; r\u00e9utiliser pipeline/task_ratings.py; aucune dur\u00e9e imput\u00e9e.",
+      "rating_status": {
+        "DESCRIPTIVE_ONLY": 116906,
+        "REVIEW_REQUIRED_FLAG_ABSENT": 46971,
+        "WITHHELD_LOW_PRECISION": 1903
+      },
+      "role": "TASK_NATIVE_MEASUREMENT",
+      "rows": 165780,
+      "scale_counts": {
+        "FT": 128940,
+        "IM": 18420,
+        "RT": 18420
+      },
+      "sha256": "52ee4ad320f1ca3c3865795aefc7393d422a9bfbfea3a5b5d9eaf2928c10eafe",
+      "unique_keys": 165780,
+      "update_dates": {
+        "06/2006": 198,
+        "06/2007": 90,
+        "06/2008": 432,
+        "06/2009": 234,
+        "07/2011": 153,
+        "07/2012": 747,
+        "07/2013": 864,
+        "07/2014": 2412,
+        "07/2015": 3060,
+        "07/2016": 5616,
+        "07/2017": 7335,
+        "08/2018": 8145,
+        "08/2019": 13599,
+        "08/2020": 11952,
+        "08/2021": 15759,
+        "08/2022": 12006,
+        "08/2023": 14481,
+        "08/2024": 14958,
+        "08/2025": 14013,
+        "08/2026": 38205,
+        "11/2020": 1521
+      }
+    },
+    "task_statements": {
+      "architecture": "L02/E01",
+      "blank_fields": {
+        "Incumbents Responding": 587,
+        "Task Type": 418
+      },
+      "bytes": 3461375,
+      "candidate_key": [
+        "O*NET-SOC Code",
+        "Task ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {
+        "Analyst": 418,
+        "Analyst - Transition": 169,
+        "Incumbent": 13097,
+        "Occupational Expert": 5154
+      },
+      "fields": [
+        "O*NET-SOC Code",
+        "Title",
+        "Task ID",
+        "Task",
+        "Task Type",
+        "Incumbents Responding",
+        "Date",
+        "Domain Source"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 923,
+      "proposed_use": "T\u00e2ches natives; actions propos\u00e9es s\u00e9par\u00e9ment.",
+      "rating_status": {},
+      "role": "NATIVE_IDENTITY",
+      "rows": 18838,
+      "scale_counts": {},
+      "sha256": "4568e14d8db6f05551ad37e056e909b13ebae4a26bcb5ff915bb5f281d582c57",
+      "unique_keys": 18838,
+      "update_dates": {
+        "06/2006": 52,
+        "06/2007": 10,
+        "06/2008": 48,
+        "06/2009": 26,
+        "07/2011": 20,
+        "07/2012": 83,
+        "07/2013": 102,
+        "07/2014": 268,
+        "07/2015": 340,
+        "07/2016": 624,
+        "07/2017": 815,
+        "08/2018": 905,
+        "08/2019": 1511,
+        "08/2020": 1328,
+        "08/2021": 1751,
+        "08/2022": 1336,
+        "08/2023": 1609,
+        "08/2024": 1662,
+        "08/2025": 1557,
+        "08/2026": 4245,
+        "11/2020": 521,
+        "12/2025": 25
+      }
+    },
+    "tasks_to_dwas": {
+      "architecture": "L02/E01",
+      "blank_fields": {},
+      "bytes": 5602660,
+      "candidate_key": [
+        "O*NET-SOC Code",
+        "Task ID",
+        "DWA Element ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {
+        "Analyst": 24087
+      },
+      "fields": [
+        "O*NET-SOC Code",
+        "Title",
+        "Task ID",
+        "Task",
+        "DWA Element ID",
+        "DWA Element Name",
+        "Date",
+        "Domain Source"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 923,
+      "proposed_use": "Relations document\u00e9es t\u00e2che-activit\u00e9; ne pas inf\u00e9rer une dur\u00e9e.",
+      "rating_status": {},
+      "role": "NATIVE_GRAPH_RELATION",
+      "rows": 24087,
+      "scale_counts": {},
+      "sha256": "15624d31acb85627736a87dc7c485edffe30361262571c8242fad4ae9e7678a6",
+      "unique_keys": 24087,
+      "update_dates": {
+        "03/2014": 18075,
+        "07/2014": 177,
+        "07/2015": 157,
+        "07/2016": 88,
+        "07/2017": 72,
+        "08/2018": 71,
+        "08/2019": 169,
+        "08/2020": 219,
+        "08/2021": 483,
+        "08/2022": 18,
+        "08/2023": 165,
+        "08/2024": 109,
+        "08/2025": 642,
+        "08/2026": 352,
+        "11/2020": 3290
+      }
+    },
+    "training_and_experience": {
+      "architecture": "L02/L05/L08",
+      "blank_fields": {
+        "Category": 683,
+        "Lower CI Bound": 13210,
+        "Recommend Suppress": 7433,
+        "Standard Error": 7433,
+        "Upper CI Bound": 13210
+      },
+      "bytes": 4505025,
+      "candidate_key": [
+        "O*NET-SOC Code",
+        "Element ID",
+        "Scale ID",
+        "Category"
+      ],
+      "distribution_diagnostics": {
+        "NOT_ALL_VISIBLE": 1248,
+        "SUM_WITHIN_0_1_PP": 2703
+      },
+      "domain_sources": {
+        "Incumbent": 19379,
+        "Occupational Expert": 7433
+      },
+      "fields": [
+        "O*NET-SOC Code",
+        "Title",
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Category",
+        "Data Value",
+        "N",
+        "Standard Error",
+        "Lower CI Bound",
+        "Upper CI Bound",
+        "Recommend Suppress",
+        "Date",
+        "Domain Source"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 901,
+      "proposed_use": "Exigences de formation/exp\u00e9rience; sc\u00e9narios de transition, co\u00fbts \u00e0 mesurer.",
+      "rating_status": {
+        "DESCRIPTIVE_ONLY": 18280,
+        "REVIEW_REQUIRED_FLAG_ABSENT": 7433,
+        "WITHHELD_LOW_PRECISION": 1099
+      },
+      "role": "OCCUPATION_NATIVE_MEASUREMENT",
+      "rows": 26812,
+      "scale_counts": {
+        "IM": 683,
+        "OJ": 8109,
+        "PT": 8109,
+        "RW": 9911
+      },
+      "sha256": "2d2689f6b53e7570ef0aa5f7b8ea5511b9f0ea6adddf8ce3681d7dd52b941138",
+      "unique_keys": 26812,
+      "update_dates": {
+        "06/2006": 58,
+        "06/2007": 87,
+        "06/2008": 174,
+        "06/2009": 29,
+        "07/2011": 87,
+        "07/2012": 174,
+        "07/2013": 261,
+        "07/2014": 580,
+        "07/2015": 696,
+        "07/2016": 1160,
+        "07/2017": 1280,
+        "08/2018": 1358,
+        "08/2019": 2084,
+        "08/2020": 1977,
+        "08/2021": 2607,
+        "08/2022": 1878,
+        "08/2023": 2547,
+        "08/2024": 2399,
+        "08/2025": 2250,
+        "08/2026": 5039,
+        "12/2005": 58,
+        "12/2006": 29
+      }
+    },
+    "training_and_experience_categories": {
+      "architecture": "L02/L09",
+      "blank_fields": {},
+      "bytes": 3431,
+      "candidate_key": [
+        "Element ID",
+        "Scale ID",
+        "Category"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Category",
+        "Category Description"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 0,
+      "proposed_use": "D\u00e9finitions de dur\u00e9e de formation/exp\u00e9rience.",
+      "rating_status": {},
+      "role": "REFERENCE",
+      "rows": 29,
+      "scale_counts": {
+        "OJ": 9,
+        "PT": 9,
+        "RW": 11
+      },
+      "sha256": "fcb51e8552199ae2b6b70eb6f1c14f2323c3d90338ea962eea042694569f59ef",
+      "unique_keys": 29,
+      "update_dates": {}
+    },
+    "transferable_skills": {
+      "architecture": "L01/L02/L08",
+      "blank_fields": {
+        "Not Relevant": 22750
+      },
+      "bytes": 6081245,
+      "candidate_key": [
+        "O*NET-SOC Code",
+        "Element ID",
+        "Scale ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {
+        "Analyst": 45500
+      },
+      "fields": [
+        "O*NET-SOC Code",
+        "Title",
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Data Value",
+        "N",
+        "Standard Error",
+        "Lower CI Bound",
+        "Upper CI Bound",
+        "Recommend Suppress",
+        "Not Relevant",
+        "Date",
+        "Domain Source"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 910,
+      "proposed_use": "Comp\u00e9tences transf\u00e9rables; mobilit\u00e9 et reconversion conditionnelles.",
+      "rating_status": {
+        "DESCRIPTIVE_ONLY": 42157,
+        "NOT_RELEVANT": 3217,
+        "WITHHELD_LOW_PRECISION": 126
+      },
+      "role": "OCCUPATION_NATIVE_MEASUREMENT",
+      "rows": 45500,
+      "scale_counts": {
+        "IM": 22750,
+        "LV": 22750
+      },
+      "sha256": "f17d0419e818a3bf2f55076510c76c4aef01cc8f5aee2670d2f44f6f44ac60f7",
+      "unique_keys": 45500,
+      "update_dates": {
+        "06/2010": 800,
+        "07/2011": 150,
+        "07/2012": 300,
+        "07/2013": 500,
+        "07/2014": 1000,
+        "07/2015": 1500,
+        "07/2016": 2100,
+        "07/2017": 2200,
+        "08/2018": 2300,
+        "08/2019": 3500,
+        "08/2020": 3300,
+        "08/2021": 4350,
+        "08/2022": 3200,
+        "08/2023": 4250,
+        "08/2024": 4450,
+        "08/2025": 3750,
+        "08/2026": 7850
+      }
+    },
+    "transferable_skills_to_work_activities": {
+      "architecture": "L01/L02/E01",
+      "blank_fields": {},
+      "bytes": 10025,
+      "candidate_key": [
+        "Transferable Skills Element ID",
+        "Work Activities Element ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "Transferable Skills Element ID",
+        "Transferable Skills Element Name",
+        "Work Activities Element ID",
+        "Work Activities Element Name"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 0,
+      "proposed_use": "Relation s\u00e9mantique native entre dimension humaine et activit\u00e9/contexte. Ne fournit ni poids, ni exigence par t\u00e2che, ni \u00e9quivalence technologique.",
+      "rating_status": {},
+      "role": "NATIVE_SEMANTIC_RELATION",
+      "rows": 122,
+      "scale_counts": {},
+      "sha256": "936228f125d4611116bd1f06954e1958538578fdcf000df7468796652c5d03d8",
+      "unique_keys": 122,
+      "update_dates": {}
+    },
+    "transferable_skills_to_work_context": {
+      "architecture": "L01/L02/E01",
+      "blank_fields": {},
+      "bytes": 4737,
+      "candidate_key": [
+        "Transferable Skills Element ID",
+        "Work Context Element ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "Transferable Skills Element ID",
+        "Transferable Skills Element Name",
+        "Work Context Element ID",
+        "Work Context Element Name"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 0,
+      "proposed_use": "Relation s\u00e9mantique native entre dimension humaine et activit\u00e9/contexte. Ne fournit ni poids, ni exigence par t\u00e2che, ni \u00e9quivalence technologique.",
+      "rating_status": {},
+      "role": "NATIVE_SEMANTIC_RELATION",
+      "rows": 57,
+      "scale_counts": {},
+      "sha256": "e1741b50d4439026e1e5038e93d0f3dfefc1972777bb212edcecda7bb3dca6a9",
+      "unique_keys": 57,
+      "update_dates": {}
+    },
+    "work_activities": {
+      "architecture": "L02/L03",
+      "blank_fields": {
+        "Lower CI Bound": 21098,
+        "N": 738,
+        "Not Relevant": 37351,
+        "Recommend Suppress": 20418,
+        "Standard Error": 21074,
+        "Upper CI Bound": 21098
+      },
+      "bytes": 11829015,
+      "candidate_key": [
+        "O*NET-SOC Code",
+        "Element ID",
+        "Scale ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {
+        "Analyst - Transition": 738,
+        "Incumbent": 53628,
+        "Occupational Expert": 20336
+      },
+      "fields": [
+        "O*NET-SOC Code",
+        "Title",
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Data Value",
+        "N",
+        "Standard Error",
+        "Lower CI Bound",
+        "Upper CI Bound",
+        "Recommend Suppress",
+        "Not Relevant",
+        "Date",
+        "Domain Source"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 911,
+      "proposed_use": "Importance/niveau des activit\u00e9s g\u00e9n\u00e9rales; ne pas dupliquer les DWA.",
+      "rating_status": {
+        "DESCRIPTIVE_ONLY": 53050,
+        "NOT_RELEVANT": 1129,
+        "REVIEW_REQUIRED_FLAG_ABSENT": 20024,
+        "WITHHELD_LOW_PRECISION": 499
+      },
+      "role": "OCCUPATION_NATIVE_MEASUREMENT",
+      "rows": 74702,
+      "scale_counts": {
+        "IM": 37351,
+        "LV": 37351
+      },
+      "sha256": "6c266205b2926c0c854a7a577aae29fe492c71bb0df7e197adca830b58fe4ea1",
+      "unique_keys": 74702,
+      "update_dates": {
+        "06/2006": 82,
+        "06/2007": 164,
+        "06/2008": 492,
+        "06/2009": 82,
+        "07/2011": 246,
+        "07/2012": 492,
+        "07/2013": 738,
+        "07/2014": 1476,
+        "07/2015": 2050,
+        "07/2016": 3198,
+        "07/2017": 3444,
+        "08/2018": 3772,
+        "08/2019": 5740,
+        "08/2020": 5412,
+        "08/2021": 7134,
+        "08/2022": 5248,
+        "08/2023": 6970,
+        "08/2024": 6560,
+        "08/2025": 5904,
+        "08/2026": 14514,
+        "11/2020": 738,
+        "12/2004": 82,
+        "12/2005": 164
+      }
+    },
+    "work_context": {
+      "architecture": "L02/L03/L04",
+      "blank_fields": {
+        "Category": 51927,
+        "Lower CI Bound": 127478,
+        "N": 513,
+        "Not Relevant": 305389,
+        "Recommend Suppress": 83881,
+        "Standard Error": 84337,
+        "Upper CI Bound": 127478
+      },
+      "bytes": 52928020,
+      "candidate_key": [
+        "O*NET-SOC Code",
+        "Element ID",
+        "Scale ID",
+        "Category"
+      ],
+      "distribution_diagnostics": {
+        "NOT_ALL_VISIBLE": 20880,
+        "SUM_WITHIN_0_1_PP": 51414
+      },
+      "domain_sources": {
+        "Analyst - Transition": 513,
+        "Incumbent": 221052,
+        "Occupational Expert": 83824
+      },
+      "fields": [
+        "O*NET-SOC Code",
+        "Title",
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Category",
+        "Data Value",
+        "N",
+        "Standard Error",
+        "Lower CI Bound",
+        "Upper CI Bound",
+        "Recommend Suppress",
+        "Not Relevant",
+        "Date",
+        "Domain Source"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 911,
+      "proposed_use": "Conditions physiques/sociales/organisationnelles; distributions par question; pas de temps de geste.",
+      "rating_status": {
+        "DESCRIPTIVE_ONLY": 210017,
+        "REVIEW_REQUIRED_FLAG_ABSENT": 83881,
+        "WITHHELD_LOW_PRECISION": 11491
+      },
+      "role": "OCCUPATION_NATIVE_MEASUREMENT",
+      "rows": 305389,
+      "scale_counts": {
+        "CT": 1822,
+        "CTP": 5412,
+        "CX": 50105,
+        "CXP": 248050
+      },
+      "sha256": "599f6bff23cbc3e7d8915e25c0167324b1e00c4117bcbcd9a0c754fe47cb4fd7",
+      "unique_keys": 305389,
+      "update_dates": {
+        "06/2006": 338,
+        "06/2007": 1014,
+        "06/2008": 2028,
+        "06/2009": 338,
+        "07/2011": 676,
+        "07/2012": 2028,
+        "07/2013": 3042,
+        "07/2014": 6084,
+        "07/2015": 8450,
+        "07/2016": 13182,
+        "07/2017": 13858,
+        "08/2018": 15548,
+        "08/2019": 23660,
+        "08/2020": 22308,
+        "08/2021": 29406,
+        "08/2022": 21632,
+        "08/2023": 28730,
+        "08/2024": 27040,
+        "08/2025": 25012,
+        "08/2026": 59826,
+        "11/2020": 513,
+        "12/2005": 676
+      }
+    },
+    "work_context_categories": {
+      "architecture": "L02/L09",
+      "blank_fields": {},
+      "bytes": 30453,
+      "candidate_key": [
+        "Element ID",
+        "Scale ID",
+        "Category"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Category",
+        "Category Description"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 0,
+      "proposed_use": "D\u00e9finitions des cat\u00e9gories de contexte.",
+      "rating_status": {},
+      "role": "REFERENCE",
+      "rows": 281,
+      "scale_counts": {
+        "CTP": 6,
+        "CXP": 275
+      },
+      "sha256": "1a6ca4b051a94aad61b931c06bc62d16a5527cd4009a94b9effa3d470399ca4a",
+      "unique_keys": 281,
+      "update_dates": {}
+    },
+    "work_styles": {
+      "architecture": "L02/L04",
+      "blank_fields": {},
+      "bytes": 4329846,
+      "candidate_key": [
+        "O*NET-SOC Code",
+        "Element ID",
+        "Scale ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {
+        "AI/Expert": 37422
+      },
+      "fields": [
+        "O*NET-SOC Code",
+        "Title",
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Data Value",
+        "Date",
+        "Domain Source"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 891,
+      "proposed_use": "Impact et rang de distinctivit\u00e9; AI/Expert, pas enqu\u00eate ind\u00e9pendante de personnalit\u00e9.",
+      "rating_status": {
+        "SOURCE_RATING_NO_PRECISION_FLAG": 37422
+      },
+      "role": "OCCUPATION_NATIVE_MEASUREMENT",
+      "rows": 37422,
+      "scale_counts": {
+        "DR": 18711,
+        "WI": 18711
+      },
+      "sha256": "a3e5331df515dbc9ede284667e72189a4f24c8a8af80f61bae908596ea48c926",
+      "unique_keys": 37422,
+      "update_dates": {
+        "12/2025": 37422
+      }
+    },
+    "work_styles_to_work_activities": {
+      "architecture": "L01/L02/E01",
+      "blank_fields": {},
+      "bytes": 22966,
+      "candidate_key": [
+        "Work Styles Element ID",
+        "Work Activities Element ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "Work Styles Element ID",
+        "Work Styles Element Name",
+        "Work Activities Element ID",
+        "Work Activities Element Name"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 0,
+      "proposed_use": "Relation s\u00e9mantique native entre dimension humaine et activit\u00e9/contexte. Ne fournit ni poids, ni exigence par t\u00e2che, ni \u00e9quivalence technologique.",
+      "rating_status": {},
+      "role": "NATIVE_SEMANTIC_RELATION",
+      "rows": 303,
+      "scale_counts": {},
+      "sha256": "dc15468de34052d8c38b49f8af7dfafd09a1a95196757223da2d3db130205f8c",
+      "unique_keys": 303,
+      "update_dates": {}
+    },
+    "work_styles_to_work_context": {
+      "architecture": "L01/L02/E01",
+      "blank_fields": {},
+      "bytes": 19770,
+      "candidate_key": [
+        "Work Styles Element ID",
+        "Work Context Element ID"
+      ],
+      "distribution_diagnostics": {},
+      "domain_sources": {},
+      "fields": [
+        "Work Styles Element ID",
+        "Work Styles Element Name",
+        "Work Context Element ID",
+        "Work Context Element Name"
+      ],
+      "issues": {},
+      "next_action": "Qualify source-specific semantics and integrate via existing contract where material; independent review and compatibility tests before admission.",
+      "occupation_count": 0,
+      "proposed_use": "Relation s\u00e9mantique native entre dimension humaine et activit\u00e9/contexte. Ne fournit ni poids, ni exigence par t\u00e2che, ni \u00e9quivalence technologique.",
+      "rating_status": {},
+      "role": "NATIVE_SEMANTIC_RELATION",
+      "rows": 266,
+      "scale_counts": {},
+      "sha256": "775978c5d3289910af944a6489e089172c3fb0913baf3ad07a16a5c6138d143c",
+      "unique_keys": 266,
+      "update_dates": {}
+    }
+  },
+  "target_calibration": false,
+  "version": "31.0"
+}

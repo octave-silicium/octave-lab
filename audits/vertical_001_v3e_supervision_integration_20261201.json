@@ -1,0 +1,221 @@
+{
+  "id": "V3E-SUPERVISION-INTEGRATION-20261201",
+  "publication": "BLOCK_PUBLICATION",
+  "baseline_commit": "6b8deb6b1f95dc9b9da26e25cec49e82c5f5b78e",
+  "previous_ci": {
+    "postlab": 46759830354,
+    "catalog": 46759830393,
+    "conclusion": "success"
+  },
+  "prior_html_sha256": "1dd84973823ae203e8fa7f0cc4eab49cb7cd343fdae34bd4a0ef5836f8d1dfab",
+  "prior_audit_sha256": "d6c8852a84d5d520e4b0310c41092fbb5dfb79900af6195c2086fa9231616716",
+  "html_sha256": "c0ed20a4bd49bf85cd38141fdccdaf7052a1ce02a97ccb390f8f45f610eda926",
+  "html_bytes": 578871,
+  "projection_sha256": "544d8efbb77dc9d046f5c0310fc6bc1ef7d9a78441757db9c4db1ddc71edffbf",
+  "audit": {
+    "processes": 9,
+    "target_empirical_inputs_filled": 0,
+    "impact_estimates": 0,
+    "unknown_target_inputs": 140
+  },
+  "sources": {
+    "oversight": "https://hdsr.mitpress.mit.edu/pub/nrcn4h7d/release/2",
+    "openai": "https://developers.openai.com/api/docs/guides/prompt-caching",
+    "anthropic": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+    "contracting": "https://ssrn.com/abstract=5962739"
+  },
+  "source_scope": {
+    "oversight": "Publisher full-text sections 4–7 consulted; raw data and code not recovered; no raw replication or transfer. Wizard-of-Oz annotation, 2784 crowdworkers, 1230 prior survey completers; 7 post-treatment screens. Section 5.1.1 descriptive 68 vs 66% accuracy, adjusted regression no difference; no meaningful bonus effect. Figure 5 and text rounded error-type results. Not baseline unassisted.",
+    "api": "Native documentation examples, not real requests or invoices. No raw HTML original archived. Explicit tariff example and prior documentary Anthropic rates.",
+    "contracting": "SSRN abstract only, full paper blocked; version metadata differs across accessible summaries; request Apr 6 2026 revision from owner. No proposition replay or calibrated incentive effect."
+  },
+  "example_basis": "DOCUMENTARY_COUNTER_EXAMPLES_AND_SYNTHETIC_COHORT",
+  "results": {
+    "documentary_detection": [
+      [
+        "Transcription",
+        82
+      ],
+      [
+        "Mauvaise cellule",
+        77
+      ],
+      [
+        "Compréhension conceptuelle",
+        31
+      ]
+    ],
+    "openai_input_only_usd": "303/20000",
+    "anthropic_tokens_only_usd": "2519/250000",
+    "review": {
+      "review_matrix": {
+        "caught_error": 1,
+        "missed_error": 1,
+        "false_alarm": 1,
+        "correct_clear": 1,
+        "unknown": 0
+      },
+      "known_review_pairs": 4,
+      "error_detection_rate_known_pairs": "1/2",
+      "false_alarm_rate_known_pairs": "1/2",
+      "released": 4,
+      "correct_released": 3,
+      "incorrect_released": 1,
+      "unverified_released": 0,
+      "not_released": 0,
+      "release_unknown": 0,
+      "delivered_quality": "3/4",
+      "allocated_cost_per_correct_release_eur": "5",
+      "scope": "DECLARED_COHORT_WITH_SEPARATE_TRUTH_NOT_AUTHENTICATED",
+      "publication": "BLOCK_PUBLICATION"
+    },
+    "integration": {
+      "firm_inputs": {
+        "investment_cents": 1200000,
+        "transition_cents": 300000,
+        "fixed_cash_costs": [
+          [
+            "integration_recurring",
+            20000
+          ]
+        ],
+        "years": 3,
+        "periods_per_year": 12,
+        "residual_cents": 0
+      },
+      "allocation": {
+        "scope": "synthetic integration scenario",
+        "years": 3,
+        "annual_attempt_volume": "1200",
+        "firm_parameters_eur": {
+          "investment_eur": "12000",
+          "transition_eur": "3000",
+          "recurring_fixed_cash_annual_eur": "2400"
+        },
+        "initial_cash_outlay_eur": "15000",
+        "annual_capital_allocation_eur": "4000",
+        "annual_recurring_plus_capital_allocation_eur": "6400",
+        "recurring_allocated_cost_per_attempt_eur": "16/3",
+        "undiscounted_lifecycle_cash_eur": "22200",
+        "missing_classes": [],
+        "basis": "DECLARED_COST_ALLOCATION_NOT_ACCOUNTING_CERTIFICATION",
+        "publication": "BLOCK_PUBLICATION"
+      },
+      "status": "PREPARED_NOT_APPLIED_REPLACE_EXISTING_CATEGORIES",
+      "publication": "BLOCK_PUBLICATION"
+    }
+  },
+  "tests": {
+    "local_new_contract_passed": 18,
+    "local_new_render_passed": 5,
+    "historical_cost_passed": 14,
+    "historical_raw_tests_skipped": 4,
+    "historical_renderer_not_rerun": 3,
+    "browser": [
+      {
+        "width": 1440,
+        "theme": "light",
+        "chapter_count": 13,
+        "chapter_visible": true,
+        "quality_metric": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      },
+      {
+        "width": 1440,
+        "theme": "dark",
+        "chapter_count": 13,
+        "chapter_visible": true,
+        "quality_metric": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      },
+      {
+        "width": 1280,
+        "theme": "light",
+        "chapter_count": 13,
+        "chapter_visible": true,
+        "quality_metric": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      },
+      {
+        "width": 1280,
+        "theme": "dark",
+        "chapter_count": 13,
+        "chapter_visible": true,
+        "quality_metric": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      },
+      {
+        "width": 768,
+        "theme": "light",
+        "chapter_count": 13,
+        "chapter_visible": true,
+        "quality_metric": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      },
+      {
+        "width": 768,
+        "theme": "dark",
+        "chapter_count": 13,
+        "chapter_visible": true,
+        "quality_metric": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      },
+      {
+        "width": 390,
+        "theme": "light",
+        "chapter_count": 13,
+        "chapter_visible": true,
+        "quality_metric": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      },
+      {
+        "width": 390,
+        "theme": "dark",
+        "chapter_count": 13,
+        "chapter_visible": true,
+        "quality_metric": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      }
+    ],
+    "browser_mode": "OFFLINE_DOM_FULL_HTML",
+    "http_e2e": false,
+    "independent_review": false,
+    "initial_mobile_overflow_corrected": true
+  },
+  "code_blob_sha1": {
+    "pipeline/experiment_cost.py": "70cd64d8c0e6b7019188b224aabf098c98142322",
+    "pipeline/render_process_supervision.py": "6546557b1c220c8eec8175b3ebc037b447a99333",
+    "tests/test_native_supervision_cost.py": "989c14f3ac6645aaef6911bff90abbcd76879d7d",
+    "tests/test_render_process_supervision.py": "8a81d615042e109b018e31d9b5ba003e611f7181"
+  },
+  "limits": [
+    "Source-native documentation examples, not measured usage or invoices.",
+    "No original HDSR raw data/code or complete HTML archive.",
+    "Bastani & Cachon full revised paper not accessible; request owner.",
+    "No cognitive atrophy inference; conditional cohort accounting only.",
+    "Integration fields prepared, not applied to firm simulation; no accounting or tax qualification.",
+    "140 target measurements unknown; no calibration, rights, canonical vault admission or release."
+  ],
+  "private_archive_sha256": "6ca5d204d9f89ebd6a09eaa130b28d9f7dff6a897216a34750a524bd2cace4e2",
+  "private_archive_exact_drive_readback": true,
+  "private_archive_authenticated_replay": true,
+  "private_html_exact_drive_readback": true,
+  "postlab_obligations": 383,
+  "ci": "PENDING_AT_WRITE"
+}

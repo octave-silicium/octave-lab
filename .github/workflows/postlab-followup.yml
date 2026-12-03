@@ -11,11 +11,30 @@ on:
       - 'tests/test_economic_postlab_governance.py'
       - 'AGENTS.md'
       - '.github/workflows/postlab-followup.yml'
+  pull_request:
+    paths:
+      - 'docs/ROADMAP.md'
+      - 'governance/postlab*.json'
+      - 'audits/postlab_milestones/**'
+      - 'pipeline/experiment_cost.py'
+      - 'pipeline/economic_contracting.py'
+      - 'tests/test_economic_contracting.py'
+      - 'pipeline/robot_cell_cost.py'
+      - 'tests/test_robot_cell_cost.py'
+      - 'pipeline/vertical_process_cost.py'
+      - 'pipeline/render_process_cost.py'
+      - 'tests/test_vertical_process_cost.py'
+      - 'tests/test_render_process_cost.py'
+      - 'pipeline/render_process_supervision.py'
+      - 'tests/test_native_supervision_cost.py'
+      - 'tests/test_render_process_supervision.py'
+      - '.github/workflows/postlab-followup.yml'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   continuity:
+    if: github.event_name != 'pull_request' || github.head_ref == 'integration/reconciliation-20261129'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -35,3 +54,19 @@ jobs:
         run: |
           test -n "$BEFORE"
           python -m pipeline.economic_postlab_governance --historical-baseline ee222cd1198e473002ce4cf6e90e9472b1a5d0cd --diff-base "$BEFORE"
+      - name: Check draft integration roadmap continuity and cost contracts
+        if: github.event_name == 'pull_request'
+        env:
+          BEFORE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          test -n "$BEFORE"
+          python -m pipeline.economic_postlab_governance --historical-baseline ee222cd1198e473002ce4cf6e90e9472b1a5d0cd --diff-base "$BEFORE"
+          python -m unittest discover -s tests -p test_experiment_cost.py -v
+          python -m unittest discover -s tests -p test_vertical_process_cost.py -v
+          python -m unittest discover -s tests -p test_render_process_cost.py -v
+          python -m unittest discover -s tests -p test_native_supervision_cost.py -v
+          python -m unittest discover -s tests -p test_render_process_supervision.py -v
+
+          python -m unittest discover -s tests -p test_economic_contracting.py -v
+          python -m unittest discover -s tests -p test_robot_cell_cost.py -v
+          python -m unittest discover -s tests -p test_data_observatory.py -v

@@ -1,0 +1,74 @@
+{
+  "id": "V3E-INTERNATIONAL-CROSSWALK-20261201",
+  "date": "2026-12-01",
+  "baseline_commit": "d3247d4740579fb8d3b0c18c1a32ec458e8bed2d",
+  "publication": "BLOCK_PUBLICATION",
+  "acquisition": {
+    "ci_run": 46620497229,
+    "artifact": 15470689936,
+    "originals": 9,
+    "archive_sha256": "720b20a8ad522b32828e578f7a0f97913f021979671bfdd095ded284f064c976",
+    "cipher_sha256": "a238e3c8bb222e512d23b0eadcbb0019167d4ff9e7e26ae54301f7c21af6b180",
+    "individual_sha256_verified": true,
+    "private_archive_readback": "MATCH",
+    "catalog_registration": "PENDING",
+    "workflow_restored_blob": "97c6af31620904e8ee3d72a576795b265807cc17"
+  },
+  "results": {
+    "onet_esco_csv": {
+      "rows": 4253,
+      "onet_codes": 940,
+      "exactMatch": 498,
+      "exactISCO": 43,
+      "broadMatch": 2053,
+      "narrowMatch": 227,
+      "closeMatch": 1432,
+      "current_both_occupation_ids_present": 4207,
+      "missing_esco_occupation_rows": 3,
+      "esco_label_drift": 41
+    },
+    "onet_esco_xlsx_untyped": 8627,
+    "eures_rome4_25M06_esco109": {
+      "rows": 13120,
+      "both_ids_present": 13080,
+      "missing_esco": 18,
+      "missing_ogr": 22,
+      "esco_label_drift": 353,
+      "ogr_label_drift": 155
+    },
+    "eures_rome3_esco11": {
+      "rows": 11118,
+      "both_ids_present": 11100,
+      "missing_esco": 6,
+      "missing_ogr": 12,
+      "esco_label_drift": 287,
+      "ogr_label_drift": 1629
+    },
+    "documentary_paths": 23159,
+    "onet_codes_with_paths": 899,
+    "onet_current_total": 1016,
+    "esco_nace21_pairs": 4564,
+    "esco_nace21_delta": 0,
+    "naf_pairs": 1241,
+    "naf_direction_delta": 0,
+    "naf_unpaired_each_direction": 1,
+    "naf_old_multiple_codes": 216,
+    "naf_new_multiple_codes": 231,
+    "composed_equivalences": 0,
+    "task_equivalences": 0,
+    "technology_eligibility": null,
+    "economic_impact": null
+  },
+  "tests": {
+    "local_passed": 7,
+    "real_pinned_originals": true,
+    "scope": "offline module only; international API and UI not implemented"
+  },
+  "limits": [
+    "Source version differences remain unqualified; no relation composition or task equivalence.",
+    "EURES maps appellation OGR identifiers, not ROME fiches directly.",
+    "Sector classification concordance is not a weighting matrix.",
+    "Rights and latest canonical DATA-VAULT registration pending; no source activation.",
+    "No publication, merge, or recurring collection."
+  ]
+}

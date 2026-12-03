@@ -1,0 +1,37 @@
+{
+  "id": "DATA-D-OWNER-SOURCES-20261201",
+  "status": "OWNER_SOURCE_ADDENDUM_ARCHIVED_RESTORED",
+  "date": "2026-12-01",
+  "sources": 79,
+  "asset_references": 324,
+  "stored_references": 320,
+  "objects": 53,
+  "rome_exact_archive": true,
+  "rome_members": 30,
+  "onet_bundle_members": 46,
+  "onet_original_tables_exact": 6,
+  "onet_ratings_rows": 165780,
+  "urssaf_monthly_new_vintage": {
+    "sha256": "fb4d8ee8ec86a07418d567e3c446233acf28f0a39c6624abc0699a99bfad34fc",
+    "historical_sha256": "e0789b561ae47d5ce444e8f87f84fd2d076a3c460fba4a54f1cb6de7027a4a7b",
+    "staged": "SOURCE_NATIVE",
+    "start": "2000-01",
+    "end": "2026-10"
+  },
+  "eurostat_sdmx_structure_only": true,
+  "remaining_historical_raw": [
+    "R0168",
+    "R0169"
+  ],
+  "catalog_sha256": "87587ce1df67954289c4bbbeda58e98fbc97364bba4f17b4064c147d3d8161d4",
+  "previous_catalog_sha256": "ea0bd9c031e9a0742646f69341cc4cccc03e37f35668390fbe433f6cb839863e",
+  "encrypted_bytes": 200052495,
+  "encrypted_sha256": "21699417fe10fcc160fd5c85b2f5a8e1d5a4d31f650ad2a4bff1ec5d8a20adcd",
+  "private_drive_parts": 5,
+  "private_drive_readback_exact": true,
+  "private_drive_decryption_exact": true,
+  "local_restore_verified": true,
+  "active_sources": 0,
+  "publication_authorized": false,
+  "postlab_obligations": 383
+}

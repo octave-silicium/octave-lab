@@ -1,0 +1,43 @@
+{
+  "id": "DATA-A-B-20261201",
+  "date": "2026-12-01",
+  "baseline_commit": "f5e3eb0d730a2459555de8fab3a1a268be7ed750",
+  "status": "SCOPED_RECOVERY_INVENTORY_VERIFIED_PARTIAL",
+  "scope": "Owner-approved DATA-A/B within V3e, no new gate, deployment or collection route",
+  "summary": {
+    "data002_historical_rows": 79,
+    "explicit_recovery_associations": 14,
+    "archives_crc_passed": 18,
+    "drive_archives_retrieved": 14,
+    "archive_historical_pins_matched": 9,
+    "archive_member_occurrences": 122,
+    "distinct_member_sha256": 84,
+    "distinct_member_historical_pins_matched": 8,
+    "sealed_originals_recovered_and_matched": 9,
+    "mmo_originals_recovered_and_matched": 2,
+    "github_original_pins_matched": 3,
+    "github_additional_compressed_and_derived_objects_hashed": 2,
+    "private_recovery_records_blocked_or_partial": 14,
+    "knowledge_vault_original_pdf_exact": 1
+  },
+  "private_receipt_sha256": "a132fced1f942cc649491631cf24451bac8b45d2ec03f1381289b472b90059eb",
+  "private_receipt_bytes": 117440,
+  "private_receipt_readback_verified": true,
+  "controls": [
+    "DATA-002 original CSV and workbook bytes retrieved, CSV 79 distinct source IDs; workbook ZIP integrity only",
+    "Historic archive identity and ciphertext verified; local ephemeral CMS decrypt and 9 exact source hashes/sizes verified; no new persistent plaintext/key bundle",
+    "Two corrected Dares MMO workbooks exact SHA256 from distinct accessible Library copies",
+    "G4 archive CRC, exact digest comparison where historical archive or member pin exists; duplicate member hashes retained as aliases, no semantic equivalence assumed",
+    "GitHub pinned snapshot bytes hashed within connector; two Indeed originals and Insee original matched, Dares gzip and derived CSV separately hashed, not written to local vault",
+    "Original archived scientific PDF exact hash; no new content review"
+  ],
+  "limitations": [
+    "Inventory is cross-surface and scoped to catalog, relevant receipts, snapshots and retrieved archive families; not full content replay of all historical files",
+    "G2 v0.3/v0.4, three ESCO CSV archives, MMO method PDF located but authorized raw path unavailable; candidate FAP archive identity unverified; request exact originals from owner",
+    "Exact raw capital-change archive returned HTTP 400 twice; verified archive recovered, no substitution",
+    "ESCO Local API large object located not downloaded; O*NET/ROME and certain live-source originals remain receipt-only",
+    "No actual full vault migration, production storage, new data admission, raw publication, collection activation, paid acquisition or independent scientific/legal review"
+  ],
+  "publication_authorized": false,
+  "scientific_gates_promoted": 0
+}

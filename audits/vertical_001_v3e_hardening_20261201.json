@@ -1,0 +1,87 @@
+{
+  "id": "V3E-HARDENING-20261201",
+  "study": "VERTICAL-001",
+  "date": "2026-12-01",
+  "baseline_commit": "7225608816c8ccb9a1969abe40ebd1ff0021f2f6",
+  "status": "SCOPED_PRIVATE_LOCAL_HARDENING_VERIFIED",
+  "original_archive_sha256": "80e13edac3a37a846a2bcf5ef1d4ed8ac50b5dc40d2c0e050b601ccbda2e0cad",
+  "candidate_archive_sha256": "394a6a1be73bd6c20c02b7a8baaaf63fec718b364adb7c601c280dc29ecf384c",
+  "archive_bytes": 122602,
+  "private_storage_readback_sha256_verified": true,
+  "zip_crc_passed": true,
+  "unchanged_pinned_files": [
+    "dossier.json",
+    "mmo_internal.json",
+    "scenarios.py",
+    "source_manifest.json",
+    "registry_labels.json"
+  ],
+  "code_hashes": {
+    "serve.py": "9b8f94d5b1551449ff55129b5e2583960bbce73b30a8be5762e65bc07fac8f07",
+    "views.py": "019c83a868d7b979ca698c1a7292560150e16a7ca71d8a1a6fb05eaecf3f7fc4",
+    "test_v3e_local.py": "f6eb9a9dec5d52f0cb03ad649dd03ce26059d30af0476ad93dd3df196154a275"
+  },
+  "tests": {
+    "passed": 36,
+    "total": 36,
+    "original": 29,
+    "new": 7,
+    "offline_renders": 28,
+    "widths": [
+      1440,
+      1280,
+      768,
+      390
+    ],
+    "overflow": 0,
+    "unlabeled_controls": 0,
+    "unlabeled_focusable_scroll_regions": 0,
+    "render_samples": 280,
+    "max_median_ms": 4.09,
+    "max_observed_ms": 6.358,
+    "http_browser": "NOT_RETRIED_PREVIOUS_ENVIRONMENT_BLOCK"
+  },
+  "controls": [
+    "Refuse ambiguous/unknown query fields, malformed escapes and controls, overlong values; bounded field count",
+    "Bound local session and origin/host checks; reject duplicate session cookies and non-ASCII mismatch safely; validate POST form framing and lengths",
+    "Reject non-allowlisted HTTP methods and direct file paths; local-only server, timeouts, no-store, CSP, deny framing, permissions policy",
+    "Bound numeric decimal/rational grammar before Fraction parsing; refuse exponent forms and out-of-range values",
+    "Label focusable chart and table scroll regions; add column scope"
+  ],
+  "rights": {
+    "sources": 10,
+    "claims": 8,
+    "by_publisher": {
+      "Eurostat": 6,
+      "Urssaf": 2,
+      "Dares": 2
+    },
+    "Eurostat": {
+      "policy_url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "review": "GENERAL_POLICY_READ",
+      "remaining": "dataset-specific vintage notices, attribution, changes and exceptions"
+    },
+    "Urssaf": {
+      "policy_url": "https://open.urssaf.fr/terms/terms-and-conditions/",
+      "review": "GENERAL_CGU_V2_READ_EXACT_DATASET_PAGE_ACCESS_FAILED",
+      "remaining": "ODbL exact datasets and adapted database/produced work, share-alike and machine-readable availability"
+    },
+    "Dares": {
+      "policy_url": "https://dares.travail-emploi.gouv.fr/mentions-legales",
+      "review": "OFFICIAL_INDEXED_NOTICE_ONLY_FULL_PAGE_CHALLENGED",
+      "remaining": "retrieve exact reuse terms and workbook notices"
+    },
+    "all_claims": "BLOCK_PUBLICATION",
+    "legal_signoff": false
+  },
+  "publication_authorized": false,
+  "causal_identification": "NOT_IDENTIFIED",
+  "ux_gate_promoted": false,
+  "limits": [
+    "Private local application code/receipt only, not public deployment, full production security, independent penetration test or accessibility audit",
+    "No actual browser HTTP E2E; no bypass of environment restriction",
+    "Offline render times not Web Vitals or load proof",
+    "Exact raw historical inputs not replayed here; data rights and independent claim review remain open",
+    "No source collection, new client data, paid service or publication"
+  ]
+}

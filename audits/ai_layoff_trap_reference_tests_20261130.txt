@@ -1,0 +1,21 @@
+test_coalitions (test_economic_automation_reference.AutomationReferenceTests.test_coalitions) ... ok
+test_corners (test_economic_automation_reference.AutomationReferenceTests.test_corners) ... ok
+test_entry (test_economic_automation_reference.AutomationReferenceTests.test_entry) ... ok
+test_figure2 (test_economic_automation_reference.AutomationReferenceTests.test_figure2) ... ok
+test_frictionless (test_economic_automation_reference.AutomationReferenceTests.test_frictionless) ... ok
+test_grid_invariants (test_economic_automation_reference.AutomationReferenceTests.test_grid_invariants) ... ok
+test_interior_wedge_and_tax (test_economic_automation_reference.AutomationReferenceTests.test_interior_wedge_and_tax) ... ok
+test_monopoly (test_economic_automation_reference.AutomationReferenceTests.test_monopoly) ... ok
+test_planner (test_economic_automation_reference.AutomationReferenceTests.test_planner) ... ok
+test_productivity (test_economic_automation_reference.AutomationReferenceTests.test_productivity) ... ok
+test_recycling (test_economic_automation_reference.AutomationReferenceTests.test_recycling) ... ok
+test_recycling_domain (test_economic_automation_reference.AutomationReferenceTests.test_recycling_domain) ... ok
+test_reject_invalid (test_economic_automation_reference.AutomationReferenceTests.test_reject_invalid) ... ok
+test_sign_reversal (test_economic_automation_reference.AutomationReferenceTests.test_sign_reversal) ... ok
+test_wages (test_economic_automation_reference.AutomationReferenceTests.test_wages) ... ok
+test_weighted_wages (test_economic_automation_reference.AutomationReferenceTests.test_weighted_wages) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.050s
+
+OK

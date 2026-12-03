@@ -1,0 +1,41 @@
+{
+  "id": "V3E-ADOPTION-20261201",
+  "status": "PRIVATE_DESCRIPTIVE_INCREMENT_VERIFIED_LOCALLY",
+  "baseline_commit": "1427d80025e39f7b5bb33bd8374d0dc225645f4d",
+  "date": "2026-12-01",
+  "source_pins": {
+    "ISOC_EB_AI": "5c8d7f499bc36b74cbc2e8598fdff24e5c51087cffd99d0c829d2b12da95f9a7",
+    "ISOC_EB_AIN2": "0c701942ea3d15bd1350e6938b27a5713f9d39f366b620723995b98077a469a8"
+  },
+  "input_archive_sha256": "394a6a1be73bd6c20c02b7a8baaaf63fec718b364adb7c601c280dc29ecf384c",
+  "previous_editorial_sha256": "89e15f2ba46f3b8dd32b977f25b68e3b96cc969458514e2b4918ae6f9be4b78e",
+  "private_archive_sha256": "fc31a7823ba2a6f27e24296c56124071b54d8e3ddcb8c7ff74bda5b8cba885f0",
+  "private_archive_bytes": 716536,
+  "private_archive_readback_exact": true,
+  "owner_only": true,
+  "receipt_sha256": "2d7358bddf338447b9381e82e6a1d7c45c528b10753f4ee256abce68984ca659",
+  "html_sha256": "8b60c93705a20d43377df98dce8cab032bbb9a2bb0496ef059649111702f2c07",
+  "source_native_cells": 144,
+  "descriptive_cells": 140,
+  "non_exploitable_cells": 4,
+  "same_year_gap_calculations": 8,
+  "original_claims_retained": 8,
+  "original_coverage_rows_retained": 140,
+  "original_sections_retained": 18,
+  "chapters": 7,
+  "local_native_tests": 10,
+  "local_editorial_tests": 16,
+  "offline_browser_renders": 8,
+  "external_requests": 0,
+  "page_overflows": 0,
+  "postlab_obligations": 383,
+  "publication_authorized": false,
+  "causal_identification": "NOT_IDENTIFIED",
+  "active_sources": 0,
+  "limitations": [
+    "2025 native size context and NACE J kept separate; no joint imputation, temporal comparisons, causal or statistical significance claim.",
+    "Original dossier unchanged; separate descriptive candidate only, no source promotion.",
+    "No independent scientific/legal/security/design/user acceptance, complete browser HTTP E2E, manual accessibility or Web Vitals qualification.",
+    "No new acquisition, deployment, collection, or release. CI pending at write."
+  ]
+}

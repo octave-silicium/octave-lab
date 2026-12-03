@@ -1,0 +1,129 @@
+{
+  "id": "V3E-ROBOT-COST-20261202",
+  "date": "2026-12-02",
+  "baseline_commit": "aa04ba4a05c5854c4248a40e3f5546ee59c912a2",
+  "publication": "BLOCK_PUBLICATION",
+  "scope": "Scoped documentary review and conditional robotic cell lifecycle/operating-cost contract in existing G3 scope, not a new engine. No target admission or empirical result.",
+  "search": {
+    "date": "2026-12-02",
+    "queries": [
+      "industrial robot total cost ownership energy maintenance cycle time",
+      "robotic manipulation real-world intervention count",
+      "UR5e technical specifications",
+      "IFR service life methodology",
+      "AutoEval autonomous evaluation"
+    ],
+    "criteria": "primary manufacturer, peer-reviewed or original research and native methodology; exclude vendor marketing as observed production data; discovery not systematic exhaustive review"
+  },
+  "sources": [
+    {
+      "url": "https://arxiv.org/html/2503.24278",
+      "publication": "Zhou et al., AutoEval, CoRL 2025, also https://proceedings.mlr.press/v305/zhou25a.html",
+      "review": "HTML sections 3, 5.3, 5.4, 7 accessed, not original bytes archived or independent replication",
+      "observation": {
+        "scope": "One WidowX drawer evaluation cell, 24-hour wall window",
+        "interventions": 3,
+        "episodes_approx": 850,
+        "steps_approx": 60000,
+        "interventions_per_wall_hour": "1/8",
+        "cooling": "20 minutes per 6 hours introduced after observed thermal drift around 8 hours; separate experiment",
+        "separate_failure_cohort": "3 false-success/reset failure cases of 50 reported trials on sink; motor failures automatically rerun, not all attempts denominator"
+      },
+      "assumptions": "19 unblocked hours and 3 minutes active human work depend on author assumptions about response and reset duration; no measured payroll, MTBF or productive units",
+      "limitations": "evaluation, not industrial production; scene-specific learned resets/detection; binary truth and OOD/mobile limits; no raw logs replay, rights unqualified",
+      "next": "obtain source logs, code version and rights; distinguish interventions, delay, excluded trials and active effort"
+    },
+    {
+      "url": "https://www.universal-robots.com/manuals/EN/HTML/SW10_12/Content/prod-usr-man/complianceUR5e/H_g5_sections/appendix_g5/tech_spec_sheet.htm",
+      "review": "native manufacturer SW10.12 spec HTML",
+      "payload_kg": 5,
+      "reach_mm": 850,
+      "power_w_typical_program_approx": 200,
+      "power_w_max_stated": 570,
+      "limitations": "manufacturer data, not cell energy meter, cycle or uptime; temperature above 35 C can reduce speed/performance",
+      "next": "measure complete cell power per state and exact task; archive source and rights"
+    },
+    {
+      "url": "https://cvgl.stanford.edu/projects/roboturk/ccr-web/realrobotdataset.html",
+      "review": "native project page",
+      "hours_demonstrations": 111.25,
+      "operators": 54,
+      "robot_arms": 3,
+      "reported_demo_counts": [
+        2114,
+        2144
+      ],
+      "limitations": "internal count discrepancy, demonstrations not payroll or production; do not pool or impute",
+      "next": "obtain raw metadata, paper and license; reconcile counts"
+    },
+    {
+      "url": "https://ifr.org/worldrobotics/data",
+      "review": "catalog only; historical methodology candidate https://ifr.org/downloads/press2018/WR%20Industrial%20Robots%202019_Chapter_1.pdf",
+      "limitations": "12 years is a historical stock-construction assumption, not measured economic useful life; latest methodology/data rights not admitted",
+      "next": "obtain exact vintage, methodology and license"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S2212827116312896",
+      "review": "abstract discovery only; full text 403",
+      "next": "obtain original TCO paper; no model adopted from unreviewed full text"
+    },
+    {
+      "url": "https://www.mdpi.com/2218-6581/10/1/33",
+      "review": "abstract discovery only; full text 429",
+      "next": "obtain original resource-efficiency paper and underlying measurement data"
+    }
+  ],
+  "code": {
+    "pipeline/robot_cell_cost.py": "d27a9a89635e4aa1befcd6622659121b9ffb3932",
+    "tests/test_robot_cell_cost.py": "1bc1df0ba6b3c574d56af9c5fd0f045f89bac76b"
+  },
+  "tests": {
+    "local_passed": 11,
+    "method": "Both new files independently reconstructed locally and Git blob SHA-1 matched exact branch blobs; only exact extracted _exact_cost dependency used; complete repository clone blocked by DNS. No full-suite or CI result claimed.",
+    "ci": {
+      "status": "SUCCESS",
+      "tested_commit": "b4796fe67d0411207078885b0647ad3c8d732e5f",
+      "postlab_run": 46772626632,
+      "data_run": 46772626618,
+      "postlab_job": 143089818110,
+      "robot_tests_passed": 11,
+      "verified_log": "383 items; receipt listed; all eleven named robot tests passed; not full economic-core suite"
+    }
+  },
+  "synthetic": {
+    "currency": "EUR",
+    "scheduled_hours": 4000,
+    "running_hours": 3200,
+    "availability": "7/8",
+    "running_fraction": "4/5",
+    "energy_kwh": 1680,
+    "initial_cash": 85000,
+    "annual_operating_cash": 24336,
+    "annual_capital_allocation": 16000,
+    "annual_allocated_cost": 40336,
+    "correct_units": 96000,
+    "annual_allocated_cost_per_good": "40336/96000",
+    "life_years": 5,
+    "lifecycle_net_cash": 206680,
+    "lifetime_good": 480000,
+    "lifecycle_cash_per_good": "206680/480000",
+    "active_person_hours": 200,
+    "paid_person_hours": 400,
+    "teleoperation_person_hours": 50,
+    "interventions": 20
+  },
+  "target": {
+    "processes": 9,
+    "unknown_inputs": 140,
+    "new_calibrations": 0,
+    "impact_estimates": 0
+  },
+  "limitations": [
+    "No raw source bytes or industrial operational logs acquired or admitted; public references and documentary observations only. Rights unqualified.",
+    "Constant-year undiscounted lifetime cash only; annual allocation excludes transition expense (separately included in lifecycle cash). No discounting, tax, finance, replacement schedule, demand or actual firm link.",
+    "Declared exclusive time and cost categories; one distinct physical unit per attempt, no multi-output/rework multiplicity model, no queue or MTBF/MTTR estimate, no OEE claim; all attempts included in cost, quality independently assessed by caller.",
+    "No G3.3 application, private UI update, full repository test, independent review or publication. Digital gaps retained."
+  ],
+  "postlab_obligations": 383,
+  "next": "Complete original acquisition, field cost/quality/energy and repair logs, legal admission and integrated G3.3; then break-even/adoption, elasticity/rebound, propagation and interactions. Preserve target unknowns."
+}

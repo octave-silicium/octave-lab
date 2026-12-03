@@ -1,0 +1,581 @@
+{
+  "id": "V3E-PROCESS-COST-20261201",
+  "publication": "BLOCK_PUBLICATION",
+  "baseline_commit": "bd087627fff5b37e57ddcaf7245893ea2b81dad7",
+  "previous_ci": {
+    "run_id": 46742989380,
+    "conclusion": "success"
+  },
+  "original_source_manifest": [
+    {
+      "repo": "METR/eval-analysis-public",
+      "commit": "52cb829c7a2efb2d659285c4b1768d191d97f8d2",
+      "path": "src/horizon/wrangle/cost.py",
+      "sha": "a30ed74f2db6f407394a76f24e14c26fc5747759",
+      "size": 3902,
+      "sha256": "7632177e94403dff96fc99c572593a79e6a96cc00d141340f69e7dd4ccb91ce6"
+    },
+    {
+      "repo": "METR/eval-analysis-public",
+      "commit": "52cb829c7a2efb2d659285c4b1768d191d97f8d2",
+      "path": "src/horizon/plot/cost.py",
+      "sha": "675a5a267a7cff2a3cb123ab4d201bddd3065014",
+      "size": 22468,
+      "sha256": "c4f0e57abdaffbd81fbbecf3093850718c4eea5a22bf567ae0af0aa39f22eb65"
+    },
+    {
+      "repo": "METR/eval-analysis-public",
+      "commit": "52cb829c7a2efb2d659285c4b1768d191d97f8d2",
+      "path": "README.md",
+      "sha": "62265ad316203e3cbf8ab6cc2510dfaba45ecb6f",
+      "size": 4254,
+      "sha256": "4f5d2eb62e339e2804448364c8ef2364f8e5fc229aa78c073a36e0d572621a99"
+    }
+  ],
+  "source_replay": {
+    "pandas_version": "2.2.3",
+    "python_version": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "source_script_git_blob": "a30ed74f2db6f407394a76f24e14c26fc5747759",
+    "results": [
+      {
+        "alias": "GPT-4 0314",
+        "source_script_result": 0.9937928500229924,
+        "independent_exact_ratio": "32363725048637/32565866264673",
+        "absolute_error": 1.1102230246251565e-16,
+        "single_attempt_fallback_ratio": "699183404007619/662172614048351"
+      },
+      {
+        "alias": "o1-preview",
+        "source_script_result": 0.9402715686414769,
+        "independent_exact_ratio": "17153925458501875/18243586247413828",
+        "absolute_error": 0,
+        "single_attempt_fallback_ratio": "4576382128013750/4560896561853457"
+      }
+    ],
+    "method": "authors wrangle_costs invoked directly on raw nonhuman runs; compare only two complete positive-cost aliases; independent exact ratios"
+  },
+  "projection_sha256": "8feeaf08007a63166f37ac4a57ca0e8456e266be05b125224cbd720715171f06",
+  "projection_payload_sha256": "2d303fc15baedabf3484765db453752b97a9c2720e235adb95f7e978f882538f",
+  "prior_measurement_sha256": "66aac5bb16709198649c3f02a83e989706afaa70f799f1c3f89f136a3aa3b8b8",
+  "html_sha256": "1dd84973823ae203e8fa7f0cc4eab49cb7cd343fdae34bd4a0ef5836f8d1dfab",
+  "html_bytes": 574677,
+  "benchmark": {
+    "source_commit": "52cb829c7a2efb2d659285c4b1768d191d97f8d2",
+    "source_script_blob": "a30ed74f2db6f407394a76f24e14c26fc5747759",
+    "raw_sha256": "609f904f4b6ae32129388da89d036e00bac511ad94223d2be1e58fc2b45b55cd",
+    "all_rows": 24008,
+    "human_rows": 773,
+    "agent_rows": 23235,
+    "agent_cost_states": {
+      "POSITIVE_RECORDED": 3062,
+      "ZERO_UNQUALIFIED": 20173
+    },
+    "agent_aliases": 20,
+    "configurations": 4524,
+    "positive_cost_configurations": 426,
+    "fatal_errors": {
+      "NONE": 23009,
+      "usageLimits": 997,
+      "serverOrTask": 2
+    },
+    "tokens_missing_agent": 1056,
+    "human_cost_hourly_rate_min": "4601774640/32043553",
+    "human_cost_hourly_rate_max": "30503479080/212404979",
+    "aliases": [
+      {
+        "alias": "Claude 3 Opus (Inspect)",
+        "attempts": 1038,
+        "successes": 518,
+        "fatal_errors": 4,
+        "cost_states": {
+          "ZERO_UNQUALIFIED": 1038
+        },
+        "tasks": 228,
+        "source_formula_ratio": null,
+        "single_attempt_fallback_ratio": null,
+        "difference_percentage_points": null,
+        "failed_generation_share": null,
+        "zero_success_tasks": 106,
+        "full_target_cost": null
+      },
+      {
+        "alias": "Claude 3.5 Sonnet (New) (Inspect)",
+        "attempts": 1016,
+        "successes": 636,
+        "fatal_errors": 3,
+        "cost_states": {
+          "ZERO_UNQUALIFIED": 1016
+        },
+        "tasks": 226,
+        "source_formula_ratio": null,
+        "single_attempt_fallback_ratio": null,
+        "difference_percentage_points": null,
+        "failed_generation_share": null,
+        "zero_success_tasks": 77,
+        "full_target_cost": null
+      },
+      {
+        "alias": "Claude 3.5 Sonnet (Old) (Inspect)",
+        "attempts": 1005,
+        "successes": 591,
+        "fatal_errors": 0,
+        "cost_states": {
+          "ZERO_UNQUALIFIED": 1005
+        },
+        "tasks": 223,
+        "source_formula_ratio": null,
+        "single_attempt_fallback_ratio": null,
+        "difference_percentage_points": null,
+        "failed_generation_share": null,
+        "zero_success_tasks": 82,
+        "full_target_cost": null
+      },
+      {
+        "alias": "Claude 3.7 Sonnet (Inspect)",
+        "attempts": 1043,
+        "successes": 731,
+        "fatal_errors": 0,
+        "cost_states": {
+          "ZERO_UNQUALIFIED": 1043
+        },
+        "tasks": 228,
+        "source_formula_ratio": null,
+        "single_attempt_fallback_ratio": null,
+        "difference_percentage_points": null,
+        "failed_generation_share": null,
+        "zero_success_tasks": 66,
+        "full_target_cost": null
+      },
+      {
+        "alias": "Claude 4 Opus (Inspect)",
+        "attempts": 1368,
+        "successes": 986,
+        "fatal_errors": 0,
+        "cost_states": {
+          "ZERO_UNQUALIFIED": 1368
+        },
+        "tasks": 228,
+        "source_formula_ratio": null,
+        "single_attempt_fallback_ratio": null,
+        "difference_percentage_points": null,
+        "failed_generation_share": null,
+        "zero_success_tasks": 46,
+        "full_target_cost": null
+      },
+      {
+        "alias": "Claude 4.1 Opus (Inspect)",
+        "attempts": 1043,
+        "successes": 779,
+        "fatal_errors": 0,
+        "cost_states": {
+          "ZERO_UNQUALIFIED": 1043
+        },
+        "tasks": 228,
+        "source_formula_ratio": null,
+        "single_attempt_fallback_ratio": null,
+        "difference_percentage_points": null,
+        "failed_generation_share": null,
+        "zero_success_tasks": 53,
+        "full_target_cost": null
+      },
+      {
+        "alias": "Claude Opus 4.5 (Inspect)",
+        "attempts": 1044,
+        "successes": 863,
+        "fatal_errors": 11,
+        "cost_states": {
+          "ZERO_UNQUALIFIED": 1044
+        },
+        "tasks": 228,
+        "source_formula_ratio": null,
+        "single_attempt_fallback_ratio": null,
+        "difference_percentage_points": null,
+        "failed_generation_share": null,
+        "zero_success_tasks": 36,
+        "full_target_cost": null
+      },
+      {
+        "alias": "Claude Opus 4.6 (Inspect)",
+        "attempts": 1391,
+        "successes": 1164,
+        "fatal_errors": 18,
+        "cost_states": {
+          "ZERO_UNQUALIFIED": 1391
+        },
+        "tasks": 228,
+        "source_formula_ratio": null,
+        "single_attempt_fallback_ratio": null,
+        "difference_percentage_points": null,
+        "failed_generation_share": null,
+        "zero_success_tasks": 23,
+        "full_target_cost": null
+      },
+      {
+        "alias": "GPT-4 0314",
+        "attempts": 1401,
+        "successes": 679,
+        "fatal_errors": 364,
+        "cost_states": {
+          "POSITIVE_RECORDED": 1401
+        },
+        "tasks": 213,
+        "source_formula_ratio": "32363725048637/32565866264673",
+        "single_attempt_fallback_ratio": "699183404007619/662172614048351",
+        "difference_percentage_points": "12336298405600000/1986517842145053",
+        "failed_generation_share": "213284265/224701396",
+        "zero_success_tasks": 98,
+        "full_target_cost": null
+      },
+      {
+        "alias": "GPT-4 1106 (Inspect)",
+        "attempts": 1029,
+        "successes": 511,
+        "fatal_errors": 17,
+        "cost_states": {
+          "ZERO_UNQUALIFIED": 1029
+        },
+        "tasks": 228,
+        "source_formula_ratio": null,
+        "single_attempt_fallback_ratio": null,
+        "difference_percentage_points": null,
+        "failed_generation_share": null,
+        "zero_success_tasks": 113,
+        "full_target_cost": null
+      },
+      {
+        "alias": "GPT-4 Turbo (Inspect)",
+        "attempts": 1032,
+        "successes": 497,
+        "fatal_errors": 9,
+        "cost_states": {
+          "ZERO_UNQUALIFIED": 1032
+        },
+        "tasks": 228,
+        "source_formula_ratio": null,
+        "single_attempt_fallback_ratio": null,
+        "difference_percentage_points": null,
+        "failed_generation_share": null,
+        "zero_success_tasks": 118,
+        "full_target_cost": null
+      },
+      {
+        "alias": "GPT-4o (Inspect)",
+        "attempts": 1044,
+        "successes": 550,
+        "fatal_errors": 1,
+        "cost_states": {
+          "ZERO_UNQUALIFIED": 1044
+        },
+        "tasks": 228,
+        "source_formula_ratio": null,
+        "single_attempt_fallback_ratio": null,
+        "difference_percentage_points": null,
+        "failed_generation_share": null,
+        "zero_success_tasks": 98,
+        "full_target_cost": null
+      },
+      {
+        "alias": "GPT-5 (Inspect)",
+        "attempts": 1056,
+        "successes": 842,
+        "fatal_errors": 51,
+        "cost_states": {
+          "ZERO_UNQUALIFIED": 1056
+        },
+        "tasks": 228,
+        "source_formula_ratio": null,
+        "single_attempt_fallback_ratio": null,
+        "difference_percentage_points": null,
+        "failed_generation_share": null,
+        "zero_success_tasks": 38,
+        "full_target_cost": null
+      },
+      {
+        "alias": "GPT-5.1-Codex-Max (Inspect)",
+        "attempts": 1369,
+        "successes": 1083,
+        "fatal_errors": 125,
+        "cost_states": {
+          "ZERO_UNQUALIFIED": 1369
+        },
+        "tasks": 228,
+        "source_formula_ratio": null,
+        "single_attempt_fallback_ratio": null,
+        "difference_percentage_points": null,
+        "failed_generation_share": null,
+        "zero_success_tasks": 34,
+        "full_target_cost": null
+      },
+      {
+        "alias": "GPT-5.2",
+        "attempts": 961,
+        "successes": 791,
+        "fatal_errors": 97,
+        "cost_states": {
+          "ZERO_UNQUALIFIED": 961
+        },
+        "tasks": 228,
+        "source_formula_ratio": null,
+        "single_attempt_fallback_ratio": null,
+        "difference_percentage_points": null,
+        "failed_generation_share": null,
+        "zero_success_tasks": 32,
+        "full_target_cost": null
+      },
+      {
+        "alias": "GPT-5.3-Codex",
+        "attempts": 1602,
+        "successes": 1286,
+        "fatal_errors": 105,
+        "cost_states": {
+          "ZERO_UNQUALIFIED": 1602
+        },
+        "tasks": 228,
+        "source_formula_ratio": null,
+        "single_attempt_fallback_ratio": null,
+        "difference_percentage_points": null,
+        "failed_generation_share": null,
+        "zero_success_tasks": 28,
+        "full_target_cost": null
+      },
+      {
+        "alias": "Gemini 3 Pro",
+        "attempts": 1044,
+        "successes": 849,
+        "fatal_errors": 12,
+        "cost_states": {
+          "ZERO_UNQUALIFIED": 1044
+        },
+        "tasks": 228,
+        "source_formula_ratio": null,
+        "single_attempt_fallback_ratio": null,
+        "difference_percentage_points": null,
+        "failed_generation_share": null,
+        "zero_success_tasks": 37,
+        "full_target_cost": null
+      },
+      {
+        "alias": "o1 (Inspect)",
+        "attempts": 1044,
+        "successes": 712,
+        "fatal_errors": 10,
+        "cost_states": {
+          "ZERO_UNQUALIFIED": 1044
+        },
+        "tasks": 228,
+        "source_formula_ratio": null,
+        "single_attempt_fallback_ratio": null,
+        "difference_percentage_points": null,
+        "failed_generation_share": null,
+        "zero_success_tasks": 63,
+        "full_target_cost": null
+      },
+      {
+        "alias": "o1-preview",
+        "attempts": 1661,
+        "successes": 995,
+        "fatal_errors": 60,
+        "cost_states": {
+          "POSITIVE_RECORDED": 1661
+        },
+        "tasks": 213,
+        "source_formula_ratio": "17153925458501875/18243586247413828",
+        "single_attempt_fallback_ratio": "4576382128013750/4560896561853457",
+        "difference_percentage_points": "28790076338828125/4560896561853457",
+        "failed_generation_share": "1055535034/1217287529",
+        "zero_success_tasks": 53,
+        "full_target_cost": null
+      },
+      {
+        "alias": "o3 (Inspect)",
+        "attempts": 1044,
+        "successes": 804,
+        "fatal_errors": 112,
+        "cost_states": {
+          "ZERO_UNQUALIFIED": 1044
+        },
+        "tasks": 228,
+        "source_formula_ratio": null,
+        "single_attempt_fallback_ratio": null,
+        "difference_percentage_points": null,
+        "failed_generation_share": null,
+        "zero_success_tasks": 45,
+        "full_target_cost": null
+      }
+    ],
+    "status": "HISTORICAL_BENCHMARK_CONTEXT_ONLY"
+  },
+  "audit": {
+    "processes": 9,
+    "target_empirical_inputs_filled": 0,
+    "impact_estimates": 0,
+    "unknown_target_inputs": 140
+  },
+  "tariff_context": [
+    {
+      "provider": "OpenAI",
+      "model": "gpt-6.2-sol",
+      "service_tier": "Standard, short context",
+      "context_rule": "short context table; actual threshold must be qualified",
+      "cache_rule": "30m/12h cache writes, cached read",
+      "as_of": "2026-12-01",
+      "source": "https://developers.openai.com/api/docs/pricing",
+      "currency": "USD",
+      "rates_per_million": {
+        "uncached_input": "2",
+        "cache_read": "0.10",
+        "cache_write_short": "2.50",
+        "cache_write_long": "5",
+        "output": "10"
+      },
+      "admission": "DOCUMENTARY_ONLY"
+    },
+    {
+      "provider": "Anthropic",
+      "model": "Claude Sonnet 5.5",
+      "service_tier": "Standard first-party global",
+      "context_rule": "full listed standard context except model-specific modifiers",
+      "cache_rule": "5m/1h cache writes, cache hits",
+      "as_of": "2026-12-01",
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "currency": "USD",
+      "rates_per_million": {
+        "uncached_input": "2",
+        "cache_read": "0.10",
+        "cache_write_short": "2.50",
+        "cache_write_long": "4",
+        "output": "10"
+      },
+      "admission": "DOCUMENTARY_ONLY"
+    }
+  ],
+  "tests": {
+    "local_passed": 21,
+    "legacy_cost_tests": 5,
+    "new_tests": 16,
+    "real_originals": true,
+    "browser": [
+      {
+        "width": 1440,
+        "theme": "light",
+        "chapter_count": 12,
+        "chapter_visible": true,
+        "details_open": true,
+        "negative_case": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      },
+      {
+        "width": 1440,
+        "theme": "dark",
+        "chapter_count": 12,
+        "chapter_visible": true,
+        "details_open": true,
+        "negative_case": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      },
+      {
+        "width": 1280,
+        "theme": "light",
+        "chapter_count": 12,
+        "chapter_visible": true,
+        "details_open": true,
+        "negative_case": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      },
+      {
+        "width": 1280,
+        "theme": "dark",
+        "chapter_count": 12,
+        "chapter_visible": true,
+        "details_open": true,
+        "negative_case": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      },
+      {
+        "width": 768,
+        "theme": "light",
+        "chapter_count": 12,
+        "chapter_visible": true,
+        "details_open": true,
+        "negative_case": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      },
+      {
+        "width": 768,
+        "theme": "dark",
+        "chapter_count": 12,
+        "chapter_visible": true,
+        "details_open": true,
+        "negative_case": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      },
+      {
+        "width": 390,
+        "theme": "light",
+        "chapter_count": 12,
+        "chapter_visible": true,
+        "details_open": true,
+        "negative_case": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      },
+      {
+        "width": 390,
+        "theme": "dark",
+        "chapter_count": 12,
+        "chapter_visible": true,
+        "details_open": true,
+        "negative_case": true,
+        "overflow": false,
+        "js_errors": 0,
+        "external_requests": 0
+      }
+    ],
+    "browser_mode": "OFFLINE_DOM_FULL_HTML",
+    "http_e2e": false,
+    "independent_review": false
+  },
+  "code_blob_sha1": {
+    "pipeline/experiment_cost.py": "71e89b269c01aba49f65c63e8ec4022d899b08f2",
+    "pipeline/vertical_process_cost.py": "6e6223f5f5511985ca0300ffa839d9cd4b837540",
+    "pipeline/render_process_cost.py": "e2e0ff05adc8fa1ac87e8a53340caef658d7269f",
+    "tests/test_vertical_process_cost.py": "0043d08e1472fa9af7814ad9722e6b42972dbdca",
+    "tests/test_render_process_cost.py": "e89d6c860b8a7a8d145c2cdff451bea3e6a169ce"
+  },
+  "limits": [
+    "Source recorded zeros not interpreted as free inference; exact meaning unresolved.",
+    "Positive historical generation costs are recorded values, not verified invoices.",
+    "Source formula and single-attempt fallback are distinct estimands; fallback assumes perfect detection and successful full human realization; excludes validation, integration, fixed and other costs.",
+    "Human reference costs imputed using approximately 143.61 native monetary units/hour; paper reports USD; no French wage transfer or currency conversion.",
+    "No retry independence, quality equivalence, target calibration, economic transmission or publication.",
+    "Provider price tables documentary only, no usage meter or invoice.",
+    "No complete cost ledger for target process; integration/robotic costs, depreciation, paid payroll and demand remain open.",
+    "No complete original tariff HTML, no rights or canonical DATA-VAULT admission.",
+    "Source README refers to LICENSE; exact LICENSE path not found. Source reuse/publication rights unresolved; originals private.",
+    "The source-script cost estimator is reproduced on TH1.1 raw data; no claim it is a published TH1.1 headline metric."
+  ],
+  "source_locations": {
+    "historical_paper": "https://arxiv.org/html/2503.14499v3#A5.SS4",
+    "source_commit": "https://github.com/METR/eval-analysis-public/tree/52cb829c7a2efb2d659285c4b1768d191d97f8d2",
+    "source_data_ref": "R0436"
+  },
+  "private_archive_sha256": "da62a9ecc12471051f78ae8185d74cf9e8b35334b499134f17b053f1827435b2",
+  "private_archive_exact_drive_readback": true,
+  "private_archive_authenticated_replay": true,
+  "private_html_exact_drive_readback": true,
+  "postlab_obligations": 383,
+  "ci": "PENDING_AT_WRITE"
+}

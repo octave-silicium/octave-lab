@@ -1,0 +1,51 @@
+{
+  "id": "ARCH-SW-001-B-VERIFIED",
+  "date": "2026-11-29",
+  "tested_commit": "c95c38fca90b92a4c33427dc327ab44ee591534f",
+  "baseline_commit": "a0c21bd3e92eb5c9068518176d9a3bd3c3df42aa",
+  "tested_tree": "a825a1f95dbb0644bc75db5d45101df1eb8d4877",
+  "run_url": "https://github.com/octave-silicium/octave-lab/actions/runs/46311550110",
+  "job_id": 141498861489,
+  "conclusion": "success",
+  "combined_tests": 816,
+  "new_boundary_tests": 9,
+  "combined_test_seconds": 54.762,
+  "job_seconds": 78,
+  "artifact": {
+    "id": 15330138091,
+    "digest": "sha256:ac5f4050130629567d2cfd2bd0c622a70e8f9ec38b4adcd5b524b4473a0ebe84",
+    "expires_at": "2026-12-29T21:21:20Z"
+  },
+  "decision": "MODULAR_MONOLITH",
+  "map": {
+    "python_files": 245,
+    "parsed": 245,
+    "pipeline_modules": 140,
+    "all_import_edges": 543,
+    "pipeline_import_edges": 342,
+    "syntactic_call_sites": 2522,
+    "cycles_pipeline": [],
+    "cycles_all": [],
+    "pipeline_clone_groups": 3,
+    "protected_modules": 4,
+    "unresolved_local_imports": 0
+  },
+  "contract_evidence": {
+    "SW_C04": "Local compatibility and static separation tested; registry status at tested commit remains pending, this receipt records the test evidence.",
+    "other_contracts": "Partial or open; not qualified by this run."
+  },
+  "postlab_dispositions_validated": 383,
+  "postlab_entries_unchanged": true,
+  "economic_code_unchanged": true,
+  "collection_workflows_unchanged": 6,
+  "publication_block_verified": true,
+  "publication_authorized": false,
+  "limitations": [
+    "Guard active on reconciliation branch; no required check or branch protection on main established.",
+    "Static graph and selected I/O indicators are not complete runtime dependency or security analysis.",
+    "No comparative load or cost benchmark; no production tenant isolation, independent rights review or release approval.",
+    "Legacy documented reader imports and local route compatibility tested; undocumented internal globals, monkeypatch targets and serialized class module names not guaranteed.",
+    "Finance/capital orchestration and exact clone groups remain; refactoring deferred pending behavioral characterization.",
+    "C2, QA, SEC and V3e remain open."
+  ]
+}

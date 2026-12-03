@@ -34,10 +34,21 @@ jobs:
           else
             python -m pipeline.data_observatory | tee data_observatory.json
           fi
+      - name: Check candidate technology metadata (no acquisition or promotion)
+        if: always()
+        run: |
+          set -o pipefail
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python -m pipeline.data_observatory --technology-metadata --scheduled | tee technology_metadata.json
+          else
+            python -m pipeline.data_observatory --technology-metadata | tee technology_metadata.json
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: data-observatory-metadata
-          path: data_observatory.json
+          path: |
+            data_observatory.json
+            technology_metadata.json
           if-no-files-found: warn
           retention-days: 30

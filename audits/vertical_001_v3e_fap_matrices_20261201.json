@@ -1,0 +1,97 @@
+{
+  "id": "V3E-FAP-MATRICES-20261201",
+  "date": "2026-12-01",
+  "status": "SCOPED_LOCAL_HTTP_PASS",
+  "baseline_commit": "9f62ee327dde7f9a13d942cad6c673994214eb03",
+  "prior_ci": {
+    "run_id": 46618259998,
+    "conclusion": "success"
+  },
+  "sources": {
+    "current_dares_workbook_sha256": "9f63a9df2cb267bbbeef5f0f00d6b0df3e71a65c3b430639112daabc5739a5ac",
+    "historical_dares_workbook_sha256": "74690832ddee1e5ec9b84b25077f81319355f73993e836fe9b2e03908234d2ac",
+    "g2_sqlite_sha256": "6dcb624b8938e58feab132a92770ab4937eb2b2eb780bb85673a014fdfc0935a",
+    "current_method": "Enquête Emploi 2021–2024 double coding among employed people",
+    "historical_method": "EEC 2020–2021 longitudinal same-job sample; Dares warns against individual or robust long-series use."
+  },
+  "matrix": {
+    "rows": 12618,
+    "groups": 4088,
+    "sheets": 12,
+    "levels": [
+      22,
+      86,
+      228,
+      341
+    ],
+    "source_codes": {
+      "PCS2020": 311,
+      "PCS2003": 486,
+      "FAP2009": 225
+    },
+    "rows_by_scheme": {
+      "PCS2020": 3092,
+      "PCS2003": 5627,
+      "FAP2009": 3899
+    },
+    "max_probability_sum_error": "1.703E-15",
+    "case_only_review": 1226,
+    "missing_native_labels": 4,
+    "inverse_probability": false,
+    "individual_inference": false,
+    "robust_long_series": false,
+    "economic_impact": null
+  },
+  "international": {
+    "method_report": "https://esco.ec.europa.eu/system/files/2022-12/ONET%20ESCO%20Technical%20Report.pdf",
+    "baseline": "O*NET-SOC 2019 / ESCO 1.1.0; table 1 corrected December 2022",
+    "eures_fr_versions": [
+      "1.0.9",
+      "1.1"
+    ],
+    "source_pages": [
+      "https://www.onetcenter.org/crosswalks.html",
+      "https://esco.ec.europa.eu/en/use-esco/eures-countries-mapping-tables",
+      "https://esco.ec.europa.eu/fr/use-esco/other-crosswalks",
+      "https://www.insee.fr/fr/information/8617910"
+    ],
+    "originals_recovered": false,
+    "version_transfer": "NOT_ESTABLISHED",
+    "one_off_acquisition": "Pending current draft run; no raw artifact or recurring collection."
+  },
+  "software": {
+    "native_tests": 13,
+    "http_tests": 3,
+    "real_http_tests": 2,
+    "offline_chromium_pass": 4,
+    "widths": [
+      1440,
+      1280,
+      768,
+      390
+    ],
+    "local_http_scope": "Exact existing handler AST and work dependencies; unrelated economic and unused acquisition/O*NET imports excluded.",
+    "full_cli_local": false,
+    "browser_http_e2e": false,
+    "manual_accessibility": false,
+    "web_vitals": false,
+    "independent_acceptance": false
+  },
+  "private_archive": {
+    "receipt_sha256": "eb1d281acbd0812ae630aec24dec70acfc7dc194171c3364bd9ed0490bfccc13",
+    "patch_sha256": "690160eb3d69f290c985aa4c201ead5f4e05cb2c5806e3123b4589fba1846ee6",
+    "test_log_sha256": "76795495488fa576d18471c4517ff022a9a31513b84784ae1a4ffe10928ca744",
+    "exact_private_drive_readback": true,
+    "latest_data_catalog_unchanged": true,
+    "canonical_vault_implementation_retest": false
+  },
+  "postlab_obligations": 383,
+  "publication_authorized": false,
+  "limitations": [
+    "No individual assignment, inverse probabilities, current employment/sector weights, or cross-system task or technology eligibility.",
+    "Historical fine levels are candidate-only; broad levels are exploratory aggregate context, not robust backcast. 1,226 case-only candidates and four missing native labels preserved.",
+    "International tables not yet downloaded or row-level reconciled; do not promote official historical class relations to current task equivalences.",
+    "No full CLI/browser HTTP E2E, manual accessibility, Web Vitals, independent science/rights/security or user acceptance. No new gate, engine, recurring collection, admission, merge or publication."
+  ],
+  "ci": "PENDING_AT_WRITE"
+}

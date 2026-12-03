@@ -1,0 +1,2706 @@
+{
+  "id": "L01-L02-CONTEXT-20261201",
+  "status": "REVIEWED",
+  "date": "2026-12-01",
+  "reviewer": "Assistant — scoped private contextual projection and G2 interface replay",
+  "scope": "L01/L02 first private benchmark/action/task proposal projection, native provider-use exploration and G2 bidirectional navigation; no field eligibility, scientific admission or publication.",
+  "baseline_commit": "39aad619c59a875d615aef168df8fd546a59b671",
+  "next_milestone": "Deepen contextual capability validation and connect qualified G2 relations to G1 sector evidence and actual process/value-chain scenarios; independent review and release conditions unchanged.",
+  "dispositions": [
+    {
+      "id": "A1-PH01",
+      "status": "REVIEWED_OPEN",
+      "reason": "Usage and controlled trials do not identify complementarity.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A1-PH02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A1-PH03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A1-PH04; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A1-PH05; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A1-PH06; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A1-PH07; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A1-MO01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A1-MO02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A1-MO03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A1-MO04; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A1-DA01; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A1-DA02; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A1-DA03; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A1-DA04; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A1-DA05; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A1-DA06; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A1-DA07; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA08",
+      "status": "PROGRESSED",
+      "reason": "Native scoped usage projection integrated in G2; not firm adoption.",
+      "next_action": "Qualify provider usage rights and geographic selection; add further native metrics with denominator and scope, representative firm/task adoption and France crosswalk independently",
+      "evidence": [
+        {
+          "ref": "audits/l01_l02_context_20261201.json",
+          "criterion": "Exact archived O*NET and technological source payloads replayed; 150 separate benchmark configurations, 9 proposed action crosswalks, no occupational capability claim; G2 bidirectional local query and offline browser checks.",
+          "date": "2026-12-01",
+          "reviewer": "Assistant — local replay and scoped interface checks"
+        }
+      ]
+    },
+    {
+      "id": "A1-OU01",
+      "status": "REVIEWED_OPEN",
+      "reason": "No measured target-context hours; not inferable from a benchmark or pct.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU02",
+      "status": "REVIEWED_OPEN",
+      "reason": "No FTE calculation; target hours absent.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU03",
+      "status": "REVIEWED_OPEN",
+      "reason": "Full cost and economic threshold absent.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU04",
+      "status": "REVIEWED_OPEN",
+      "reason": "No recruitment inference.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU05",
+      "status": "REVIEWED_OPEN",
+      "reason": "No job retention/disappearance inference.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A2-PH01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A2-PH02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A2-PH03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A2-PH04; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A2-PH05; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A2-MO01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A2-MO02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A2-MO03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO04",
+      "status": "PROGRESSED",
+      "reason": "First typed contextual proposals and versioned benchmark read path executed, not verified workplace equivalence.",
+      "next_action": "Qualify detailed benchmark/task protocols, target context acceptance and independent field review; expand versioned evidence, calibrate only when comparable; process and G1 links remain open",
+      "evidence": [
+        {
+          "ref": "audits/l01_l02_context_20261201.json",
+          "criterion": "Exact archived O*NET and technological source payloads replayed; 150 separate benchmark configurations, 9 proposed action crosswalks, no occupational capability claim; G2 bidirectional local query and offline browser checks.",
+          "date": "2026-12-01",
+          "reviewer": "Assistant — local replay and scoped interface checks"
+        }
+      ]
+    },
+    {
+      "id": "A2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A2-DA01; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A2-DA02; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A2-DA03; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A2-DA04; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A2-DA05; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A2-OU01; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A2-OU02; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A2-OU03; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A3-PH01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A3-PH02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A3-PH03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A3-PH04; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A3-PH05; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A3-MO01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A3-MO02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A3-MO03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A3-DA01; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A3-DA02; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A3-DA03; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A3-DA04; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A3-DA05; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A3-DA06; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A3-OU01; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A3-OU02; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A3-OU03; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B1-PH01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B1-PH02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B1-PH03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B1-PH04; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B1-PH05; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B1-PH06; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B1-MO01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B1-MO02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B1-MO03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B1-MO04; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B1-DA01; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B1-DA02; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B1-DA03; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B1-DA04; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B1-DA05; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B1-DA06; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B1-DA07; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B1-OU01; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B1-OU02; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B1-OU03; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B1-OU04; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B1-OU05; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B2-PH01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B2-PH02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B2-PH03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B2-PH04; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B2-PH05; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B2-PH06; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B2-MO01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B2-MO02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B2-MO03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B2-MO04; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B2-MO05; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B2-DA01; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B2-DA02; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B2-DA03; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B2-DA04; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B2-DA05; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B2-DA06; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B2-OU01; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B3-PH01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B3-PH02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B3-PH03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B3-PH04; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B3-PH05; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B3-PH06; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B3-MO01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B3-MO02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B3-MO03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B3-MO04; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B3-DA01; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B3-DA02; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B3-DA03; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B3-DA04; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B3-DA05; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B3-OU01; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B3-OU02; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B3-OU03; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B3-OU04; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B4-PH01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B4-PH02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B4-PH03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B4-PH04; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B4-MO01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B4-MO02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B4-MO03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B4-MO04; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B4-MO05; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B4-DA01; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B4-DA02; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B4-DA03; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B4-DA04; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B4-DA05; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B4-DA06; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B4-DA07; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B4-OU01; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B4-OU02; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B4-OU03; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C1-PH01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C1-PH02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C1-PH03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH04",
+      "status": "REVIEWED_OPEN",
+      "reason": "No dependency estimate.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C1-PH05; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C1-PH06; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C1-MO01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C1-MO02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C1-MO03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C1-MO04; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C1-MO05; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C1-DA01; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C1-DA02; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C1-DA03; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C1-DA04; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C1-DA05; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C1-DA06; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C1-DA07; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C1-OU01; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C1-OU02; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C1-OU03; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C2-PH01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C2-PH02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C2-PH03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C2-PH04; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C2-PH05; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C2-MO01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C2-MO02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C2-MO03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C2-MO04; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C2-MO05; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C2-DA01; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C2-DA02; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C2-DA03; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C2-DA04; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C2-DA05; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C2-DA06; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C2-OU01; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C2-OU02; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C2-OU03; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C2-OU04; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C3-PH01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C3-PH02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C3-PH03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C3-PH04; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C3-MO01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C3-MO02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C3-MO03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C3-DA01; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C3-DA02; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C3-DA03; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C3-DA04; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C3-DA05; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C3-DA06; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C3-OU01; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C3-OU02; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C3-OU03; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D1-PH01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D1-PH02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D1-PH03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D1-PH04; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D1-PH05; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D1-PH06; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D1-PH07; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D1-PH08; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D1-PH09; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D1-MO01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D1-MO02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D1-MO03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D1-DA01; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D1-DA02; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D1-DA03; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D1-DA04; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D1-DA05; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D1-OU01; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D1-OU02; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D1-OU03; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D1-OU04; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D1-OU05; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D2-PH01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D2-PH02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D2-PH03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D2-PH04; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D2-PH05; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D2-PH06; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D2-PH07; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D2-MO01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D2-MO02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D2-MO03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D2-DA01; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D2-DA02; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D2-DA03; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D2-DA04; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D2-DA05; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D2-OU01; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D2-OU02; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D2-OU03; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D2-OU04; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D2-OU05; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "PB01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB01; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB02; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB03; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB04; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB05; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB06; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB07; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB08; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB09; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB10; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB11; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB12; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB13; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB14; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB15",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB15; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB16",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB16; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB17",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB17; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB18",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB18; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB19",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB19; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB20",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB20; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB21",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB21; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB22",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB22; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB23",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB23; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB24",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB24; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB25",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for PB25; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "EX01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for EX01; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for EX02; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for EX03; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for EX04; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for EX05; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A1; retain prior steps and trigger.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "A2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A2; retain prior steps and trigger.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "A3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for A3; retain prior steps and trigger.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B1; retain prior steps and trigger.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B2; retain prior steps and trigger.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B3; retain prior steps and trigger.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B4",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for B4; retain prior steps and trigger.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C1; retain prior steps and trigger.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C2; retain prior steps and trigger.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for C3; retain prior steps and trigger.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "D1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D1; retain prior steps and trigger.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "D2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for D2; retain prior steps and trigger.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "HA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for HA01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for HA02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for HA03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for HA04; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for HA05; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for HA06; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for HA07; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for HA08; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for HA09; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for HA10; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for HA11; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for HA12; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for HA13; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for HA14; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "S1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for S1; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for S2; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for S3; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S4",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for S4; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S5",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for S5; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S6",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for S6; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH01; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH04; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH05; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH06",
+      "status": "REVIEWED_OPEN",
+      "reason": "No comparable frontier time series or diffusion rate.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH07",
+      "status": "REVIEWED_OPEN",
+      "reason": "No competing technology displacement measure.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH08; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH09; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH10; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH11; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH12; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH13; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH14; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH15",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH15; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH16",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH16; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH17",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH17; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH18",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH18; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH19",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH19; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH20",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH20; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH21",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH21; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH22",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH22; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH23",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH23; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH24",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH24; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH25",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH25; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH26",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH26; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH27",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH27; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH28",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH28; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH29",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH29; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH30",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH30; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH31",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH31; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH32",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH32; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH33",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH33; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH34",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH34; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH35",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH35; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH36",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH36; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH37",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH37; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH38",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH38; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH39",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH39; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH40",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH40; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH41",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH41; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH42",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH42; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH43",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH43; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH44",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH44; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH45",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH45; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH46",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH46; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH47",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH47; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH48",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH48; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH49",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH49; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH50",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH50; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH51",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH51; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH52",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH52; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH53",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH53; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH54",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-PH54; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-OU01; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-OU02; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-OU03; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-OU04; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-OU05; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-OU06; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-OU07; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-OU08; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-OU09; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-OU10; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-OU11; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-OU12; retain prior steps and trigger.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP01",
+      "status": "REVIEWED_OPEN",
+      "reason": "No recursive progress causal identification.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-LP02; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-LP03; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-LP04; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-LP05; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-LP06; retain prior steps and trigger.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-SR01; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-SR02; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-SR03; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-SR04; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-SR05; retain prior steps and trigger.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-SR06; retain prior steps and trigger.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-AX01; retain prior steps and trigger.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-AX02; retain prior steps and trigger.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-AX03; retain prior steps and trigger.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-AX04; retain prior steps and trigger.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-AX05; retain prior steps and trigger.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-AX06; retain prior steps and trigger.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-AX07; retain prior steps and trigger.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scoped contextual linkage does not establish evidence for GAP02-AX08; retain prior steps and trigger.",
+      "next_action": "coverage_review",
+      "evidence": []
+    }
+  ]
+}

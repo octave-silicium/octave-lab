@@ -1,0 +1,64 @@
+{
+  "id": "ARCH-SW-001-A-VERIFIED",
+  "date": "2026-11-29",
+  "tested_commit": "17f85c0aa8b17abd9e609506f23d58bad15a160b",
+  "baseline_commit": "99bd3f652e1ed9ebec7165a4912cee967ee772d9",
+  "baseline_tree": "b15d234930785119c5c73897533b600bf74d1dec",
+  "run_url": "https://github.com/octave-silicium/octave-lab/actions/runs/46295673975",
+  "job_id": 141448965516,
+  "conclusion": "success",
+  "combined_tests": 807,
+  "new_map_tests": 9,
+  "combined_test_seconds": 61.531,
+  "job_seconds": 87,
+  "prior_run": {
+    "id": 46295229497,
+    "tests": 805,
+    "seconds": 102
+  },
+  "artifact": {
+    "id": 15323379912,
+    "digest": "sha256:6bd2a64da7124986546991303d4bc18070312cdb3fcc6c581c846ad96aa270b9",
+    "expires_at": "2026-12-29T18:32:27Z"
+  },
+  "map": {
+    "python_files": 239,
+    "parsed": 239,
+    "pipeline_modules": 138,
+    "all_import_edges": 530,
+    "pipeline_import_edges": 339,
+    "syntactic_call_sites": 2505,
+    "cycles": [
+      [
+        "pipeline.active_catalog",
+        "pipeline.explorer"
+      ],
+      [
+        "pipeline.work_explorer",
+        "pipeline.work_reverse"
+      ]
+    ],
+    "clone_groups_all": 5,
+    "clone_groups_pipeline": 3,
+    "network_indicator_files": 12,
+    "network_indicator_false_positives_corrected": 2,
+    "top_fanin": {
+      "economic_core": 48,
+      "economic_sector_structural": 25,
+      "work_graph": 21
+    }
+  },
+  "postlab_dispositions_validated": 383,
+  "postlab_entries_unchanged": true,
+  "pipeline_code_unchanged": true,
+  "collection_workflows_unchanged": 6,
+  "publication_block_verified": true,
+  "publication_authorized": false,
+  "limitations": [
+    "Static syntactic map, no runtime dependency trace or complete JS/YAML/data lineage analysis.",
+    "Import binding heuristic may miss dynamic imports or re-exports; no scope/shadowing analysis.",
+    "Exact body/signature clones do not imply semantic equivalence.",
+    "No empirical qualification, security certification, production deployment, or independent review.",
+    "Historical matrix C2 and source-specific migrations still pending."
+  ]
+}

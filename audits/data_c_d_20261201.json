@@ -1,0 +1,53 @@
+{
+  "id": "DATA-C-D-20261201",
+  "date": "2026-12-01",
+  "status": "RECOVERED_PATRIMONY_STORAGE_AND_RESTORE_VERIFIED",
+  "code_commit": "88c8f68cae36d4b7ead5ccf6adbac0bac590d765",
+  "ci_run": 46583695822,
+  "ci_status": "success",
+  "local_catalog_tests": 10,
+  "sources": 79,
+  "asset_references": 247,
+  "stored_references": 240,
+  "required_stored_references": 240,
+  "unique_objects": 49,
+  "g2_source_files": 7,
+  "g2_member_pins": 48,
+  "fap_exact_container": true,
+  "capital_change_exact_container": true,
+  "mmo_originals_exact": 3,
+  "public_snapshots_exact": 5,
+  "sealed_v3c_originals_exact": 9,
+  "native_candidates": 7,
+  "active_count": 0,
+  "g2_restored_databases": 2,
+  "sqlite_quick_check": "ok",
+  "foreign_key_violations": 0,
+  "g2_bridge_queries": {
+    "esco_search": true,
+    "esco_skills": true,
+    "fap_rome": true,
+    "mmo_series": true
+  },
+  "encrypted_backup_bytes": 179094155,
+  "encrypted_backup_sha256": "906948b4d37b8de946c90236e99fb5aff6dea0d6aad99c16ee0dd7598b15d7d7",
+  "private_backup_parts": 5,
+  "drive_readback_exact": true,
+  "drive_authenticated_decryption_exact": true,
+  "private_restore_manifest_readback_exact": true,
+  "private_restore_script_readback_exact": true,
+  "drive_owner_only": true,
+  "postlab_obligations_preserved": 383,
+  "nonstorage_references": {
+    "external_large_esco_local_api": 1,
+    "historical_receipt_only": 5,
+    "aggregate_fap_member_reference": 1
+  },
+  "limitations": [
+    "ESCO Local API remains external and metadata-verified only, not hashed; separate from archived CSV inputs.",
+    "Historical raw DPAE monthly, Eurostat size, ROME v462, O*NET 31.0 and task ratings not recovered in this tranche; no claim of storage or activation.",
+    "Technical staging is distinct from active scientific admission. No production service, new rights or publication authorization."
+  ],
+  "publication_authorized": false,
+  "production_deployed": false
+}

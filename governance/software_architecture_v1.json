@@ -1,0 +1,134 @@
+{
+  "id": "ARCH-SW-001-B",
+  "version": "1.0.0",
+  "baseline_commit": "a0c21bd3e92eb5c9068518176d9a3bd3c3df42aa",
+  "scope": "Logical modular boundaries for the local product; no production authorization",
+  "publication_authorized": false,
+  "decision": "MODULAR_MONOLITH",
+  "cycle_policy": "No static cross-module import SCCs in the pipeline after targeted separation. A future intentional exception requires explicit reviewed version of this contract.",
+  "protected_modules": [
+    {
+      "module": "pipeline.economic_core",
+      "allowed_pipeline_dependencies": []
+    },
+    {
+      "module": "pipeline.economic_calculations",
+      "allowed_pipeline_dependencies": [
+        "pipeline.economic_core"
+      ]
+    },
+    {
+      "module": "pipeline.economic_shared_state",
+      "allowed_pipeline_dependencies": [
+        "pipeline.economic_core"
+      ]
+    },
+    {
+      "module": "pipeline.work_query",
+      "allowed_pipeline_dependencies": []
+    }
+  ],
+  "forbidden_edges": [
+    {
+      "from": "pipeline.explorer_read",
+      "to": [
+        "pipeline.explorer",
+        "pipeline.active_catalog",
+        "pipeline.private_api"
+      ]
+    },
+    {
+      "from": "pipeline.active_catalog",
+      "to": [
+        "pipeline.explorer"
+      ]
+    },
+    {
+      "from": "pipeline.work_reverse",
+      "to": [
+        "pipeline.work_explorer"
+      ]
+    }
+  ],
+  "forbidden_indicators": [
+    "network",
+    "server",
+    "subprocess",
+    "database",
+    "dynamic_import"
+  ],
+  "contracts": [
+    {
+      "id": "SW-C01",
+      "boundary": "Sources/catalog → scientific domain",
+      "existing": [
+        "pipeline/data_observatory.py",
+        "pipeline/data_vault.py",
+        "pipeline/semantic_v4.py",
+        "pipeline/active_catalog.py"
+      ],
+      "rules": "Pin source, vintage, bytes/hash, native scope, units, rights and evidence; no silent substitution, no claim of equivalence or publication from successful ingestion.",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "SW-C02",
+      "boundary": "Scientific domain → calculations and shared economic state",
+      "existing": [
+        "pipeline/economic_core.py",
+        "pipeline/economic_calculations.py",
+        "pipeline/economic_shared_state.py"
+      ],
+      "rules": "Keep existing typed objects, stable IDs/revisions, exact numeric representations and canonical digests; preserve invariants and historical replay; pure core except existing explicit read of pinned registries.",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "SW-C03",
+      "boundary": "Domain → investigation/scenario orchestration",
+      "existing": [
+        "pipeline/economic_investigation.py",
+        "pipeline/economic_prospective.py",
+        "pipeline/economic_integrated_path.py",
+        "pipeline/economic_operating_path.py"
+      ],
+      "rules": "Explicit scope, scenario families, assumptions, coverage, uncertainty and model pins; no automatic equivalence or causal promotion; historical manifest digest unchanged.",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "SW-C04",
+      "boundary": "Read model → HTTP composition",
+      "existing": [
+        "pipeline/explorer_read.py",
+        "pipeline/explorer.py",
+        "pipeline/active_catalog.py",
+        "pipeline/work_query.py",
+        "pipeline/work_reverse.py"
+      ],
+      "rules": "Preserve existing explorer API 0.4.0, legacy imports, native IDs, query bounds and vintage matching. HTTP transport may depend on read models, not the reverse; no new routes or external access.",
+      "status": "IMPLEMENTED_LOCAL_TEST_PENDING"
+    },
+    {
+      "id": "SW-C05",
+      "boundary": "Investigation → delivery and rights",
+      "existing": [
+        "pipeline/data_governance.py",
+        "pipeline/limitations_audit.py"
+      ],
+      "rules": "Operation-specific rights and independent evidence checks at actual egress, fail closed. Internal, public and paid report are distinct. Existing source preconditions are not final permission.",
+      "status": "OPEN"
+    },
+    {
+      "id": "SW-C06",
+      "boundary": "Future network, company workspace and agents",
+      "existing": [
+        "pipeline/economic_contributions.py"
+      ],
+      "rules": "Identity and tenant separation, consent and withdrawal, versioned review and data lineage, explicit permissions outside the model, typed deterministic calls, budgets and safe failure; no client or contributor data until N0 and security qualified.",
+      "status": "OPEN"
+    }
+  ],
+  "compatibility": {
+    "rule": "Additive optional fields only after compatibility tests; breaking changes use explicit new contract version and adapter or migration. No rewriting historical receipts or hashes. Preserve native IDs, units, error semantics, provenance and denial states. New runtime dependency or persistence requires ADR, tests, cost and rollback evidence.",
+    "legacy_routes_version": "0.4.0",
+    "runtime_security_qualified": false
+  }
+}

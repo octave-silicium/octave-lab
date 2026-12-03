@@ -1,0 +1,482 @@
+{
+  "id": "V3E-TECHNOLOGY-DATA-STRATEGY-20261202",
+  "date": "2026-12-02",
+  "baseline_commit": "db395ecf9f74ce4a00350b362222715604833343",
+  "publication": "BLOCK_PUBLICATION",
+  "decision": "Owner approved full preceding response, plus maximal authorized automated collection and continuous freshness. Normative specification and initial technical slice; not completed worldwide inventory, admission, or production.",
+  "families": [
+    {
+      "modality": "PHYSICAL",
+      "id": "human_work",
+      "sources": [
+        "HubEgo-100K",
+        "Egocentric-100K",
+        "Human Archive HA-Ego-500",
+        "Ego-Exo4D"
+      ],
+      "existing_links": [
+        "M005",
+        "M010",
+        "M011",
+        "M013"
+      ],
+      "metrics": "Native episodes, actions, objects, tools, hands/forces if observed, sequence, duration and selection, environments, exceptions, annotation provenance; metadata first",
+      "limit": "Not paid-time denominator or representative workforce; personal data and commercial rights first",
+      "status": "CANDIDATE_FAMILY_NOT_ADMITTED"
+    },
+    {
+      "modality": "PHYSICAL",
+      "id": "human_robot_transfer",
+      "sources": [
+        "EgoVerse",
+        "EgoScale",
+        "EgoEngine"
+      ],
+      "existing_links": [
+        "M001",
+        "M004",
+        "M005",
+        "M006"
+      ],
+      "metrics": "Paired held-out tasks, embodiment mapping, quantity/diversity of data, training compute, annotations, interventions, cost, learning curves and negative transfer",
+      "limit": "Demonstrations not independent evaluations; transfer conditional on aligned tasks, no assumed exponential",
+      "status": "CANDIDATE_FAMILY_NOT_ADMITTED"
+    },
+    {
+      "modality": "PHYSICAL",
+      "id": "robot_demonstrations",
+      "sources": [
+        "AgiBot World including 2026",
+        "DROID",
+        "Open X-Embodiment"
+      ],
+      "existing_links": [
+        "M001",
+        "M004",
+        "M005"
+      ],
+      "metrics": "Native task vocabulary, robot hardware, sensors, trajectories, environments, action spaces, training splits",
+      "limit": "No competence or production outcome inferred from training counts",
+      "status": "CANDIDATE_FAMILY_NOT_ADMITTED"
+    },
+    {
+      "modality": "PHYSICAL",
+      "id": "capability_benchmarks",
+      "sources": [
+        "RoboArena",
+        "RoboChallenge",
+        "RoboDojo",
+        "AutoEval"
+      ],
+      "existing_links": [
+        "M001",
+        "M002",
+        "M004",
+        "M006"
+      ],
+      "metrics": "Held-out successes/failures, context, robot/harness/firmware, trials, interventions, throughput, uncertainty",
+      "limit": "Do not pool incompatible suites or equate lab with production",
+      "status": "CANDIDATE_FAMILY_NOT_ADMITTED"
+    },
+    {
+      "modality": "PHYSICAL",
+      "id": "operations",
+      "sources": [
+        "MoRoOp",
+        "NIST historical",
+        "actual field logs"
+      ],
+      "existing_links": [
+        "M014",
+        "M015",
+        "M016",
+        "M017",
+        "M020"
+      ],
+      "metrics": "Process chain, timestamps, quality, retries, queues, downtime, availability, intervention, boundaries",
+      "limit": "Generated demand distinct from observed action; experimental context not plant",
+      "status": "CANDIDATE_FAMILY_NOT_ADMITTED"
+    },
+    {
+      "modality": "PHYSICAL",
+      "id": "costs",
+      "sources": [
+        "Flynn",
+        "TED",
+        "DECP",
+        "integrators",
+        "maintenance records"
+      ],
+      "existing_links": [
+        "M003",
+        "M019",
+        "M024",
+        "M027",
+        "M028"
+      ],
+      "metrics": "Installed CAPEX, state energy, tariffs, human paid/active, consumables, failure/repair, life, accepted units",
+      "limit": "No double-count or stitched synthetic plant; same site/output/period or explicitly conditional",
+      "status": "CANDIDATE_FAMILY_NOT_ADMITTED"
+    },
+    {
+      "modality": "BOTH",
+      "id": "adoption",
+      "sources": [
+        "IFR",
+        "Eurostat",
+        "enterprise surveys",
+        "contracts"
+      ],
+      "existing_links": [
+        "M026",
+        "M028"
+      ],
+      "metrics": "Actual installation/usage, adoption by firm and task, cohort, vintage, denominator, abandonment",
+      "limit": "No causal displacement from stock or exposure",
+      "status": "CANDIDATE_FAMILY_NOT_ADMITTED"
+    },
+    {
+      "modality": "BOTH",
+      "id": "real_economic_effects",
+      "sources": [
+        "Insee",
+        "Dares",
+        "Urssaf",
+        "causal studies",
+        "enterprise data"
+      ],
+      "existing_links": [
+        "L05",
+        "L06",
+        "L07",
+        "L08",
+        "L09"
+      ],
+      "metrics": "Employment, pay, investment, costs, price, output, trade, demand, causal and longitudinal observations",
+      "limit": "No occupation substitution from one capability",
+      "status": "CANDIDATE_FAMILY_NOT_ADMITTED"
+    },
+    {
+      "modality": "DIGITAL",
+      "id": "model_progress",
+      "sources": [
+        "Epoch AI",
+        "Artificial Analysis",
+        "original technical reports"
+      ],
+      "existing_links": [
+        "M001",
+        "M003",
+        "M005"
+      ],
+      "metrics": "Model snapshots, performance/cost/latency/compute; tool access and scaffold",
+      "limit": "Terms, comparability and contamination checks",
+      "status": "CANDIDATE_FAMILY_NOT_ADMITTED"
+    },
+    {
+      "modality": "DIGITAL",
+      "id": "autonomy",
+      "sources": [
+        "METR TH1.1",
+        "TH2 and successors"
+      ],
+      "existing_links": [
+        "M001",
+        "M002",
+        "M006"
+      ],
+      "metrics": "Human baseline, horizon at specified success, end-to-end attempt duration, errors, budget, supervision",
+      "limit": "Human time not agent time, protocols not pooled",
+      "status": "CANDIDATE_FAMILY_NOT_ADMITTED"
+    },
+    {
+      "modality": "DIGITAL",
+      "id": "professional_work",
+      "sources": [
+        "GDPval v2",
+        "profession-specific benchmarks"
+      ],
+      "existing_links": [
+        "M001",
+        "M010",
+        "M011"
+      ],
+      "metrics": "Tasks, occupation, deliverables, rubrics, judge reliability, human vs agent",
+      "limit": "Test success not workplace adoption",
+      "status": "CANDIDATE_FAMILY_NOT_ADMITTED"
+    },
+    {
+      "modality": "DIGITAL",
+      "id": "software",
+      "sources": [
+        "SWE-bench Pro",
+        "real repositories"
+      ],
+      "existing_links": [
+        "M001",
+        "M002",
+        "M006",
+        "M017"
+      ],
+      "metrics": "Versions, issue resolution, independent tests and release, security, cost",
+      "limit": "Benchmark leakage, execution harness and review overhead",
+      "status": "CANDIDATE_FAMILY_NOT_ADMITTED"
+    },
+    {
+      "modality": "DIGITAL",
+      "id": "science_dry_lab",
+      "sources": [
+        "PaperBench",
+        "ScienceAgentBench",
+        "BixBench",
+        "LAB-Bench"
+      ],
+      "existing_links": [
+        "M001",
+        "M002",
+        "M005",
+        "M011"
+      ],
+      "metrics": "Literature, hypothesis, experimental design, code, data analysis, reproducibility, independent quality, wet-lab dependencies",
+      "limit": "No equation of reasoning or simulated result with experimental success",
+      "status": "CANDIDATE_FAMILY_NOT_ADMITTED"
+    },
+    {
+      "modality": "DIGITAL",
+      "id": "computer_use",
+      "sources": [
+        "Computer-use and GUI agent benchmarks"
+      ],
+      "existing_links": [
+        "M002",
+        "M004",
+        "M006",
+        "M011"
+      ],
+      "metrics": "Tools, access rights, software state, completion, failures, recovery and latency",
+      "limit": "Action success not end-to-end workflow",
+      "status": "CANDIDATE_FAMILY_NOT_ADMITTED"
+    },
+    {
+      "modality": "DIGITAL",
+      "id": "actual_usage",
+      "sources": [
+        "Anthropic Economic Index",
+        "authorized telemetry",
+        "usage studies"
+      ],
+      "existing_links": [
+        "M007",
+        "M008",
+        "M010"
+      ],
+      "metrics": "Native task IDs, geography, channels, use, automation vs augmentation labels, denominator",
+      "limit": "Provider users not entire labor force",
+      "status": "CANDIDATE_FAMILY_NOT_ADMITTED"
+    },
+    {
+      "modality": "DIGITAL",
+      "id": "human_ai_productivity",
+      "sources": [
+        "Controlled experiments and field studies"
+      ],
+      "existing_links": [
+        "M007",
+        "M008",
+        "M012",
+        "M013",
+        "M019"
+      ],
+      "metrics": "Matched unaided/assisted/agent, output and quality, paid time, selection, learning and heterogeneous effects",
+      "limit": "No causal claim outside identification",
+      "status": "CANDIDATE_FAMILY_NOT_ADMITTED"
+    },
+    {
+      "modality": "DIGITAL",
+      "id": "agent_economics",
+      "sources": [
+        "API invoices",
+        "published tariffs",
+        "tokens",
+        "compute",
+        "latency",
+        "retries",
+        "supervision"
+      ],
+      "existing_links": [
+        "M003",
+        "M017",
+        "M024",
+        "M027",
+        "M028"
+      ],
+      "metrics": "Metered costs vs price list, accepted deliverable, integration, oversight, security, avoided cash",
+      "limit": "Token price not TCO",
+      "status": "CANDIDATE_FAMILY_NOT_ADMITTED"
+    },
+    {
+      "modality": "DIGITAL",
+      "id": "recursive_rd",
+      "sources": [
+        "METR and laboratory research automation studies"
+      ],
+      "existing_links": [
+        "M002",
+        "M005",
+        "M006",
+        "M012"
+      ],
+      "metrics": "AI-assisted R&D time/cost, validated outputs, human oversight, compute/capital constraints",
+      "limit": "Conditional feedback only, no assumed recursive acceleration",
+      "status": "CANDIDATE_FAMILY_NOT_ADMITTED"
+    }
+  ],
+  "selection": {
+    "criteria": [
+      "Marginal coverage of actions/tasks/occupations/sectors",
+      "Measured technological frontier and costs",
+      "Learning and progress",
+      "Economic calibration",
+      "Uncertainty reduction",
+      "Discrimination of competing scenarios",
+      "Change detection",
+      "Decision and investigation quality"
+    ],
+    "constraints": [
+      "source independence and duplicate lineage",
+      "fresh observation vs publication vs revision",
+      "representativeness and task transfer",
+      "primary source and reproducibility",
+      "rights privacy confidentiality",
+      "maintenance cost and redundancy"
+    ],
+    "method": "For each investigation identify missing estimand, candidate alternatives, prior evidence and marginal value; record prioritized acquisition or justified rejection/deferral with next review trigger. No universal composite ranking or volume proxy; priority depends on question, loss and admissibility.",
+    "priority": "Current economic evidence path preserved. P0 metadata/annotations of HubEgo release 2 and transfer studies; P0 independent evaluation and current original digital task/cost datasets; continue installed cost, energy, human baseline, maintenance and quality. Full video only for justified authorized sampled analysis."
+  },
+  "human_machine_feedback": {
+    "steps": [
+      "observed human work",
+      "authorized training demonstrations",
+      "measured robot ability improvement",
+      "field deployment",
+      "new robot operational data",
+      "further learning and dated frontier"
+    ],
+    "condition": "Observe actual marginal data/compute and matched held-out performance, deployment selection, privacy, embodiment alignment; no causal or exponential assumption.",
+    "links": [
+      "M001",
+      "M002",
+      "M004",
+      "M005",
+      "M006",
+      "M007",
+      "M008",
+      "M010",
+      "M011",
+      "M012",
+      "M013",
+      "M024"
+    ],
+    "controls": [
+      "Distinguish raw/annotated/synthetic/curated demonstrations",
+      "human validation vs automatic annotation",
+      "annotation confidence, missingness and recording selection",
+      "paid work vs recorded clip duration; include off-camera/interruptions/preparation",
+      "no biometric identification or worker surveillance; restricted data stays private with permission and purpose limitation",
+      "training/testing leakage, task and hardware versions, context and transfer uncertainty"
+    ]
+  },
+  "architecture": {
+    "layers": [
+      "L01 Technologie",
+      "L02 Travail",
+      "L03 Opérations",
+      "L04 Organisation",
+      "L05 Entreprise et capital",
+      "L06 Marchés et concurrence",
+      "L07 Secteurs et territoires",
+      "L08 Travail et macroéconomie",
+      "L09 Validation empirique et prospective (transversal)"
+    ],
+    "engines": [
+      "E01 Economic Knowledge Graph — typed native assertions, bidirectional and provenance",
+      "E02 Shock Propagation — conditional propagation orders and constraints",
+      "E03 Economic Anomaly Detector — comparable vintages, breaks, no attribution",
+      "E04 Counterfactual — matched alternatives, non-identifiable refusal",
+      "E05 Value Capture — reconciled costs, prices, incomes, no double count",
+      "E06 Early Warning — signals, revision, competing scenarios, dated backtests"
+    ],
+    "example": "Plumbing: observe tools, gestures, constraints and exceptions; match robot capabilities in manipulation/force/vision; reconstruct diagnosis, prep, intervention, safety/verification, travel, parts and customer relation; compare human/specialized robot/generalist/hybrid on equivalent accepted intervention and cost; propagate demand, prices, artisan firm structure, concentration, skills and income under explicit assumptions. No universal percent automatable. Re-run affected investigations on qualified new evidence."
+  },
+  "automation": {
+    "principles": [
+      "official APIs, feeds and versioned files first; no bypass of gated sources",
+      "machine metadata discovery separated from actual observations, acquisition, rights, qualification and explicit admission",
+      "version pin, immutable content hashes, delta, schema, native keys, coverage, revisions and reproducible point-in-time",
+      "source calendar plus daily rapid release/price/benchmark checks, weekly research/robotics and tariff review, monthly deployment, quarterly adoption and annual structural data; event triggers",
+      "durable queue, retries/backoff and rate limits, last attempt/success and actual observation coverage, no stale output treated as current",
+      "dependency impact on assertions/parameters/analyses, targeted invalidation/replay only after qualification, scenario version and correction history",
+      "human approval for ambiguity, restricted rights, cost or publication, never promote on news",
+      "monitor coverage by materiality and actual successful refresh, detection lag, overdue, failure rate, unresolved rights and manual queue; no invented service level"
+    ],
+    "implemented": {
+      "registry": "governance/refresh_sources.json",
+      "legacy_entries": 14,
+      "candidate_metadata_entries": 6,
+      "code": "pipeline/data_observatory.py --technology-metadata",
+      "tests": "tests/test_data_observatory.py (8 new fixture tests)",
+      "workflow": "existing data-observatory.yml amended on draft integration branch; scheduled execution requires default branch deployment, not performed",
+      "candidate_sources": [
+        "HubEgo",
+        "Egocentric-100K",
+        "AgiBotWorld2026",
+        "GDPval",
+        "Flynn Crossref",
+        "Flynn Zenodo"
+      ],
+      "status": "SCOPED_FIXTURE_CI_PASS_NOT_DEPLOYED",
+      "limit": "No full original acquisition through these endpoints, no live confirmation, no durable state or auto-pin, comparison only against explicit optional fingerprint. Public metadata only; no private data, secrets or videos.",
+      "ci": {
+        "tested_commit": "a9bff59cd097b6787d4ad357ab91f31d06d6966b",
+        "postlab_run": 46788145786,
+        "data_run": 46788145731,
+        "job": 143143371946,
+        "success": true,
+        "observatory_tests": 13,
+        "new_technology_tests": 8,
+        "log_reviewed": true,
+        "live_calls_validated": false
+      }
+    },
+    "future": "Extend candidate routes and native adapters inside existing DATA-002/DATA-REFRESH/DATA-VAULT/DATA-MAINTENANCE; durable private scheduler, historical comparison, admission queue, dependency-aware reruns, observability and alert delivery. Manual route for access blocked; request original from owner. Never guarantee zero lag."
+  },
+  "flynn_reception": {
+    "status": "OWNER_ORIGINALS_ARCHIVED_AND_FIRST_NATIVE_CSV_REPLAY_PRIOR_TURN",
+    "doi": "10.5281/zenodo.19180972",
+    "paper_doi": "10.3390/data11050101",
+    "period": "2025, staged commissioning",
+    "license": "CC BY 4.0 stated by paper and package; final output rights review pending",
+    "scope": "Four asset native CSV ALL sums prior turn; no independent Parquet replay, publisher hash or accepted output, no transfer or admission."
+  },
+  "preservation": {
+    "processes": 9,
+    "unknown_fields": 140,
+    "filled": 0,
+    "obligations": 383,
+    "new_engine": false,
+    "new_gate": false,
+    "merge": false,
+    "readback": {
+      "historical_sources_unchanged": true,
+      "all_383_ids_labels_status_steps_prior_evidence_preserved": true,
+      "receipt_unique": 383,
+      "changed_rows": [
+        "A1-MO04",
+        "A1-DA08",
+        "A2-MO04"
+      ],
+      "seven_docs_verified": true
+    }
+  },
+  "next": "Complete targeted CI, obtain current HubEgo annotations and primary transfer-study protocols, qualify Flynn native energy and rights, acquire installed cost/human/maintenance/quality, extend digital work evaluations and monitor endpoints. Existing G3.3/adoption/demand/propagation/G1-G2/V4 sequence retained."
+}

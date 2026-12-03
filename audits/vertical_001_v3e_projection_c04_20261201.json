@@ -1,0 +1,75 @@
+{
+  "id": "V3E-PROJECTION-C04-20261201",
+  "date": "2026-12-01",
+  "study": "VERTICAL-001",
+  "phase": "V3e",
+  "baseline_commit": "405dc45b143432b489bb5c1517e093572ad6623a",
+  "status": "SCOPED_PRIVATE_PROJECTION_REVIEW_TESTED",
+  "input_archive_sha256": "394a6a1be73bd6c20c02b7a8baaaf63fec718b364adb7c601c280dc29ecf384c",
+  "dossier_sha256": "152ea5dff43621becc6c228187026a71e2273ac342e51799817fd06fb3e7e7f7",
+  "scenario_sha256": "fda1e3e7754e63893d8564409af954dc1d8d12a8a5d61dabc744cfc8401e7b55",
+  "projection_contract_version": "1.0.0",
+  "projection_sha256": "96ec67738822c75731970b615a98bf23ce0de971c01b2bfcfdccb7bbcc7153a0",
+  "rights_snapshot_sha256": "2f8f7fbe4603c98cf0be2cd4f07261b0ab6019ecd0d3b05971702f6906824c2d",
+  "candidate_archive_sha256": "893e02e670b7269d8ddb8a0c0d43d1975718202b759d382c7c32a2f7718aaff5",
+  "candidate_archive_bytes": 18541,
+  "private_archive_readback_verified": true,
+  "zip_crc_passed": true,
+  "review_html_sha256": "6a4af13d7ddc16224f9ac77429566b88d130e2fb22f65bcc99ad5915778ee85f",
+  "code_sha256": {
+    "projection.py": "bd2dc22693616ae28534b4e4fc261e03eafa4a99c1ddd694bf09dcf0e2283f13",
+    "test_projection.py": "65145b33863f4a971edb0fc0509a59f3b05fdb6622f2eb03897ebfeb91c95170",
+    "browser_review.py": "33043a301622e0985221098fd658a02b6ff8fe0654554a9d05b646765834f5db"
+  },
+  "scope": {
+    "review_claim_ids": [
+      "C04"
+    ],
+    "other_claim_ids_denied": 7,
+    "scenario_cases": 8,
+    "sensitivity_points": 21,
+    "observed_data_included": false,
+    "release_mode": "ALWAYS_DENY",
+    "all_eight_claims_remain_blocked": true
+  },
+  "tests": {
+    "local_projection_tests_passed": 13,
+    "local_projection_tests_total": 13,
+    "offline_browser_renders": 8,
+    "schemes": [
+      "dark",
+      "light"
+    ],
+    "widths": [
+      1440,
+      1280,
+      768,
+      390
+    ],
+    "page_overflow_detected": 0,
+    "external_requests_detected": 0,
+    "case_keyboard_toggle_passed": 8,
+    "initial_skip_focus_passed": 8,
+    "skip_target_activation": "NOT_TESTED",
+    "http_e2e": "NOT_RUN",
+    "web_vitals": "NOT_MEASURED",
+    "manual_visual_inspection": "Desktop light and dark plus earlier mobile dark iteration; not independent design review"
+  },
+  "controls": [
+    "Verify pinned input archive, canonical dossier, rights snapshot and scenario receipt before projecting",
+    "Explicit single-claim scope C04; reject unknown or widened scope and any changed rights state",
+    "Allowlist typed finite numeric fields and fixed scenario IDs; no copy of arbitrary private dossier text, metadata or source paths",
+    "Verify exact projection digest before rendering, reject injected or modified fields",
+    "Generate a fresh local HTML file, never overwrite; no raw source/dossier copy, external requests or script; independent release always denied"
+  ],
+  "publication_authorized": false,
+  "causal_identification": "NOT_IDENTIFIED",
+  "ux_gate_promoted": false,
+  "limitations": [
+    "Only C04 fictional scenario review. Not a complete public V4, no observed-data claim cleared, no dynamic parameter recalculation in this candidate.",
+    "Private artifact, not security isolation or public hosting qualification. HTML can be copied by an operator; no automatic deployment and no release mechanism granted.",
+    "Actual HTTP E2E, manual accessibility, Web Vitals, independent scientific/design/security/legal review, source-specific rights and approval open.",
+    "Original raw-data replay not performed; no new model, data collection or commercial validation.",
+    "Prior CI failure 46561050821 involved live O*NET retrieval in two existing setup groups. Subsequent 46561919567 passed 845 tests; hermetic fixture refactor remains open."
+  ]
+}

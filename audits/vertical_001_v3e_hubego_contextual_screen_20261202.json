@@ -1,0 +1,342 @@
+{
+  "id": "V3E-HUBEGO-CONTEXTUAL-SCREEN-20261202",
+  "date": "2026-12-02",
+  "status": "EMPIRICAL_CANDIDATE_TRIAGE_IMPLEMENTED_NOT_ADMITTED",
+  "baseline_commit": "87ded7b693f3f22a7edf13efab2feb89d824addc",
+  "architecture": "Existing METH-003 Work Actions/Crosswalk, L01/L02/E01; offline proposal helper, no second graph or public API integration.",
+  "sources": {
+    "hubego": "HubEgo-100K, Hub Labs (Hub Data, Inc.), https://huggingface.co/datasets/HubLabs/HubEgo-100K, CC BY 4.0; release 2 consistent with prior audits; exact revision and independent standard reader pending",
+    "benchmarks": [
+      "arXiv:2602.16710v1 (EgoScale, section 3.4)",
+      "arXiv:2606.12604v1 (EgoEngine, Table 3)"
+    ],
+    "onet": {
+      "reference_version": "31.0, US",
+      "official_profiles": [
+        "https://www.onetonline.org/link/details/51-6011.00",
+        "https://www.onetonline.org/search/task/choose/47-2152.00"
+      ],
+      "attribution": "Includes information from the O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), under CC BY 4.0. O*NET is a trademark of USDOL/ETA. Octave Lab has reorganized the data; USDOL/ETA has not approved, endorsed or tested these modifications.",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "native_rows": "BLOCKED — DNS and direct file download failed; prior graph audit is not local native table possession. Occupation references verified, no task identity resolved in this run; resolver refuses unknown, mismatched version or nonunique targets."
+    }
+  },
+  "replay": {
+    "scope": "Lexical proposal triage only. Selected rules and contexts are analyst choices, not validated semantic mappings. No prevalence/automation/paid-time inference. States across rules may overlap. Nonmatches are not negatives. No source-to-native ONET join; graph fetch blocked.",
+    "source_hashes": {
+      "catalog": "c2cfef8dace77991fde6f1fe3746f7d50eb21235cb458a271d2ff7fb2ad388fa",
+      "subtasks": "51eb0e5d663def796735a3f6ac86a9d4aae8bf326eaab2a18829a6b606b61279",
+      "occurrences": "45f954711a31d0cc985493c471c02f44e7f4451dffd6e66121b8f2a358b75684"
+    },
+    "total_occurrences": 2973402,
+    "total_dictionary": 892465,
+    "total_episodes": 124991,
+    "total_hours": 20113.11433928577,
+    "rules": {
+      "shirt-fold": {
+        "dictionary_signals": 1287,
+        "dictionary_signals_referenced": 1287,
+        "occurrences_with_signal": 6625,
+        "states": {
+          "ACTION_CANDIDATE": {
+            "occurrences": 4095,
+            "clipped_hours": 32.26706381722223,
+            "distinct_episodes": 760,
+            "distinct_labels": 758
+          },
+          "CONTEXT_UNRESOLVED": {
+            "occurrences": 1482,
+            "clipped_hours": 12.00859062222222,
+            "distinct_episodes": 266,
+            "distinct_labels": 297
+          },
+          "RELATED_UNRESOLVED": {
+            "occurrences": 1048,
+            "clipped_hours": 7.898306764351852,
+            "distinct_episodes": 325,
+            "distinct_labels": 397
+          }
+        },
+        "contexts": {
+          "Commercial laundry floor": {
+            "occurrences": 4067,
+            "clipped_hours": 32.10900826166667
+          },
+          "Garment & shoe workshop": {
+            "occurrences": 28,
+            "clipped_hours": 0.15805555555555556
+          }
+        },
+        "refined": {
+          "CONTEXT_UNRESOLVED": {
+            "occurrences": 1482,
+            "clipped_hours": 12.00859062222222,
+            "distinct_episodes": 266
+          },
+          "OBJECT_OR_GOAL_UNRESOLVED": {
+            "occurrences": 2047,
+            "clipped_hours": 15.152851226111114,
+            "distinct_episodes": 624
+          },
+          "RELATED_UNRESOLVED": {
+            "occurrences": 1048,
+            "clipped_hours": 7.898306764351852,
+            "distinct_episodes": 325
+          },
+          "SPECIFIC_OBJECT_OR_GOAL_SIGNAL": {
+            "occurrences": 2048,
+            "clipped_hours": 17.114212591111112,
+            "distinct_episodes": 475
+          }
+        }
+      },
+      "bottle-cap-unscrew": {
+        "dictionary_signals": 9,
+        "dictionary_signals_referenced": 9,
+        "occurrences_with_signal": 21,
+        "states": {
+          "ACTION_CANDIDATE": {
+            "occurrences": 14,
+            "clipped_hours": 0.043915277777777775,
+            "distinct_episodes": 9,
+            "distinct_labels": 4
+          },
+          "RELATED_UNRESOLVED": {
+            "occurrences": 7,
+            "clipped_hours": 0.021666666666666667,
+            "distinct_episodes": 7,
+            "distinct_labels": 5
+          }
+        },
+        "contexts": {
+          "Farm & grounds crew work": {
+            "occurrences": 1,
+            "clipped_hours": 0.0038888888888888888
+          },
+          "Laboratory bench work": {
+            "occurrences": 1,
+            "clipped_hours": 0.0030555555555555557
+          },
+          "Office, mailroom & IT hardware work": {
+            "occurrences": 1,
+            "clipped_hours": 0.0011111111111111111
+          },
+          "Recycling & waste sorting": {
+            "occurrences": 10,
+            "clipped_hours": 0.035214722222222224
+          },
+          "Restaurant, cafÃ© & bar staff work": {
+            "occurrences": 1,
+            "clipped_hours": 0.0006450000000000001
+          }
+        },
+        "refined": {
+          "OBJECT_OR_GOAL_UNRESOLVED": {
+            "occurrences": 13,
+            "clipped_hours": 0.04002638888888889,
+            "distinct_episodes": 8
+          },
+          "RELATED_UNRESOLVED": {
+            "occurrences": 7,
+            "clipped_hours": 0.021666666666666667,
+            "distinct_episodes": 7
+          },
+          "SPECIFIC_OBJECT_OR_GOAL_SIGNAL": {
+            "occurrences": 1,
+            "clipped_hours": 0.0038888888888888888,
+            "distinct_episodes": 1
+          }
+        }
+      },
+      "plumbing-rotation": {
+        "dictionary_signals": 2010,
+        "dictionary_signals_referenced": 2010,
+        "occurrences_with_signal": 5977,
+        "states": {
+          "CONTEXT_UNRESOLVED": {
+            "occurrences": 4579,
+            "clipped_hours": 47.54312284148147,
+            "distinct_episodes": 1771,
+            "distinct_labels": 1256
+          },
+          "NO_MATCHED_BENCHMARK": {
+            "occurrences": 1126,
+            "clipped_hours": 11.721672961851853,
+            "distinct_episodes": 473,
+            "distinct_labels": 604
+          },
+          "RELATED_UNRESOLVED": {
+            "occurrences": 272,
+            "clipped_hours": 2.756374650277778,
+            "distinct_episodes": 238,
+            "distinct_labels": 213
+          }
+        },
+        "contexts": {
+          "Building systems trades": {
+            "occurrences": 776,
+            "clipped_hours": 8.243023715462964
+          },
+          "Sink, shower & toilet fixes": {
+            "occurrences": 350,
+            "clipped_hours": 3.4786492463888887
+          }
+        },
+        "refined": {
+          "CONTEXT_UNRESOLVED": {
+            "occurrences": 4579,
+            "clipped_hours": 47.54312284148147,
+            "distinct_episodes": 1771
+          },
+          "OBJECT_CONTEXT_UNRESOLVED": {
+            "occurrences": 876,
+            "clipped_hours": 9.694763681296298,
+            "distinct_episodes": 379
+          },
+          "PLUMBING_CUE_NO_MATCHED_BENCHMARK": {
+            "occurrences": 220,
+            "clipped_hours": 1.7455662249999997,
+            "distinct_episodes": 120
+          },
+          "RELATED_UNRESOLVED": {
+            "occurrences": 272,
+            "clipped_hours": 2.756374650277778,
+            "distinct_episodes": 238
+          },
+          "RIVAL_OBJECT_CONTEXT": {
+            "occurrences": 30,
+            "clipped_hours": 0.28134305555555555,
+            "distinct_episodes": 19
+          }
+        }
+      },
+      "hammer-nail": {
+        "dictionary_signals": 509,
+        "dictionary_signals_referenced": 509,
+        "occurrences_with_signal": 2609,
+        "states": {
+          "ACTION_CANDIDATE": {
+            "occurrences": 1444,
+            "clipped_hours": 11.79264166194445,
+            "distinct_episodes": 324,
+            "distinct_labels": 268
+          },
+          "CONTEXT_UNRESOLVED": {
+            "occurrences": 958,
+            "clipped_hours": 6.65640911648148,
+            "distinct_episodes": 217,
+            "distinct_labels": 225
+          },
+          "RELATED_UNRESOLVED": {
+            "occurrences": 207,
+            "clipped_hours": 1.2222507407407408,
+            "distinct_episodes": 125,
+            "distinct_labels": 78
+          }
+        },
+        "contexts": {
+          "Building site & renovation crew": {
+            "occurrences": 197,
+            "clipped_hours": 0.819871481111111
+          },
+          "Carpentry, upholstery & furniture making": {
+            "occurrences": 1247,
+            "clipped_hours": 10.972770180833336
+          }
+        },
+        "refined": {
+          "CONTEXT_UNRESOLVED": {
+            "occurrences": 958,
+            "clipped_hours": 6.65640911648148,
+            "distinct_episodes": 217
+          },
+          "OBJECT_OR_GOAL_UNRESOLVED": {
+            "occurrences": 847,
+            "clipped_hours": 6.230739814444444,
+            "distinct_episodes": 226
+          },
+          "RELATED_UNRESOLVED": {
+            "occurrences": 207,
+            "clipped_hours": 1.2222507407407408,
+            "distinct_episodes": 125
+          },
+          "SPECIFIC_OBJECT_OR_GOAL_SIGNAL": {
+            "occurrences": 597,
+            "clipped_hours": 5.561901847499999,
+            "distinct_episodes": 188
+          }
+        }
+      }
+    },
+    "cross_rule_signal_labels": 0,
+    "cross_rule_signal_occurrences": 0,
+    "native_onet_task_ids_resolved": 0,
+    "automation_score": null,
+    "target_calibration": false
+  },
+  "review": {
+    "method": "Four analyst-selected, deliberately narrow rule families; two-stage verb/object/context triage over full dictionary and occurrences. Lexical signals do not imply semantic equivalence; missing signal does not imply absence. Four rules are not representative of all work. Clipped sums are time of automatically annotated segments, not paid time or capacity. Source labels and explicit object cues remain imperfect.",
+    "sample": "117 stratified label samples inspected during rule development, not independent gold labels; no precision/recall claim. Rival examples in broad building context include vehicle/industrial equipment objects; second stage explicitly records uncertainty and rival context. Selected cases are adversarial fixtures, not holdout validation.",
+    "specific_candidates": {
+      "shirt_fold": 2048,
+      "water_bottle_unscrew": 1,
+      "hammer_nail_explicit_goal": 597,
+      "plumbing_cue_no_benchmark": 220,
+      "plumbing_rival_context": 30,
+      "plumbing_unresolved_object": 876
+    },
+    "benchmark_boundary": "EgoScale one-shot shirt folding and bottle opening conditional on aligned data and robot/platform protocol; EgoEngine hammer task limited to four-task robot study. No transfer from bottle cap rotation to pipe tightening/loosening, no field quality, torque, access, safety, cycle or economics inferred.",
+    "target_requirements": {
+      "shirt": [
+        "initial garment configuration",
+        "acceptance and quality",
+        "workspace and embodiment",
+        "cycle time and failure recovery"
+      ],
+      "bottle": [
+        "thread geometry",
+        "torque and grip",
+        "object immobilization",
+        "full removal"
+      ],
+      "plumbing": [
+        "joint type/access",
+        "torque and force",
+        "isolation/leak testing",
+        "site safety and acceptance"
+      ],
+      "hammer": [
+        "tool/nail geometry",
+        "impact energy/substrate",
+        "holding/alignment",
+        "depth and damage acceptance"
+      ]
+    }
+  },
+  "implementation": {
+    "module": "pipeline/work_action_screen.py",
+    "tests": "tests/test_work_action_screen.py",
+    "module_blob": "8e18479bf15dbcaf9fc7dcf4441da4650e0eb210",
+    "tests_blob": "415e46997a693e1e1a533a6dff5c636f936b0592",
+    "module_sha256": "d027d808a58d0f20f51852bc27e724584854573051e0adcfd22efc84f2bcbb43",
+    "tests_sha256": "831a02cc7858edd65527f80aa76965fc48ed0dcddff8494040810d6a7820ed9f",
+    "replay_sha256": "9406b6c7d866afa3bf52cd3105cbdb48778edaadc75e9384e0acf8b8a154286c",
+    "result_sha256": "f5c538cf98468a7fde4b73d04eac6a3ae1c31ab88ba73b245dc18247fa634983",
+    "test_result": "8 local unittest methods passed incl native existing Crosswalk contract on synthetic graph, explicit abstention, missing evidence, ambiguity and rival context. Existing work_actions.py exact Git blob a37031f62b5d4afb2561983cf3a471cb437da16f reproduced locally. Repo readback exact blob IDs. First stage identical between runs; refined output not independently replayed. Drive code/test raw readback exact; replay and result metadata checked, result fetched; full CI not run.",
+    "private_archive": "Replay script, two aggregate outputs, module and tests archived privately; no raw identifiers/free text exposed."
+  },
+  "limits": {
+    "target_fields_null": 140,
+    "processes": 9,
+    "obligations": 383,
+    "canonical_admission": false,
+    "actual_native_crosswalks_created": 0,
+    "independent_semantic_validation": false,
+    "field_transfer": false,
+    "calibration": false,
+    "full_ci": false,
+    "merge": false,
+    "deployment": false,
+    "next": "Acquire exact O*NET 31.0 native CSV archive if not locally retrievable, verify against prior manifests and resolve target task IDs; obtain ESCO/ROME mappings separately without geography transfer. Stratified independent semantic review, adverse cases and empirical field evidence per missing dimension. Then wire reviewed candidate links to existing G2/G3.3; continue digital evidence, economics, adoption, demand and V4. No automatic score or release."
+  }
+}

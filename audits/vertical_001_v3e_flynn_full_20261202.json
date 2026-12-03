@@ -1,0 +1,115 @@
+{
+  "id": "V3E-FLYNN-FULL-20261202",
+  "date": "2026-12-02",
+  "status": "FULL_CSV_AND_PARQUET_FOOTER_REPLAY_NOT_ADMITTED",
+  "baseline_commit": "c100930f498b44548ecd1e9a094ee3eb4a3a0972",
+  "source": {
+    "doi": "10.3390/data11050101",
+    "dataset_doi": "10.5281/zenodo.19180972",
+    "archive_sha256": "710f09609955f6037c2784d18640201bd47669db06d556f5ef23403e0d56fd2a",
+    "publisher_digest_live": "BLOCKED",
+    "license": "CC BY 4.0 in descriptor, README and LICENSE; attribution and change identification required; no redistribution or canonical admission in this tranche",
+    "observation_start": "2024-12-31 07:30:00 UTC",
+    "observation_end": "2025-12-31 23:45:00 UTC"
+  },
+  "replay": {
+    "assets": 43,
+    "streams": 172,
+    "csv_partitions": 10943,
+    "parquet_footer_checks": 10943,
+    "rows": 4103703,
+    "all_windows": 1039873,
+    "native_reliable_all": 1016182,
+    "native_reliable_rows": 3792245,
+    "strict_each_phase80": 798938,
+    "strict_each_phase100": 762902,
+    "native_flag_masks_phase80": 217244,
+    "native_flag_masks_phase100": 253280,
+    "missing_phase_windows": 55789,
+    "nonfinite_avg_power": 234998,
+    "nonfinite_avg_with_positive_reliable_seconds": 0,
+    "energy_all_kwh": 2958571.204304088,
+    "publisher_energy_all_kwh": 2958571.2043040264,
+    "mean_coverage_pct": 99.9948558889189,
+    "mean_native_reliable_coverage_pct": 97.8677272235274,
+    "checks_zero": [
+      "duplicate_keys",
+      "path_key_mismatch",
+      "invalid_phase",
+      "invalid_coverage",
+      "nonfinite_core",
+      "demand_mismatch",
+      "coverage_identity_mismatch",
+      "flag_mismatch",
+      "rollup_energy_mismatch",
+      "rollup_coverage_mismatch",
+      "rollup_avg_mismatch",
+      "no_all",
+      "parquet_row_count_mismatch",
+      "parquet_schema_name_order_mismatch"
+    ],
+    "parquet_scope": "Read Thrift Compact footer metadata using standard thrift library, magic, footer boundary, row count and 17 schema field names/order; no data-page decompression, no value or full type comparison. PyArrow/Polars/DuckDB absent; installation unavailable.",
+    "strict_policy": "Require all three L1/L2/L3 rows and >=720 or >=900 reliable seconds separately (numerical tolerance 1e-8); conditional subsets not correction or evidence of robot uptime. Native flag saturates sum. Native vs strict mask = 217244/1016182. Counter sums omit zeros; per-asset checks explicitly retained.",
+    "tests": "6 local scoped tests passed including archive identity, publication counts, zero checks, footer negative examples, quality subset relation and metadata. One ResourceWarning for unclosed file in test; no full CI or independent reviewer.",
+    "script_sha256": "39ac18c2a74869a8399f34861c71d5d1119c228842ce320b546a18e6f52286ee",
+    "results_sha256": "1765355c6c1ccbbab4a43911905f7983d542ea5833dade94c00c26cdfe9c2d2b",
+    "private_bundle_sha256": "443b276d2500e6dbca60b8a8a2df5d230d0966bb9ed32c4643eba49da7ae3ebe",
+    "private_bundle_return_verified": true
+  },
+  "metadata": {
+    "asset_list_rows": 43,
+    "asset_id_exact_match": true,
+    "edge_rows": 67,
+    "unique_edges": 67,
+    "electrical_edges_by_author_filter": 66,
+    "excluded_context_edge": "p_f -> pr_f, press_cell_robot_integration; not proof of inclusion or exclusion in metered boundary",
+    "quality_log_rows": 24,
+    "quality_log_assets": 18,
+    "pr_k_quality_log_records": 0,
+    "schema_rows": 17,
+    "notes": [
+      "All four documented metadata CSVs are present; initial inventory mistakenly excluded CSV extension. No missing metadata assertion.",
+      "p_k labelled Press_Main in metadata, Press Main and Robot in article; p_f labelled Press_IntegratedAutomationCell and has context edge to pr_f. Keep combined cell/robot boundary nonidentified; do not sum overlapping meters.",
+      "No pr_k anomaly record does not establish phase validity; strict coverage sensitivity remains. Native topology report not independently replayed."
+    ]
+  },
+  "parallel_discovery": [
+    {
+      "source": "HubEgo-100K",
+      "url": "https://huggingface.co/datasets/HubLabs/HubEgo-100K",
+      "status": "native gated catalog still inaccessible; request legitimate owner-supplied catalog.parquet only, no video collection"
+    },
+    {
+      "source": "EgoScale",
+      "url": "https://arxiv.org/abs/2602.16710",
+      "status": "primary abstract identified, exact PDF still requested"
+    },
+    {
+      "source": "EgoEngine",
+      "url": "https://arxiv.org/abs/2606.12604v1",
+      "status": "primary abstract reviewed, exact PDF still requested"
+    },
+    {
+      "source": "METR TH2",
+      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "status": "primary report methodology checked: TH1.1 222 tasks, TH2 36 tasks/12 families, MirrorCode 75 tasks; new baselines allow Sonnet 5 and direct human measurements used for only 9% of new estimates as stated. Published figure JSON link inaccessible; no new run bytes."
+    },
+    {
+      "source": "GDPval",
+      "url": "https://huggingface.co/datasets/openai/gdpval",
+      "status": "v2 rubrics/deliverables release identified; no native bytes acquired or rights review complete"
+    }
+  ],
+  "limits": {
+    "target_fields_null": 140,
+    "processes": 9,
+    "obligations": 383,
+    "canonical_admission": false,
+    "calibration": false,
+    "independent_validation": false,
+    "gate_promoted": false,
+    "merge": false,
+    "deployment": false,
+    "next": "Native Parquet value comparison with standard reader, topology/quality event reconciliation and publisher digest; qualify exact target matched throughput/quality/labor/price. Obtain HubEgo catalog and transfer PDFs and current digital native data; existing G3.3/adoption/demand/propagation/V4 sequence, no new engine."
+  }
+}

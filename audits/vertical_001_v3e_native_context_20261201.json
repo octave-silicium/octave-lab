@@ -1,0 +1,87 @@
+{
+  "id": "V3E-NATIVE-CONTEXT-20261201",
+  "date": "2026-12-01",
+  "status": "SCOPED_LOCAL_HTTP_PASS",
+  "baseline_commit": "260165623faf3096905b4c96d7d8690cb671e085",
+  "prior_ci": {
+    "run_id": 46614994533,
+    "conclusion": "success"
+  },
+  "recovered_base": {
+    "catalog_sha256": "5c973ff3da6080eb0f413b8c5c236432f8a4ec9ab0236cd579187c1c89dfbcee",
+    "encrypted_sha256": "506903c9a3dff980e2b58746eac5b07c2bceeb7142efa99f22c78932f8ad24d9",
+    "sqlite_sha256": "b801f9336c2d07f2f6ea92c43821f2de7abc0649be0cf3b8e59a6d92999de4fb",
+    "source_replay_exact": true,
+    "latest_catalog_replayed": false
+  },
+  "sources": {
+    "rome": "ae63cf9155c59710175ed214b9ad4310e5d52c88582eb9a8c90e8505cacf7fcb",
+    "esco_fr": "84fe49774fad90bdfd27d080440ffb1fdef1fbd62939f6436d2fc21f4d58d4e8",
+    "esco_en": "f9761b0b52be1828b38a3e5e0ae59a93a7b0ce358bc800f52f57a8b002adeb3e",
+    "fap_rome": "aa4fc948a59309879a297ed40165fcf1f67e1cbd92a6ca7d8dbfce8429f62d13",
+    "g2_sqlite": "6dcb624b8938e58feab132a92770ab4937eb2b2eb780bb85673a014fdfc0935a"
+  },
+  "native": {
+    "rome_occupations": 1923,
+    "rome_parent_codes": 532,
+    "rome_parent_coverage": 1923,
+    "rome_conditional_path_count": 19230,
+    "fap_native_rows": 5320,
+    "fap_groups": 337,
+    "fap_qualification_sensitive_parents": 282,
+    "rome_naf_rows": 3626,
+    "rome_naf_labels_drift": 16,
+    "rome_naf_codes_used": 86,
+    "rome_activity_rows": 4341,
+    "esco_source_rows_per_language": 3043,
+    "esco_unique_occupations": 3039,
+    "esco_duplicate_uri_rows_per_language": 4,
+    "esco_isco_groups_used": 426,
+    "esco_nace_unique_links": 4564,
+    "esco_nace_occurrences_per_language": 4570,
+    "esco_nace_codes": 706,
+    "esco_language_rows_reconciled": 6078,
+    "fap_rows_reconciled": 5320,
+    "rome_naf_62_reference_count": 115,
+    "esco_nace_2_1_621_reference_count": 59,
+    "cross_system_equivalences": 0,
+    "employment_weights": null,
+    "economic_impact": null
+  },
+  "software": {
+    "native_tests": 17,
+    "local_http_tests": 6,
+    "real_http_tests": 3,
+    "offline_chromium_pass": 4,
+    "widths": [
+      1440,
+      1280,
+      768,
+      390
+    ],
+    "browser_direct_loopback": "BLOCKED_BY_ENVIRONMENT_ADMINISTRATOR",
+    "local_http_scope": "Exact existing handler AST and exact work dependencies; unrelated economic and unused acquisition/O*NET imports excluded.",
+    "full_cli_local": false,
+    "browser_http_e2e": false,
+    "manual_accessibility": false,
+    "web_vitals": false,
+    "independent_acceptance": false
+  },
+  "private_archive": {
+    "receipt_sha256": "25006b80de072a095d56d37f50dd0a5a09af7cfd5ca897d98d2886514e6fe3c6",
+    "patch_sha256": "bbcf1689a454b42fd3c1627d8924dda606169a3e4f3dbd6f6ba1862bd21f2b1b",
+    "test_log_sha256": "1c074c89e848695dc4d104e202cce83a81decf5729933235081a5d80a3242fa8",
+    "exact_private_drive_readback": true,
+    "latest_data_catalog_unchanged": true,
+    "canonical_vault_implementation_retest": false
+  },
+  "postlab_obligations": 383,
+  "publication_authorized": false,
+  "limitations": [
+    "No occupational cross-system equivalence, industry employment weights, observed workflows, eligibility, economic rate transfer or impact estimation.",
+    "ROME parent to FAP qualified by native code only; version compatibility unconfirmed; NAF revision unconfirmed; ESCO NACE 2.1 URI not converted to earlier NACE or A38. PCS matrices not newly replayed.",
+    "No full local CLI or browser HTTP E2E; manual accessibility, performance, scientific, rights/security and product acceptance remain open.",
+    "No new source, engine, gate, activation, merge, production or publication."
+  ],
+  "ci": "PENDING_AT_WRITE"
+}

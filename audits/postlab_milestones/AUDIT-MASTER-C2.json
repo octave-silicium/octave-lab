@@ -1,0 +1,2692 @@
+{
+  "id": "AUDIT-MASTER-C2",
+  "status": "REVIEWED",
+  "date": "2026-12-01",
+  "reviewer": "Assistant — scoped administrative traceability review; not independent scientific review",
+  "scope": "Administrative C2 increment; preserve all POSTLAB obligations and next actions, generate exact origin bindings and declared locator inventory; new CI not yet verified. No scientific review, new data or status promotion.",
+  "baseline_commit": "0ce4ff04e4525396f8e76e1c9d730a8ed7dfb20b",
+  "next_milestone": "Verify C2 CI and resolve material trace gaps; V3e real private product acceptance, V4 only under existing gates. Each scientific step retained at its target stage or when material.",
+  "dispositions": [
+    {
+      "id": "A1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'complémentarité'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'substitution'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'élasticité demande'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'productivité'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'arbitrage CAPEX/OPEX'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'réorganisation'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'déplacement et création de tâches'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'modèles par tâches Acemoglu–Restrepo'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'fonctions de production'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'optimisation sous contraintes'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'coûts complets de substitution'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'Insee'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'Dares'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'Urssaf'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'ESCO'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'O*NET'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'Eurostat'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'EU KLEMS'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'adoption technologique'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'heures économisées par activité'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'ETP résiduels'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'seuil de rentabilité'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'besoins de recrutement'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'conditions de maintien/disparition économique du poste'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'création de tâches'; reopen when material to V3e or at G2/G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'obsolescence accélérée des compétences'; reopen when material to V3e or at G2/G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'automatisation de l'orchestration et du contrôle'; reopen when material to V3e or at G2/G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'raccourcissement du cycle de vie des métiers'; reopen when material to V3e or at G2/G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'réautomatisation'; reopen when material to V3e or at G2/G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'cohortes de tâches'; reopen when material to V3e or at G2/G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'modèles de durée/survie'; reopen when material to V3e or at G2/G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'probabilités de transition'; reopen when material to V3e or at G2/G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'frontière des capacités technologiques datée'; reopen when material to V3e or at G2/G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'historiques des offres d'emploi'; reopen when material to V3e or at G2/G3.3/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'nouvelles compétences demandées'; reopen when material to V3e or at G2/G3.3/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'référentiels métiers'; reopen when material to V3e or at G2/G3.3/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'benchmarks IA'; reopen when material to V3e or at G2/G3.3/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'retours de déploiements'; reopen when material to V3e or at G2/G3.3/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'durée de vie économique des compétences'; reopen when material to V3e or at G2/G3.3/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'création/destruction des tâches'; reopen when material to V3e or at G2/G3.3/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'solde net de travail requis'; reopen when material to V3e or at G2/G3.3/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'obsolescence'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'désapprentissage'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'perte de pratique'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'dévalorisation salariale'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'transférabilité des compétences'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'stock de capital humain et taux de dépréciation différenciés'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'matrices de transition professionnelle'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'primes salariales associées aux compétences'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'PIAAC'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'Dares'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'enquêtes Formation et Emploi'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'rémunérations'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'recrutements'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'données longitudinales'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'compétences en appréciation/dépréciation'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'coût des reconversions'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'durée de pertinence économique des qualifications'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'érosion des cotisations'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'transformation des assiettes'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'dépenses sociales'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'fiscalité du capital'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'dette publique'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'retraites'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'comptabilité macroéconomique stocks-flux'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'microsimulation fiscale et sociale'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'scénarios de redistribution'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'dynamique de dette'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'Insee'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'DGFiP'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'DG Trésor'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'Drees'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'Eurostat'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'OCDE'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'TEE/TES'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'recettes par assiette'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'déficit'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'capacité de redistribution'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'financement des retraites'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'soutenabilité des revenus universels'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'compression des marges'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'pouvoir de marché'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'propriété intellectuelle'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'rente foncière'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'rareté des infrastructures'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'effets de réseau'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'décomposition de la valeur ajoutée'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'marges économiques et markups'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'élasticités'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'concurrence imparfaite'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'propagation intersectorielle'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'comptes d'entreprises'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'Ésane'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'FARE'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'comptes nationaux'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'prix de production'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'données sectorielles'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'valeur créée/détruite/transférée/capturée par acteur et secteur'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'perte de revenus salariaux'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'propension à consommer'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'épargne'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'redistribution'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'effet richesse'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'saturation des besoins'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'fonctions de consommation hétérogènes'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'courbes d'Engel'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'systèmes de demande par catégorie de biens'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'boucles macroéconomiques'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'Insee Budget de famille'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'Filosofi'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'comptes des ménages'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'patrimoine'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'consommation par décile'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'consommation par population'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'demande adressée aux entreprises'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'pouvoir d'achat réel'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'risque de contraction'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'rigidité de l'offre'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'déplacement de la demande'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'contraintes foncières, énergétiques et matérielles'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'effet rebond'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'élasticités sectorielles'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'contraintes de capacité'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'coûts marginaux'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'prix d'équilibre si fermeture qualifiée'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'paniers de consommation différenciés'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'DVF'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'indices de loyers'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'SDES'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'RTE'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'Eurostat'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'prix sectoriels'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'tableaux entrées-sorties'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'secteurs en déflation/inflation'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'coût de la vie territorial'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'déplacement des dépenses contraintes'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'économies d'échelle'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'barrières à l'entrée'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'intégration verticale'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'dépendance technologique'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'concentration patrimoniale'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'verrouillage des marchés'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'HHI'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'coefficient de Gini (variable et population explicites)'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'graphes de propriété et dépendance'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'markups'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'coûts de changement de fournisseur'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'registres d'entreprises'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'SIRENE'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'INPI'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'comptes consolidés'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'parts de marché'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'patrimoine'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'infrastructures critiques'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'concentration de la propriété productive'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'dépendances des entreprises et États'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'distribution du pouvoir économique'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'défaillances en cascade'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'dépendances communes'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'absence de substituts'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'stocks insuffisants'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'contagion financière'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'théorie des réseaux'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'matrices entrées-sorties'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'propagation de chocs'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'contraintes de capacité'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'stress tests'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'TES'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'FIGARO'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'commerce international'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'fournisseurs critiques'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'réseaux financiers'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'infrastructures énergétiques'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'points critiques'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'pertes indirectes'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'délais de rétablissement'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'valeur économique de la redondance'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'disparition des tâches juniors'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'rupture des parcours d'apprentissage'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'perte du savoir tacite'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'raréfaction de l'expertise humaine indépendante'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'stocks de compétences par expérience'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'flux de formation, départs, promotion et dépréciation'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'besoins minimaux de redondance'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'pyramides des âges'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'apprentissage'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'formations'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'recrutements par séniorité'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'certifications'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'incidents opérationnels'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'ruptures de production d'expertise'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'délai avant pénurie critique'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'coût du maintien des savoir-faire'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'motivation intrinsèque/extrinsèque'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'identité professionnelle'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'reconnaissance sociale'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'compétition positionnelle'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'sentiment d'utilité'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'adaptation hédonique'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'autonomie'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'compétence'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'appartenance'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'cadres Deci/Ryan, Jahoda, Hirsch, Festinger'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'comparaisons longitudinales et expériences si identification admissible'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'scénarios qualitatifs par défaut'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'European Social Survey (ESS)'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'World Values Survey (WVS)'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'Eurofound'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'enquêtes Emploi du temps'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'expérimentations de revenu garanti'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'usages du temps'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'participation sociale'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'bien-être'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'engagement volontaire'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'déplacement des aspirations'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'fécondité'; reopen when material to V3e or at G4/G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'sécurité économique'; reopen when material to V3e or at G4/G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'coût du logement'; reopen when material to V3e or at G4/G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'mobilité'; reopen when material to V3e or at G4/G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'structure familiale'; reopen when material to V3e or at G4/G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'vieillissement'; reopen when material to V3e or at G4/G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'évolution des préférences'; reopen when material to V3e or at G4/G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'projections par cohortes démographiques'; reopen when material to V3e or at G4/G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'scénarios de fécondité'; reopen when material to V3e or at G4/G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'modèles conditionnels de comportements'; reopen when material to V3e or at G4/G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'Insee'; reopen when material to V3e or at G4/G5 exploratory. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'ONU'; reopen when material to V3e or at G4/G5 exploratory. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'OCDE'; reopen when material to V3e or at G4/G5 exploratory. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'Eurostat'; reopen when material to V3e or at G4/G5 exploratory. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'Human Fertility Database (HFD)'; reopen when material to V3e or at G4/G5 exploratory. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'population active'; reopen when material to V3e or at G4/G5 exploratory. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'structure des ménages'; reopen when material to V3e or at G4/G5 exploratory. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'besoins de consommation'; reopen when material to V3e or at G4/G5 exploratory. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'dépenses publiques'; reopen when material to V3e or at G4/G5 exploratory. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'rétroactions économiques'; reopen when material to V3e or at G4/G5 exploratory. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "PB01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'Acemoglu & Restrepo — Automation and New Tasks (2019): displacement and reinstatement'; reopen when material to V3e or at G3.3/G4/G5, G2/G3.3/G5. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'David Autor — Polarisation et économie des compétences'; reopen when material to V3e or at G3.3/G4/G5, G3.3/G5. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'Autor & Salomons — Is Automation Labor-Displacing?'; reopen when material to V3e or at G3.3/G4/G5, G4/G5. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'William Baumol — Différentiels de productivité et maladie des coûts'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'Wassily Leontief — Modèles entrées-sorties'; reopen when material to V3e or at G4/G5, G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'Godley & Lavoie — Cohérence macroéconomique stocks-flux'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'Acemoglu, Carvalho, Ozdaglar & Tahbaz-Salehi — The Network Origins of Aggregate Fluctuations (2012)'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'Carvalho & Tahbaz-Salehi — Production Networks: A Primer'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'Joseph Schumpeter — Innovation et destruction créatrice'; reopen when material to V3e or at G2/G3.3/G5, G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'Philippe Aghion — Innovation, concurrence et croissance'; reopen when material to V3e or at G2/G3.3/G5, G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'Fred Hirsch — Raretés et biens positionnels'; reopen when material to V3e or at G4/G5, G5 exploratory. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'Elinor Ostrom — Gouvernance des ressources'; reopen when material to V3e or at G3.4/G4/G5, G4/G5. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'Herbert Simon — Allocation de l'attention'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'Lisanne Bainbridge — Ironies of Automation (1983)'; reopen when material to V3e or at G3.3/G5, G4/G5. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB15",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'Gary Becker — Capital humain et économie familiale'; reopen when material to V3e or at G3.3/G5, G4/G5 exploratory. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB16",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'James Heckman — Formation dynamique des compétences'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB17",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'Deci & Ryan — The What and Why of Goal Pursuits (2000)'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB18",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'Marie Jahoda — Fonctions psychosociales de l'emploi'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB19",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'Leon Festinger — Comparaison sociale'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB20",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'Douglass North — Institutions et trajectoires économiques'; reopen when material to V3e or at G4/G5, G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB21",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'Mancur Olson — Action collective et intérêts organisés'; reopen when material to V3e or at G4/G5, G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB22",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'FMI — Broadening the Gains from Generative AI: The Role of Fiscal Policies (2024)'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB23",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'OCDE — Travaux sur concentration, marges et pouvoir de marché; corpus précis à qualifier'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB24",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'OCDE — Society at a Glance 2024: OECD Social Indicators'; reopen when material to V3e or at G4/G5 exploratory. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB25",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'Brynjolfsson, Li & Raymond — Generative AI at Work'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "EX01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for example '100 ETP, productivité ×10, volume inchangé → 10 ETP (−90 %). H1/H0=(1+gQ)/(1+gP) sous hypothèses; ETP ≠ licenciement.'; reopen when material to V3e or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for example 'Prix 100→20 EUR, coût complet 90→5, résultat unitaire 10→15, marge 10→75 %; tester concurrence, volume, coûts et rentes.'; reopen when material to V3e or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for example 'Revenu 2500→1200 EUR, dépenses 2000→500, reste à vivre 500→700; tester logement, paniers et redistribution.'; reopen when material to V3e or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for example '100 ETP, productivité ×5, volume +100 % →40 ETP; seuil maintien +400 %; aucune calibration.'; reopen when material to V3e or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for example 'O1 tâche/qualité/travail résiduel; O2 réorganisation, paie, marge, investissement et prix; O3 concurrence, marché, fournisseurs/clients; O4 ménages, consommation, fiscalité, finance, emploi indirect; O5 concentration, reconversion, formation; O6+ institutions, redistribution, démographie; ordres relatifs et rétroactions.'; reopen when material to V3e or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for axis 'Substitution dynamique capital-travail'; reopen when material to V3e or at G3.3/G4/G5. No scientific status change.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "A2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for axis 'Automatisation récursive des nouveaux métiers'; reopen when material to V3e or at G2/G3.3/G5. No scientific status change.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "A3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for axis 'Dépréciation du capital humain'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for axis 'Soutenabilité fiscale post-salariat'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for axis 'Formation et déplacement des rentes'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for axis 'Demande solvable et distribution des revenus'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B4",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for axis 'Raretés et inflation sectorielle'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for axis 'Concentration du capital et du pouvoir'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for axis 'Résilience des réseaux productifs'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for axis 'Transmission intergénérationnelle'; reopen when material to V3e or at G3.3/G5. No scientific status change.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "D1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for axis 'Motivation, statut et cohésion'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "D2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for axis 'Démographie et culture'; reopen when material to V3e or at G4/G5 exploratory. No scientific status change.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "HA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for objection 'Raretés physiques résiduelles'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for objection 'Prix, profits et assiettes fiscales'; reopen when material to V3e or at G3.4/G4/G5, G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for objection 'Allocation des biens rares et gouvernance sans prix'; reopen when material to V3e or at G4/G5, G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for objection 'Logement, foncier et pouvoir d'achat territorial'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for objection 'Motivations et activité non rémunérée'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for objection 'Atrophie cognitive et erreurs invisibles'; reopen when material to V3e or at G3.3/G5, G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for objection 'Gouvernance, maintenance et décisions de production'; reopen when material to V3e or at G3.4/G4/G5, G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for objection 'Financement du revenu universel et ordres de grandeur'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for objection 'Concentration du capital et du contrôle'; reopen when material to V3e or at G3.4/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for objection 'Fragilité systémique et défaillances communes'; reopen when material to V3e or at G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for objection 'Incitations à innover et entretien long terme'; reopen when material to V3e or at G2/G3.3/G5, G3.4/G4/G5, G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for objection 'Cohésion sociale et compétition de statut'; reopen when material to V3e or at G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for objection 'Transmission intergénérationnelle du savoir'; reopen when material to V3e or at G3.3/G5, G2/G3.3/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for objection 'Démographie et dynamiques culturelles'; reopen when material to V3e or at G4/G5 exploratory. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "S1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for scenario 'Complémentarité durable'; reopen when material to V3e or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for scenario 'Substitution progressive'; reopen when material to V3e or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for scenario 'Substitution accélérée'; reopen when material to V3e or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S4",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for scenario 'Crise de demande solvable'; reopen when material to V3e or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S5",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for scenario 'Blocage structurel'; reopen when material to V3e or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S6",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for scenario 'Post-travail viable'; reopen when material to V3e or at G3.3/G4/G5, G2/G3.3/G5, G3.3/G5, G4/G5, G3.4/G4/G5, G5 exploratory, G4/G5 exploratory. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Automatisation récursive de la R&D'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Rendements décroissants de l'intelligence'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Loi du maillon faible'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Obsolescence accélérée du capital'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Anticipation de l'obsolescence'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Vitesse de saturation technologique'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Cannibalisation technologique'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Saturation endogène'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Élasticité dynamique'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Effets rebond indirects'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Effet de substitution entre marchés'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Budget temporel humain'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Production domestique autonome'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Décommercialisation'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH15",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Biens positionnels'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH16",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Demande intermédiaire des agents IA'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH17",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Saturation qualitative'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH18",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Destruction créatrice accélérée'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH19",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Arbitrage construire ou acheter'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH20",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Dévalorisation du capital immatériel'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH21",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Course à l'automatisation'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH22",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Concurrence à somme négative'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH23",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Désintermédiation algorithmique'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH24",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Manipulation de la demande'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH25",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Déplacement des rentes'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH26",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Demi-vie économique des compétences'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH27",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Automatisation plus rapide que la reconversion'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH28",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Déqualification sans destruction d'emploi'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH29",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Chômage invisible'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH30",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Rétention artificielle de main-d'œuvre'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH31",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Effondrement des filières d'apprentissage'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH32",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Travail humain incorporé'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH33",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Seuil minimal d'intervention humaine'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH34",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Substitution par le travail gratuit'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH35",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Hystérèse du marché du travail'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH36",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Déflation par la dette'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH37",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Spirale de contraction de la demande'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH38",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Divergence entre économie réelle et financière'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH39",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Épargne de précaution anticipatoire'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH40",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Surinvestissement et surcapacités'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH41",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Actifs échoués'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH42",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Rigidités nominales'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH43",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Découplage PIB et bien-être'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH44",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Fuite internationale des gains'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH45",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Divergence des prix relatifs'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH46",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Décorrélation emploi-protection sociale'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH47",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Capitalisation des transferts'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH48",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Concentration du pouvoir décisionnel'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH49",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Allocation non marchande'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH50",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Économie du temps libéré'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH51",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Transformation des préférences'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH52",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Désynchronisation institutionnelle'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH53",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Économie de la longévité'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH54",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for phenomenon 'Dépendance civilisationnelle aux infrastructures'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'Seuil de compensation de l'emploi'; reopen when material to V3e or at G3/G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'Ratio de compensation effective'; reopen when material to V3e or at G3/G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'Travail humain incorporé'; reopen when material to V3e or at G3/G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'Demi-vie économique des tâches'; reopen when material to V3e or at G3/G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'Délai reconversion-obsolescence'; reopen when material to V3e or at G3/G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'Écart capacité-demande'; reopen when material to V3e or at G3/G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'Dépendance salariale des ménages'; reopen when material to V3e or at G3/G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'Dépendance fiscale au travail'; reopen when material to V3e or at G3/G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'Transmission des gains'; reopen when material to V3e or at G3/G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'Capture territoriale de valeur'; reopen when material to V3e or at G3/G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'Dépendance technologique'; reopen when material to V3e or at G3/G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for output 'Travail résiduel incompressible'; reopen when material to V3e or at G3/G4/G5. No scientific status change.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'Accélération technologique'; reopen when material to V3e or at G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'Expansion de la demande'; reopen when material to V3e or at G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'Contraction de la demande'; reopen when material to V3e or at G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'Pression concurrentielle'; reopen when material to V3e or at G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'Concentration du capital'; reopen when material to V3e or at G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for model 'Stabilisation institutionnelle'; reopen when material to V3e or at G3/G4/G5. No scientific status change.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'Transformative AI and demand bottlenecks'; reopen when material to V3e or at BENCH-001/G1/G5. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'Past Automation and Future AI: How Weak Links Tame the Growth Explosion'; reopen when material to V3e or at BENCH-001/G1/G5. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'AI and Jobs: the role of demand'; reopen when material to V3e or at BENCH-001/G1/G5. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'GDP-B: Accounting for the Value of New and Free Goods in the Digital Economy'; reopen when material to V3e or at BENCH-001/G1/G5. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for bibliography 'Global Economic and Financial Implications of Artificial Intelligence: Lessons from a Scenario Planning Exercise'; reopen when material to V3e or at BENCH-001/G1/G5. No scientific status change.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for data 'Trade in Employment (TiM) de l'OCDE'; reopen when material to V3e or at BENCH-001/G1/G5. No scientific status change.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for axis 'Couplage productivité, demande, saturation, emploi et revenus.'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for axis 'Confrontation aux modèles économiques récents de la BRI, du NBER et du FMI.'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for axis 'Qualification empirique des paramètres et des indicateurs.'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for axis 'Automatisation récursive et vitesse de création/destruction des tâches.'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for axis 'Décommercialisation, production domestique et valeur non marchande.'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for axis 'Boucles d'innovation, surinvestissement et obsolescence du capital.'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for axis 'Déflation, dette, rigidités nominales et économie ouverte.'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "Scientific execution outside this administrative C2 tranche; source-binding candidate retained for axis 'Temps libéré, longévité, évolution des préférences et institutions post-travail.'; reopen when material to V3e or at G2/G3/G4/G5. No scientific status change.",
+      "next_action": "coverage_review",
+      "evidence": []
+    }
+  ]
+}

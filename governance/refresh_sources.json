@@ -105,5 +105,94 @@
       "license": "REVIEW_REQUIRED",
       "reason": "Official mapping downloads not yet qualified for automatic collection"
     }
-  ]
+  ],
+  "technology_metadata_candidates": [
+    {
+      "id": "hubego_100k",
+      "kind": "hub_dataset_metadata",
+      "frequency": "daily",
+      "repository": "HubLabs/HubEgo-100K",
+      "url": "https://huggingface.co/api/datasets/HubLabs/HubEgo-100K?expand%5B%5D=sha&expand%5B%5D=lastModified&expand%5B%5D=private&expand%5B%5D=gated",
+      "purpose": "Human work and transferable skills",
+      "mechanisms": [
+        "M005",
+        "M010",
+        "M011"
+      ],
+      "rights": "METADATA_ONLY_REVIEW_REQUIRED"
+    },
+    {
+      "id": "egocentric_100k",
+      "kind": "hub_dataset_metadata",
+      "frequency": "daily",
+      "repository": "builddotai/Egocentric-100K",
+      "url": "https://huggingface.co/api/datasets/builddotai/Egocentric-100K?expand%5B%5D=sha&expand%5B%5D=lastModified&expand%5B%5D=private&expand%5B%5D=gated",
+      "purpose": "Human manual work demonstrations; no access to gated content",
+      "mechanisms": [
+        "M005",
+        "M010",
+        "M011"
+      ],
+      "rights": "METADATA_ONLY_REVIEW_REQUIRED"
+    },
+    {
+      "id": "agibot_world_2026",
+      "kind": "hub_dataset_metadata",
+      "frequency": "daily",
+      "repository": "agibot-world/AgiBotWorld2026",
+      "url": "https://huggingface.co/api/datasets/agibot-world/AgiBotWorld2026?expand%5B%5D=sha&expand%5B%5D=lastModified&expand%5B%5D=private&expand%5B%5D=gated",
+      "purpose": "Embodied learning task diversity and demonstrations, not outcomes",
+      "mechanisms": [
+        "M001",
+        "M004",
+        "M005"
+      ],
+      "rights": "METADATA_ONLY_REVIEW_REQUIRED"
+    },
+    {
+      "id": "gdpval",
+      "kind": "hub_dataset_metadata",
+      "frequency": "daily",
+      "repository": "openai/gdpval",
+      "url": "https://huggingface.co/api/datasets/openai/gdpval?expand%5B%5D=sha&expand%5B%5D=lastModified&expand%5B%5D=private&expand%5B%5D=gated",
+      "purpose": "Professional digital task protocol revisions",
+      "mechanisms": [
+        "M001",
+        "M002",
+        "M010"
+      ],
+      "rights": "METADATA_ONLY_REVIEW_REQUIRED"
+    },
+    {
+      "id": "flynn_energy_paper",
+      "kind": "crossref_work_metadata",
+      "frequency": "weekly",
+      "doi": "10.3390/data11050101",
+      "url": "https://api.crossref.org/works/10.3390/data11050101",
+      "purpose": "Publication corrections and metadata, not dataset version",
+      "mechanisms": [
+        "M003",
+        "M027"
+      ],
+      "rights": "METADATA_ONLY_REVIEW_REQUIRED"
+    },
+    {
+      "id": "flynn_energy_dataset",
+      "kind": "zenodo_record_metadata",
+      "frequency": "weekly",
+      "record_id": "19180972",
+      "url": "https://zenodo.org/api/records/19180972",
+      "purpose": "Versioned deposit metadata and latest link, not latest data verification",
+      "mechanisms": [
+        "M003",
+        "M027"
+      ],
+      "rights": "METADATA_ONLY_REVIEW_REQUIRED"
+    }
+  ],
+  "technology_metadata_policy": {
+    "scope": "Candidate metadata only. Never pass to private collect_due or stage; not part of 14 existing source entries; no automated admission.",
+    "baseline": "Unpinned until successful qualified metadata receipt; no claim of newest observation from repo modification.",
+    "cadence": "Daily for rapid technology release metadata, weekly for fixed scholarly records; physical observations may be old; use producer calendars for data."
+  }
 }

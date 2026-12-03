@@ -463,24 +463,232 @@
         "G3.3/G4/G5"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
-      "status": "OPEN",
-      "next_action": "original_references",
+      "status": "IN_PROGRESS",
+      "next_action": "Qualify actual digital usage and invoice reconciliation, independent review/rework and error outcomes, paid labor avoidability, integration budgets and apply to G3.3 with category reconciliation; qualify robotic capital/maintenance and capacity. Complete calibration and independent validation. Contracting-reference helper added; qualify actual incentive regimes and avoid double counting transfer wages; independent proof/numerical review open. Robotic conditional cell contract implemented; obtain and qualify actual installed cost, maintenance, power by state, operating logs, quality and intervention payroll; apply to G3.3, calibrate and independently validate. Two primary texts recovered and scoped arithmetic checked; obtain source data/code and resolve dimensional/denominator issues before applying reliability or TCO parameters. Use 140-field acquisition disposition; prioritize NIST PLC/robot logs and exact source documentation, energy and matched labor/quality/cost measurements; keep target null until transfer qualified. Apply owner-approved freshness checks: distinguish collection, release, revision, acquisition, version and observation coverage; prioritize current native evidence, retain historic vintages, obtain MoRoOp and remaining target measurements without transfer. MoRoOp native July 2026 experimental replay available; obtain full descriptor, independently compare standard decoder/author toolkit, reconcile nominal/telemetry span, qualify rights and exact target equivalence; do not transfer job success, state time or charging flags to industrial costs. Full MoRoOp descriptor reconciled; retained-shift reliability conditional on exclusion, job versus assembly operation endpoint distinct, station waits simulated. Exact toolkit/standard decoder, rights and actual accepted-output and economic evidence remain open. Obtain exact Flynn 2025 industrial meter records and full descriptor, TED/DECP native lot records and revisions, site-specific tariffs, maintenance and matched human/accepted-output data; resolve documentary amount/denominator conflicts before using cost inputs. No implicit transfer or annualization. Apply owner-approved marginal information value and freshness strategy for both digital and physical sources; prioritize aligned human-robot demonstration/transfer evidence, independent benchmarks, real operating costs and native version metadata, then qualify and admit. No automatic transfer or promotion. Flynn exact archive restored and four-asset CSV replay complete; native ALL quality masks phase failures. Cross-check Parquet/CSV and full dataset, resolve meter topology and external digest, qualify rights and matched operational/quality/labor denominators before any target transfer. HubEgo native catalog gated or unavailable; obtain authorized catalog and full transfer studies; digital native release acquisition pending. Full Flynn CSV and Parquet footer replay reconciled; 217244 native-reliable ALL windows fail per-phase 80% sensitivity, topology boundaries unresolved. Complete native Parquet cell comparison, actual meter boundary and field denominators; preserve strict subsets and rights; do not infer missing energy or uptime. Obtain gated HubEgo catalog from owner, full EgoScale/EgoEngine papers and exact digital data. EgoScale and EgoEngine originals now acquired and reviewed; qualify native training and rollout records, normalization and trial denominators, data/code rights, matched field economic denominator; HubEgo catalog only after access and use rights confirmed.",
       "steps": {
         "original_references": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_process_cost_20261201.json",
+              "criterion": "Exact archived 24,008 TH1.1 runs, original source estimator replay and counter-test; extended existing cost ledger with metered charges, accepted output denominator and missingness safeguards. No target calibration or validated economics.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — pinned source and scoped technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_supervision_integration_20261201.json",
+              "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped documentary review and technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_contracting_reference_20261202.json",
+              "criterion": "Exact dated 36-page primary reference reviewed, conditional rational base/selective replay and numerical continuous-effort counter-regimes, including C0=0 boundary. 21 local tests; no target calibration or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-source review and scoped reference replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_robot_cost_20261202.json",
+              "criterion": "Scoped primary documentary review and implemented robotic cell cost/capacity adapter; 11 exact-file local tests with extracted dependency; no acquired industrial data, calibration or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — scoped documentary review and local contract tests"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_robot_references_20261202.json",
+              "criterion": "Two original PDFs retrieved, full text reviewed with selected local visual checks; scoped arithmetic replay, discrepancy and unit ambiguity retained; no target calibration or source-code replication.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-document review and arithmetic replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_measurement_acquisition_20261202.json",
+              "criterion": "Exact 140-field acquisition disposition against existing code and nine processes, six independently checked Git blobs and native uncalibrated laser-position replay; no target transfer, source admission or calibration.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — source acquisition and scoped replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_moroop_replay_20261202.json",
+              "criterion": "Exact publisher-matching MoRoOp 1.0.1 archive, 46 native Parquet tables decoded, 2199 footer checks and scoped time/outcome/event reconciliation; experimental context only, no target calibration or rights admission.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native operational replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_moroop_descriptor_20261202.json",
+              "criterion": "Full 27-page primary preprint reviewed, table 7 45 retained-shift counts reconciled, excluded shift explained, 1038 ordered operations chains replayed and due-boundary interpretation refined; no accepted output, calibration, admission or whole-system reliability claim.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary descriptor and native boundary reconciliation"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_robot_economic_sources_20261202.json",
+              "criterion": "Contemporary primary documentary review of awarded procurement, aggregate tariffs and experimental comparison; explicit numerical conflicts and excluded sources, 2025 industrial robot-energy candidate with dated meter commissioning; raw payloads and final rights not acquired, no target calibration.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — economic source discovery and scoped numerical reconciliation"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_flynn_replay_20261202.json",
+              "criterion": "Exact private-manifest-matching Flynn archive reconstructed and CRC checked; 184760 native CSV rows replayed twice, four assets, phase-dependent reliability mask detected and strict sensitivity compared. Public article and package CC BY stated; no calibration or admission. HubEgo/transfer/digital primary routes discovered, original acquisition blocked or pending.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — local native CSV replay and scoped source review"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_flynn_full_20261202.json",
+              "criterion": "Full 4,103,703 native CSV observations across 43 assets and 10,943 matching Parquet footers replayed; publication counts and energy reconciled, phase-quality sensitivity quantified, 43 asset/67 declared edge/24 issue metadata rows examined and 66 electrical edges reconciled to source filter. Six local tests passed; private reproducibility bundle round-trip SHA verified. No Parquet cell comparison, target calibration, canonical admission or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — full native CSV and scoped Parquet metadata replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_ego_transfer_20261202.json",
+              "criterion": "Exact EgoScale and EgoEngine v1 PDFs received, page/size/SHA checked locally, archived privately with Drive size and destination readback. Scoped review of learning scaling, embodiment alignment, task-conditioned binary success and simulation-only generation resource metrics. Equation unit and trial denominator inconsistencies retained; no field cost or productive capacity transfer, no independent replication, native training/rollout data and rights still open.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-document scoped review"
+            }
+          ]
         },
         "scientific_review": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_process_cost_20261201.json",
+              "criterion": "Exact archived 24,008 TH1.1 runs, original source estimator replay and counter-test; extended existing cost ledger with metered charges, accepted output denominator and missingness safeguards. No target calibration or validated economics.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — pinned source and scoped technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_supervision_integration_20261201.json",
+              "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped documentary review and technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_contracting_reference_20261202.json",
+              "criterion": "Exact dated 36-page primary reference reviewed, conditional rational base/selective replay and numerical continuous-effort counter-regimes, including C0=0 boundary. 21 local tests; no target calibration or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-source review and scoped reference replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_robot_cost_20261202.json",
+              "criterion": "Scoped primary documentary review and implemented robotic cell cost/capacity adapter; 11 exact-file local tests with extracted dependency; no acquired industrial data, calibration or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — scoped documentary review and local contract tests"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_robot_references_20261202.json",
+              "criterion": "Two original PDFs retrieved, full text reviewed with selected local visual checks; scoped arithmetic replay, discrepancy and unit ambiguity retained; no target calibration or source-code replication.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-document review and arithmetic replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_measurement_acquisition_20261202.json",
+              "criterion": "Exact 140-field acquisition disposition against existing code and nine processes, six independently checked Git blobs and native uncalibrated laser-position replay; no target transfer, source admission or calibration.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — source acquisition and scoped replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_data_freshness_20261202.json",
+              "criterion": "Owner-approved data freshness rule; exact refresh inventory 14 IDs; seven scoped metadata checks; historical NIST classified as method-only; contemporary MoRoOp collection dates verified, raw access blocked; no target data or calibration.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — scoped source-vintage review"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_moroop_replay_20261202.json",
+              "criterion": "Exact publisher-matching MoRoOp 1.0.1 archive, 46 native Parquet tables decoded, 2199 footer checks and scoped time/outcome/event reconciliation; experimental context only, no target calibration or rights admission.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native operational replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_moroop_descriptor_20261202.json",
+              "criterion": "Full 27-page primary preprint reviewed, table 7 45 retained-shift counts reconciled, excluded shift explained, 1038 ordered operations chains replayed and due-boundary interpretation refined; no accepted output, calibration, admission or whole-system reliability claim.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary descriptor and native boundary reconciliation"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_robot_economic_sources_20261202.json",
+              "criterion": "Contemporary primary documentary review of awarded procurement, aggregate tariffs and experimental comparison; explicit numerical conflicts and excluded sources, 2025 industrial robot-energy candidate with dated meter commissioning; raw payloads and final rights not acquired, no target calibration.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — economic source discovery and scoped numerical reconciliation"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_flynn_replay_20261202.json",
+              "criterion": "Exact private-manifest-matching Flynn archive reconstructed and CRC checked; 184760 native CSV rows replayed twice, four assets, phase-dependent reliability mask detected and strict sensitivity compared. Public article and package CC BY stated; no calibration or admission. HubEgo/transfer/digital primary routes discovered, original acquisition blocked or pending.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — local native CSV replay and scoped source review"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_flynn_full_20261202.json",
+              "criterion": "Full 4,103,703 native CSV observations across 43 assets and 10,943 matching Parquet footers replayed; publication counts and energy reconciled, phase-quality sensitivity quantified, 43 asset/67 declared edge/24 issue metadata rows examined and 66 electrical edges reconciled to source filter. Six local tests passed; private reproducibility bundle round-trip SHA verified. No Parquet cell comparison, target calibration, canonical admission or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — full native CSV and scoped Parquet metadata replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_ego_transfer_20261202.json",
+              "criterion": "Exact EgoScale and EgoEngine v1 PDFs received, page/size/SHA checked locally, archived privately with Drive size and destination readback. Scoped review of learning scaling, embodiment alignment, task-conditioned binary success and simulation-only generation resource metrics. Equation unit and trial denominator inconsistencies retained; no field cost or productive capacity transfer, no independent replication, native training/rollout data and rights still open.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-document scoped review"
+            }
+          ]
         },
         "specification": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_process_cost_20261201.json",
+              "criterion": "Exact archived 24,008 TH1.1 runs, original source estimator replay and counter-test; extended existing cost ledger with metered charges, accepted output denominator and missingness safeguards. No target calibration or validated economics.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — pinned source and scoped technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_supervision_integration_20261201.json",
+              "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped documentary review and technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_contracting_reference_20261202.json",
+              "criterion": "Exact dated 36-page primary reference reviewed, conditional rational base/selective replay and numerical continuous-effort counter-regimes, including C0=0 boundary. 21 local tests; no target calibration or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-source review and scoped reference replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_robot_cost_20261202.json",
+              "criterion": "Scoped primary documentary review and implemented robotic cell cost/capacity adapter; 11 exact-file local tests with extracted dependency; no acquired industrial data, calibration or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — scoped documentary review and local contract tests"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_technology_data_strategy_20261202.json",
+              "criterion": "Owner-approved data selection by marginal investigation value, physical/digital source families and human-to-robot learning evidence mapped to existing mechanisms; initial six metadata-only candidates and code/fixture checks, no live acquisition or calibration.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — owner decision and scoped metadata implementation"
+            }
+          ]
         },
         "implementation": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_process_cost_20261201.json",
+              "criterion": "Exact archived 24,008 TH1.1 runs, original source estimator replay and counter-test; extended existing cost ledger with metered charges, accepted output denominator and missingness safeguards. No target calibration or validated economics.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — pinned source and scoped technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_supervision_integration_20261201.json",
+              "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped documentary review and technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_contracting_reference_20261202.json",
+              "criterion": "Exact dated 36-page primary reference reviewed, conditional rational base/selective replay and numerical continuous-effort counter-regimes, including C0=0 boundary. 21 local tests; no target calibration or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-source review and scoped reference replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_robot_cost_20261202.json",
+              "criterion": "Scoped primary documentary review and implemented robotic cell cost/capacity adapter; 11 exact-file local tests with extracted dependency; no acquired industrial data, calibration or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — scoped documentary review and local contract tests"
+            }
+          ]
         },
         "calibration": {
           "status": "PENDING",
@@ -763,24 +971,93 @@
         "G3.3/G4/G5"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
-      "status": "OPEN",
-      "next_action": "dataset_identification",
+      "status": "IN_PROGRESS",
+      "next_action": "Qualify provider usage rights and geographic selection; add further native metrics with denominator and scope, representative firm/task adoption and France crosswalk independently Use 140-field acquisition disposition; prioritize NIST PLC/robot logs and exact source documentation, energy and matched labor/quality/cost measurements; keep target null until transfer qualified. Apply owner-approved freshness checks: distinguish collection, release, revision, acquisition, version and observation coverage; prioritize current native evidence, retain historic vintages, obtain MoRoOp and remaining target measurements without transfer. Apply owner-approved marginal information value and freshness strategy for both digital and physical sources; prioritize aligned human-robot demonstration/transfer evidence, independent benchmarks, real operating costs and native version metadata, then qualify and admit. No automatic transfer or promotion.",
       "steps": {
         "dataset_identification": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_adoption_20261201.json",
+              "criterion": "Two exact archived Eurostat source payloads replayed; 144 selected native cells, four withheld; no rights or admission decision.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — local native replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_measurement_acquisition_20261202.json",
+              "criterion": "Exact 140-field acquisition disposition against existing code and nine processes, six independently checked Git blobs and native uncalibrated laser-position replay; no target transfer, source admission or calibration.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — source acquisition and scoped replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_data_freshness_20261202.json",
+              "criterion": "Owner-approved data freshness rule; exact refresh inventory 14 IDs; seven scoped metadata checks; historical NIST classified as method-only; contemporary MoRoOp collection dates verified, raw access blocked; no target data or calibration.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — scoped source-vintage review"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_technology_data_strategy_20261202.json",
+              "criterion": "Owner-approved data selection by marginal investigation value, physical/digital source families and human-to-robot learning evidence mapped to existing mechanisms; initial six metadata-only candidates and code/fixture checks, no live acquisition or calibration.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — owner decision and scoped metadata implementation"
+            }
+          ]
         },
         "access_acquisition": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_adoption_20261201.json",
+              "criterion": "Two exact archived Eurostat source payloads replayed; 144 selected native cells, four withheld; no rights or admission decision.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — local native replay"
+            },
+            {
+              "ref": "audits/l01_acquisition_20261201.json",
+              "criterion": "Anthropic global first-party API aggregate exact archive; 2425 native O*NET task ID and text matches, 2 unmatched.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — source acquisition and scoped replay"
+            },
+            {
+              "ref": "audits/l01_capability_second_20261201.json",
+              "criterion": "Full 219174671-byte Claude.ai aggregate matches publisher SHA256; exact native usage join France/global.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped primary-source acquisition and native replay"
+            }
+          ]
         },
         "rights_qualification": {
           "status": "PENDING",
           "evidence": []
         },
         "quality_qualification": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_adoption_20261201.json",
+              "criterion": "Two exact archived Eurostat source payloads replayed; 144 selected native cells, four withheld; no rights or admission decision.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — local native replay"
+            },
+            {
+              "ref": "audits/l01_acquisition_20261201.json",
+              "criterion": "218332 native rows matched by ID plus normalized text; 153 unmatched, no imputation, provider sample only.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — source acquisition and scoped replay"
+            },
+            {
+              "ref": "audits/l01_capability_second_20261201.json",
+              "criterion": "France 1328 of 1331 rows, 775 task IDs, 353 occupations; global 260758 of 261013 rows, 2820 IDs, 655 occupations. Geography and channel separate, France only pct.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped primary-source acquisition and native replay"
+            },
+            {
+              "ref": "audits/l01_l02_context_20261201.json",
+              "criterion": "10,730 native pct rows displayed separately by channel/geography/month, 3,301 native task refs, 686 occupation codes, no imputation or adoption inference.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — local replay and scoped interface checks"
+            }
+          ]
         },
         "admission": {
           "status": "PENDING",
@@ -1253,24 +1530,298 @@
         "G2/G3.3/G5"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
-      "status": "OPEN",
-      "next_action": "original_references",
+      "status": "IN_PROGRESS",
+      "next_action": "Qualify benchmark/task protocols and target context; acquire actual process quality, time, cost, permissions and field outcomes, expand contextual links and independent validation. Two primary texts recovered and scoped arithmetic checked; obtain source data/code and resolve dimensional/denominator issues before applying reliability or TCO parameters. Use 140-field acquisition disposition; prioritize NIST PLC/robot logs and exact source documentation, energy and matched labor/quality/cost measurements; keep target null until transfer qualified. Apply owner-approved freshness checks: distinguish collection, release, revision, acquisition, version and observation coverage; prioritize current native evidence, retain historic vintages, obtain MoRoOp and remaining target measurements without transfer. MoRoOp native July 2026 experimental replay available; obtain full descriptor, independently compare standard decoder/author toolkit, reconcile nominal/telemetry span, qualify rights and exact target equivalence; do not transfer job success, state time or charging flags to industrial costs. Full MoRoOp descriptor reconciled; retained-shift reliability conditional on exclusion, job versus assembly operation endpoint distinct, station waits simulated. Exact toolkit/standard decoder, rights and actual accepted-output and economic evidence remain open. Obtain exact Flynn 2025 industrial meter records and full descriptor, TED/DECP native lot records and revisions, site-specific tariffs, maintenance and matched human/accepted-output data; resolve documentary amount/denominator conflicts before using cost inputs. No implicit transfer or annualization. Apply owner-approved marginal information value and freshness strategy for both digital and physical sources; prioritize aligned human-robot demonstration/transfer evidence, independent benchmarks, real operating costs and native version metadata, then qualify and admit. No automatic transfer or promotion. Flynn exact archive restored and four-asset CSV replay complete; native ALL quality masks phase failures. Cross-check Parquet/CSV and full dataset, resolve meter topology and external digest, qualify rights and matched operational/quality/labor denominators before any target transfer. HubEgo native catalog gated or unavailable; obtain authorized catalog and full transfer studies; digital native release acquisition pending. Full Flynn CSV and Parquet footer replay reconciled; 217244 native-reliable ALL windows fail per-phase 80% sensitivity, topology boundaries unresolved. Complete native Parquet cell comparison, actual meter boundary and field denominators; preserve strict subsets and rights; do not infer missing energy or uptime. Obtain gated HubEgo catalog from owner, full EgoScale/EgoEngine papers and exact digital data. EgoScale and EgoEngine originals now acquired and reviewed; qualify native training and rollout records, normalization and trial denominators, data/code rights, matched field economic denominator; HubEgo catalog only after access and use rights confirmed. HubEgo catalog acquired and replayed; acquire native timed subtask and episode annotation tables, verify pinned upstream revision and standard reader parity, qualify source-to-task mappings and rights; no paid-hour or automation share inference. HubEgo timed subtasks and occurrences acquired, fully joined and replayed; acquire episode-level annotations.parquet, pin upstream revision, validate semantic labels and standard reader parity, qualify ambiguous/unmatched task mappings to existing L01/L02/E01; recorded duration is not paid labor or automation share. HubEgo fourth priority table annotations.parquet acquired and joined; all four priority files now archived. Qualify semantic label accuracy, exact upstream revision and standard reader parity; map to L01/L02/E01 preserving uncertainty; no productive utilization, automation or paid labor inference. Contextual HubEgo screening implemented offline and scoped-tested. Native O*NET 31.0 tables unavailable in environment; recover exact CSV archive and verify hashes, resolve unique native task IDs, independently validate semantic labels and context-specific evidence gaps, then wire reviewed links through existing G2/G3.3; no field transfer or scores. O*NET native ZIP recovered, four pins verified, 425 candidate links created; independently review semantic/context correspondence and native DWA coverage, qualify additional tables and ESCO/ROME without geography transfer, no field or economic inference. O*NET 45-table qualification and full native documentary paths replayed. Qualify per-domain measurement semantics, age, uncertainty and independent contextual validity; wire reviewed projections into existing G2 and qualify ESCO/ROME, Dry Lab and robotics; no inferred task-level ratings or scores. G2 native O*NET indexed view and local dispatch verified; qualify HTTP/UI, context relations, additional reference queries, source-specific and independent semantic review, performance, ESCO/ROME/Dry Lab/robotics; no inferred task-level ratings or scores.",
       "steps": {
         "original_references": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/l01_acquisition_20261201.json",
+              "criterion": "Eight public candidate originals acquired and exact private restore verified; METR historical and Epoch native releases distinguished; no capability calibration.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — source acquisition and scoped replay"
+            },
+            {
+              "ref": "audits/l01_capability_second_20261201.json",
+              "criterion": "Nine published originals acquired, native source pins and private restore verified; 66 physical benchmark aggregate cells transcribed and cross-checked, historical runs and TH2 score-point inventory.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped primary-source acquisition and native replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_robot_references_20261202.json",
+              "criterion": "Two original PDFs retrieved, full text reviewed with selected local visual checks; scoped arithmetic replay, discrepancy and unit ambiguity retained; no target calibration or source-code replication.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-document review and arithmetic replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_measurement_acquisition_20261202.json",
+              "criterion": "Exact 140-field acquisition disposition against existing code and nine processes, six independently checked Git blobs and native uncalibrated laser-position replay; no target transfer, source admission or calibration.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — source acquisition and scoped replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_moroop_replay_20261202.json",
+              "criterion": "Exact publisher-matching MoRoOp 1.0.1 archive, 46 native Parquet tables decoded, 2199 footer checks and scoped time/outcome/event reconciliation; experimental context only, no target calibration or rights admission.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native operational replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_moroop_descriptor_20261202.json",
+              "criterion": "Full 27-page primary preprint reviewed, table 7 45 retained-shift counts reconciled, excluded shift explained, 1038 ordered operations chains replayed and due-boundary interpretation refined; no accepted output, calibration, admission or whole-system reliability claim.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary descriptor and native boundary reconciliation"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_flynn_replay_20261202.json",
+              "criterion": "Exact private-manifest-matching Flynn archive reconstructed and CRC checked; 184760 native CSV rows replayed twice, four assets, phase-dependent reliability mask detected and strict sensitivity compared. Public article and package CC BY stated; no calibration or admission. HubEgo/transfer/digital primary routes discovered, original acquisition blocked or pending.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — local native CSV replay and scoped source review"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_flynn_full_20261202.json",
+              "criterion": "Full 4,103,703 native CSV observations across 43 assets and 10,943 matching Parquet footers replayed; publication counts and energy reconciled, phase-quality sensitivity quantified, 43 asset/67 declared edge/24 issue metadata rows examined and 66 electrical edges reconciled to source filter. Six local tests passed; private reproducibility bundle round-trip SHA verified. No Parquet cell comparison, target calibration, canonical admission or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — full native CSV and scoped Parquet metadata replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_ego_transfer_20261202.json",
+              "criterion": "Exact EgoScale and EgoEngine v1 PDFs received, page/size/SHA checked locally, archived privately with Drive size and destination readback. Scoped review of learning scaling, embodiment alignment, task-conditioned binary success and simulation-only generation resource metrics. Equation unit and trial denominator inconsistencies retained; no field cost or productive capacity transfer, no independent replication, native training/rollout data and rights still open.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-document scoped review"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_hubego_catalog_20261202.json",
+              "criterion": "Owner supplied HubEgo native catalog consistent with release 2; 124991 unique episodes, 21259 contributor identifiers counted, 20113.114 h, 56 task labels and 30 categories independently aggregated by scoped decoder; exact Drive roundtrip SHA and identical replay. Official CC BY 4.0 verified; upstream revision, independent standard reader, timed annotations and occupation/process equivalence remain open. No target calibration or individual-level disclosure.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — scoped native catalog replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_hubego_steps_20261202.json",
+              "criterion": "Owner supplied HubEgo release 2 timed step tables, 892465 unique text labels and 2973402 occurrences; all columns decoded and joined to all 124991 catalog episodes, zero orphan rows, 20112.8828715 h clipped union, roundtrip SHA equal and replay identical. Single automatic annotation source; semantic validity, standard independent reader, exact source revision and episode annotation table remain open. No target parameter or status promotion.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native step tables and catalog join review"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_hubego_annotations_20261202.json",
+              "criterion": "Fourth HubEgo priority file acquired and all eight columns decoded, complete one-to-one join to 124991 catalog episodes, no null/empty/orphan/duplicate rows, 35 action families, 18 skill groups, 11 environment types; original Drive readback SHA equal and parsed replay identical. Automatic difficulty and on_task_share not validated human or economic measurements; standard reader and pinned upstream revision pending. No target parameter or status promotion.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native episode annotations and catalog join review"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_onet_native_hubego_20261202.json",
+              "criterion": "Owner supplied O*NET 31.0 complete CSV archive; four historical pins exact, existing graph reproduced, 425 RELATED/PROPOSED label-context links to two native task IDs over 2268 HubEgo occurrences. Offline archive loader and 13 scoped tests; two identical replays, source archive and private package Drive return hashes exact. No confirmed semantic mapping, DWA folding gap retained, no field or economic transfer.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native graph replay and candidate join"
+            }
+          ]
         },
         "scientific_review": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/l01_capability_second_20261201.json",
+              "criterion": "RoboChallenge Zero complete 11-page report, Figure 3 and totals reconciled, scoped protocol limitations and other source inventories; no full cross-benchmark scientific review.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped primary-source acquisition and native replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_process_cost_20261201.json",
+              "criterion": "Exact archived 24,008 TH1.1 runs, original source estimator replay and counter-test; extended existing cost ledger with metered charges, accepted output denominator and missingness safeguards. No target calibration or validated economics.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — pinned source and scoped technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_supervision_integration_20261201.json",
+              "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped documentary review and technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_contracting_reference_20261202.json",
+              "criterion": "Exact dated 36-page primary reference reviewed, conditional rational base/selective replay and numerical continuous-effort counter-regimes, including C0=0 boundary. 21 local tests; no target calibration or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-source review and scoped reference replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_robot_cost_20261202.json",
+              "criterion": "AutoEval specific evaluation-cell intervention, thermal drift and classifier limits, UR5e specifications and RoboTurk demonstration count discrepancy; no target transfer or raw replay.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — scoped documentary review and local contract tests"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_robot_references_20261202.json",
+              "criterion": "Two original PDFs retrieved, full text reviewed with selected local visual checks; scoped arithmetic replay, discrepancy and unit ambiguity retained; no target calibration or source-code replication.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-document review and arithmetic replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_measurement_acquisition_20261202.json",
+              "criterion": "Exact 140-field acquisition disposition against existing code and nine processes, six independently checked Git blobs and native uncalibrated laser-position replay; no target transfer, source admission or calibration.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — source acquisition and scoped replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_data_freshness_20261202.json",
+              "criterion": "Owner-approved data freshness rule; exact refresh inventory 14 IDs; seven scoped metadata checks; historical NIST classified as method-only; contemporary MoRoOp collection dates verified, raw access blocked; no target data or calibration.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — scoped source-vintage review"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_moroop_replay_20261202.json",
+              "criterion": "Exact publisher-matching MoRoOp 1.0.1 archive, 46 native Parquet tables decoded, 2199 footer checks and scoped time/outcome/event reconciliation; experimental context only, no target calibration or rights admission.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native operational replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_moroop_descriptor_20261202.json",
+              "criterion": "Full 27-page primary preprint reviewed, table 7 45 retained-shift counts reconciled, excluded shift explained, 1038 ordered operations chains replayed and due-boundary interpretation refined; no accepted output, calibration, admission or whole-system reliability claim.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary descriptor and native boundary reconciliation"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_robot_economic_sources_20261202.json",
+              "criterion": "Contemporary primary documentary review of awarded procurement, aggregate tariffs and experimental comparison; explicit numerical conflicts and excluded sources, 2025 industrial robot-energy candidate with dated meter commissioning; raw payloads and final rights not acquired, no target calibration.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — economic source discovery and scoped numerical reconciliation"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_flynn_replay_20261202.json",
+              "criterion": "Exact private-manifest-matching Flynn archive reconstructed and CRC checked; 184760 native CSV rows replayed twice, four assets, phase-dependent reliability mask detected and strict sensitivity compared. Public article and package CC BY stated; no calibration or admission. HubEgo/transfer/digital primary routes discovered, original acquisition blocked or pending.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — local native CSV replay and scoped source review"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_flynn_full_20261202.json",
+              "criterion": "Full 4,103,703 native CSV observations across 43 assets and 10,943 matching Parquet footers replayed; publication counts and energy reconciled, phase-quality sensitivity quantified, 43 asset/67 declared edge/24 issue metadata rows examined and 66 electrical edges reconciled to source filter. Six local tests passed; private reproducibility bundle round-trip SHA verified. No Parquet cell comparison, target calibration, canonical admission or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — full native CSV and scoped Parquet metadata replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_ego_transfer_20261202.json",
+              "criterion": "Exact EgoScale and EgoEngine v1 PDFs received, page/size/SHA checked locally, archived privately with Drive size and destination readback. Scoped review of learning scaling, embodiment alignment, task-conditioned binary success and simulation-only generation resource metrics. Equation unit and trial denominator inconsistencies retained; no field cost or productive capacity transfer, no independent replication, native training/rollout data and rights still open.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-document scoped review"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_hubego_catalog_20261202.json",
+              "criterion": "Owner supplied HubEgo native catalog consistent with release 2; 124991 unique episodes, 21259 contributor identifiers counted, 20113.114 h, 56 task labels and 30 categories independently aggregated by scoped decoder; exact Drive roundtrip SHA and identical replay. Official CC BY 4.0 verified; upstream revision, independent standard reader, timed annotations and occupation/process equivalence remain open. No target calibration or individual-level disclosure.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — scoped native catalog replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_hubego_steps_20261202.json",
+              "criterion": "Owner supplied HubEgo release 2 timed step tables, 892465 unique text labels and 2973402 occurrences; all columns decoded and joined to all 124991 catalog episodes, zero orphan rows, 20112.8828715 h clipped union, roundtrip SHA equal and replay identical. Single automatic annotation source; semantic validity, standard independent reader, exact source revision and episode annotation table remain open. No target parameter or status promotion.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native step tables and catalog join review"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_hubego_annotations_20261202.json",
+              "criterion": "Fourth HubEgo priority file acquired and all eight columns decoded, complete one-to-one join to 124991 catalog episodes, no null/empty/orphan/duplicate rows, 35 action families, 18 skill groups, 11 environment types; original Drive readback SHA equal and parsed replay identical. Automatic difficulty and on_task_share not validated human or economic measurements; standard reader and pinned upstream revision pending. No target parameter or status promotion.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native episode annotations and catalog join review"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_hubego_contextual_screen_20261202.json",
+              "criterion": "Implemented existing METH-003-compatible offline proposal helper and 8 local tests; real replay of 892465 HubEgo labels and 2973402 occurrences with 4 narrow analyst-selected rules, two-stage context/object triage and explicit rival/unresolved states. First stage reproduced; exact module/test blob readback. 2048 shirt-fold, 1 water-bottle and 597 hammer explicit object/goal signals, 220 plumbing cues without matched benchmark. Native O*NET task IDs blocked; no confirmed mapping, field transfer, calibration or independent semantic accuracy.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native occurrence replay and scoped implementation review"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_onet_native_hubego_20261202.json",
+              "criterion": "Owner supplied O*NET 31.0 complete CSV archive; four historical pins exact, existing graph reproduced, 425 RELATED/PROPOSED label-context links to two native task IDs over 2268 HubEgo occurrences. Offline archive loader and 13 scoped tests; two identical replays, source archive and private package Drive return hashes exact. No confirmed semantic mapping, DWA folding gap retained, no field or economic transfer.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native graph replay and candidate join"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_onet45_qualification_20261202.json",
+              "criterion": "All 45 pinned native O*NET tables, 1120006 rows, selected structural and native relational checks; 921369 ratings and exclusive flag states, 73438 categorical distributions, update-date coverage; individual table dispositions and four occupation projections. Two complete documentary path replays yield 483241 paths, 421549 distinct task-element candidates, 456411 context candidates. No task-level inferred values, US-France transfer or calibration. Eight scoped local tests, repeated outputs exact, private artifacts returned with matching hashes.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native dimensional qualification and documentary path replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_onet_g2_20261202.json",
+              "criterion": "Optional indexed native O*NET dimension view implemented in existing G2 dispatcher, compact LRU of 16 keys. Exact full forward/reverse equality: 483241 paths, 421549 task-family-element pairs; two identical replays. All 1016 legacy profiles preserved, 1111776 unique native rows via 28417 actual dispatcher page requests, 921369 ratings and all non-descriptive values withheld; exact source pins. 19 scoped local tests, CI POSTLAB/DATA successful but not new G2 tests. Local harness stubs unused ROME/ESCO loaders, no full HTTP/UI/semantic admission, geography transfer or target calibration. Private reproduction and Markdown return hashes verified.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native G2 dispatch and cache replay"
+            }
+          ]
         },
         "specification": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/l01_l02_context_20261201.json",
+              "criterion": "Exact archived O*NET and technological source payloads replayed; 150 separate benchmark configurations, 9 proposed action crosswalks, no occupational capability claim; G2 bidirectional local query and offline browser checks.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — local replay and scoped interface checks"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_technology_data_strategy_20261202.json",
+              "criterion": "Owner-approved data selection by marginal investigation value, physical/digital source families and human-to-robot learning evidence mapped to existing mechanisms; initial six metadata-only candidates and code/fixture checks, no live acquisition or calibration.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — owner decision and scoped metadata implementation"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_hubego_contextual_screen_20261202.json",
+              "criterion": "Implemented existing METH-003-compatible offline proposal helper and 8 local tests; real replay of 892465 HubEgo labels and 2973402 occurrences with 4 narrow analyst-selected rules, two-stage context/object triage and explicit rival/unresolved states. First stage reproduced; exact module/test blob readback. 2048 shirt-fold, 1 water-bottle and 597 hammer explicit object/goal signals, 220 plumbing cues without matched benchmark. Native O*NET task IDs blocked; no confirmed mapping, field transfer, calibration or independent semantic accuracy.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native occurrence replay and scoped implementation review"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_onet_native_hubego_20261202.json",
+              "criterion": "Owner supplied O*NET 31.0 complete CSV archive; four historical pins exact, existing graph reproduced, 425 RELATED/PROPOSED label-context links to two native task IDs over 2268 HubEgo occurrences. Offline archive loader and 13 scoped tests; two identical replays, source archive and private package Drive return hashes exact. No confirmed semantic mapping, DWA folding gap retained, no field or economic transfer.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native graph replay and candidate join"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_onet45_qualification_20261202.json",
+              "criterion": "All 45 pinned native O*NET tables, 1120006 rows, selected structural and native relational checks; 921369 ratings and exclusive flag states, 73438 categorical distributions, update-date coverage; individual table dispositions and four occupation projections. Two complete documentary path replays yield 483241 paths, 421549 distinct task-element candidates, 456411 context candidates. No task-level inferred values, US-France transfer or calibration. Eight scoped local tests, repeated outputs exact, private artifacts returned with matching hashes.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native dimensional qualification and documentary path replay"
+            }
+          ]
         },
         "implementation": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/l01_l02_context_20261201.json",
+              "criterion": "Exact archived O*NET and technological source payloads replayed; 150 separate benchmark configurations, 9 proposed action crosswalks, no occupational capability claim; G2 bidirectional local query and offline browser checks.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — local replay and scoped interface checks"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_process_prospective_20261201.json",
+              "criterion": "Exact archived G1 adoption and G2 context replay, proposed software process (five steps, four transitions), structural prospective paths and separately replayed illustrative economic scenarios; no empirical calibration.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — local replay and scoped editorial checks"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_hubego_contextual_screen_20261202.json",
+              "criterion": "Implemented existing METH-003-compatible offline proposal helper and 8 local tests; real replay of 892465 HubEgo labels and 2973402 occurrences with 4 narrow analyst-selected rules, two-stage context/object triage and explicit rival/unresolved states. First stage reproduced; exact module/test blob readback. 2048 shirt-fold, 1 water-bottle and 597 hammer explicit object/goal signals, 220 plumbing cues without matched benchmark. Native O*NET task IDs blocked; no confirmed mapping, field transfer, calibration or independent semantic accuracy.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native occurrence replay and scoped implementation review"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_onet_native_hubego_20261202.json",
+              "criterion": "Owner supplied O*NET 31.0 complete CSV archive; four historical pins exact, existing graph reproduced, 425 RELATED/PROPOSED label-context links to two native task IDs over 2268 HubEgo occurrences. Offline archive loader and 13 scoped tests; two identical replays, source archive and private package Drive return hashes exact. No confirmed semantic mapping, DWA folding gap retained, no field or economic transfer.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native graph replay and candidate join"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_onet45_qualification_20261202.json",
+              "criterion": "All 45 pinned native O*NET tables, 1120006 rows, selected structural and native relational checks; 921369 ratings and exclusive flag states, 73438 categorical distributions, update-date coverage; individual table dispositions and four occupation projections. Two complete documentary path replays yield 483241 paths, 421549 distinct task-element candidates, 456411 context candidates. No task-level inferred values, US-France transfer or calibration. Eight scoped local tests, repeated outputs exact, private artifacts returned with matching hashes.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native dimensional qualification and documentary path replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_onet_g2_20261202.json",
+              "criterion": "Optional indexed native O*NET dimension view implemented in existing G2 dispatcher, compact LRU of 16 keys. Exact full forward/reverse equality: 483241 paths, 421549 task-family-element pairs; two identical replays. All 1016 legacy profiles preserved, 1111776 unique native rows via 28417 actual dispatcher page requests, 921369 ratings and all non-descriptive values withheld; exact source pins. 19 scoped local tests, CI POSTLAB/DATA successful but not new G2 tests. Local harness stubs unused ROME/ESCO loaders, no full HTTP/UI/semantic admission, geography transfer or target calibration. Private reproduction and Markdown return hashes verified.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — native G2 dispatch and cache replay"
+            }
+          ]
         },
         "calibration": {
           "status": "PENDING",
@@ -3010,20 +3561,47 @@
         "G3.4/G4/G5"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "next_action": "original_references",
       "steps": {
         "original_references": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "Full primary v4 selected and read; further relevant originals and adverse evidence remain open.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "scientific_review": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "P1/P6/P7/P8: symmetric fragmentation and output-share competition, restricted case only; no estimated market power. Conditional theory, no empirical validation.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "formalization": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "pipeline/economic_automation_reference.py",
+              "criterion": "P1/P6/P7/P8: symmetric fragmentation and output-share competition, restricted case only; no estimated market power.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            },
+            {
+              "ref": "tests/test_economic_automation_reference.py",
+              "criterion": "16 targeted local tests passed, including 192 scenario combinations; exact code/test blobs checked. Full integration and generalization pending.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "empirical_test": {
           "status": "PENDING",
@@ -3651,20 +4229,47 @@
         "G4/G5"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "next_action": "original_references",
       "steps": {
         "original_references": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "Full primary v4 selected and read; further relevant originals and adverse evidence remain open.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "scientific_review": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "P1/P2: conditional displaced-worker nominal income and replacement share, not headcount or disposable income. Conditional theory, no empirical validation.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "formalization": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "pipeline/economic_automation_reference.py",
+              "criterion": "P1/P2: conditional displaced-worker nominal income and replacement share, not headcount or disposable income.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            },
+            {
+              "ref": "tests/test_economic_automation_reference.py",
+              "criterion": "16 targeted local tests passed, including 192 scenario combinations; exact code/test blobs checked. Full integration and generalization pending.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "empirical_test": {
           "status": "PENDING",
@@ -3688,20 +4293,47 @@
         "G4/G5"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "next_action": "original_references",
       "steps": {
         "original_references": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "Full primary v4 selected and read; further relevant originals and adverse evidence remain open.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "scientific_review": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "P1/P3: exogenous sector spending share and conditional recycling; no estimated MPC. Conditional theory, no empirical validation.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "formalization": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "pipeline/economic_automation_reference.py",
+              "criterion": "P1/P3: exogenous sector spending share and conditional recycling; no estimated MPC.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            },
+            {
+              "ref": "tests/test_economic_automation_reference.py",
+              "criterion": "16 targeted local tests passed, including 192 scenario combinations; exact code/test blobs checked. Full integration and generalization pending.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "empirical_test": {
           "status": "PENDING",
@@ -3762,20 +4394,47 @@
         "G4/G5"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "next_action": "original_references",
       "steps": {
         "original_references": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "Full primary v4 selected and read; further relevant originals and adverse evidence remain open.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "scientific_review": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "P3–P5/P10: sharing, coalition, corrective margin and separate capital-recycling comparisons; no fiscal recommendation. Conditional theory, no empirical validation.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "formalization": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "pipeline/economic_automation_reference.py",
+              "criterion": "P3–P5/P10: sharing, coalition, corrective margin and separate capital-recycling comparisons; no fiscal recommendation.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            },
+            {
+              "ref": "tests/test_economic_automation_reference.py",
+              "criterion": "16 targeted local tests passed, including 192 scenario combinations; exact code/test blobs checked. Full integration and generalization pending.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "empirical_test": {
           "status": "PENDING",
@@ -9672,16 +10331,30 @@
         "G4/G5 exploratory"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
-      "status": "OPEN",
-      "next_action": "specification",
+      "status": "IN_PROGRESS",
+      "next_action": "Expand beyond first process and relative fifth path order; validate against observed firm and sector evidence, feedbacks and actual economic orders under PROSPECT-001; no numerical transmission established.",
       "steps": {
         "specification": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_process_prospective_20261201.json",
+              "criterion": "Exact archived G1 adoption and G2 context replay, proposed software process (five steps, four transitions), structural prospective paths and separately replayed illustrative economic scenarios; no empirical calibration.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — local replay and scoped editorial checks"
+            }
+          ]
         },
         "replay": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_process_prospective_20261201.json",
+              "criterion": "Exact archived G1 adoption and G2 context replay, proposed software process (five steps, four transitions), structural prospective paths and separately replayed illustrative economic scenarios; no empirical calibration.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — local replay and scoped editorial checks"
+            }
+          ]
         },
         "validation": {
           "status": "PENDING",
@@ -10242,24 +10915,76 @@
         "G4/G5"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
-      "status": "OPEN",
-      "next_action": "original_references",
+      "status": "IN_PROGRESS",
+      "next_action": "Exact Bastani/Cachon 6 April 2026 original recovered and scoped replay completed. Qualify boundary/continuous effort independent review, HDSR replication materials, actual field detection, costs and incentives; obtain separate longitudinal evidence on skill degradation. No cognitive atrophy inferred.",
       "steps": {
         "original_references": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_supervision_integration_20261201.json",
+              "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped documentary review and technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_contracting_reference_20261202.json",
+              "criterion": "Exact dated 36-page primary reference reviewed, conditional rational base/selective replay and numerical continuous-effort counter-regimes, including C0=0 boundary. 21 local tests; no target calibration or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-source review and scoped reference replay"
+            }
+          ]
         },
         "scientific_review": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_supervision_integration_20261201.json",
+              "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped documentary review and technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_contracting_reference_20261202.json",
+              "criterion": "Exact dated 36-page primary reference reviewed, conditional rational base/selective replay and numerical continuous-effort counter-regimes, including C0=0 boundary. 21 local tests; no target calibration or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-source review and scoped reference replay"
+            }
+          ]
         },
         "formalization": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_supervision_integration_20261201.json",
+              "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped documentary review and technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_contracting_reference_20261202.json",
+              "criterion": "Exact dated 36-page primary reference reviewed, conditional rational base/selective replay and numerical continuous-effort counter-regimes, including C0=0 boundary. 21 local tests; no target calibration or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-source review and scoped reference replay"
+            }
+          ]
         },
         "counter_test": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_supervision_integration_20261201.json",
+              "criterion": "Native documentation examples reconciled; existing cost ledger extended with declared review errors and final release truth, integration cash/allocation and G3.3 input preparation. Scoped documentary study; no target calibration or cognitive atrophy inference.",
+              "date": "2026-12-01",
+              "reviewer": "Assistant — scoped documentary review and technical replay"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_contracting_reference_20261202.json",
+              "criterion": "Exact dated 36-page primary reference reviewed, conditional rational base/selective replay and numerical continuous-effort counter-regimes, including C0=0 boundary. 21 local tests; no target calibration or independent validation.",
+              "date": "2026-12-02",
+              "reviewer": "Assistant — primary-source review and scoped reference replay"
+            }
+          ]
         },
         "validation": {
           "status": "PENDING",
@@ -11626,20 +12351,47 @@
         "G2/G3/G4/G5"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "next_action": "original_references",
       "steps": {
         "original_references": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "Full primary v4 selected and read; further relevant originals and adverse evidence remain open.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "scientific_review": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "P1/P6/P7/P8: individual versus coordinated automation, productivity race and entry in restricted regimes. Conditional theory, no empirical validation.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "formalization": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "pipeline/economic_automation_reference.py",
+              "criterion": "P1/P6/P7/P8: individual versus coordinated automation, productivity race and entry in restricted regimes.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            },
+            {
+              "ref": "tests/test_economic_automation_reference.py",
+              "criterion": "16 targeted local tests passed, including 192 scenario combinations; exact code/test blobs checked. Full integration and generalization pending.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "empirical_test": {
           "status": "PENDING",
@@ -11663,20 +12415,47 @@
         "G2/G3/G4/G5"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "next_action": "original_references",
       "steps": {
         "original_references": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "Full primary v4 selected and read; further relevant originals and adverse evidence remain open.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "scientific_review": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "P1/P2 and corollary 1: aggregate nominal profit gap, frictionless prisoner's dilemma and saturation versus marginal wedge. Conditional theory, no empirical validation.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "formalization": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "pipeline/economic_automation_reference.py",
+              "criterion": "P1/P2 and corollary 1: aggregate nominal profit gap, frictionless prisoner's dilemma and saturation versus marginal wedge.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            },
+            {
+              "ref": "tests/test_economic_automation_reference.py",
+              "criterion": "16 targeted local tests passed, including 192 scenario combinations; exact code/test blobs checked. Full integration and generalization pending.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "empirical_test": {
           "status": "PENDING",
@@ -12218,20 +12997,47 @@
         "G2/G3/G4/G5"
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; materiality or scheduled scientific stage; PRODUCT-FIRST preserved",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "next_action": "original_references",
       "steps": {
         "original_references": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "Full primary v4 selected and read; further relevant originals and adverse evidence remain open.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "scientific_review": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "https://arxiv.org/abs/2603.20617v4",
+              "criterion": "P1 and corollary 2: static sector demand loss and sign reversal; no dynamic spiral claimed. Conditional theory, no empirical validation.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "formalization": {
-          "status": "PENDING",
-          "evidence": []
+          "status": "IN_PROGRESS",
+          "evidence": [
+            {
+              "ref": "pipeline/economic_automation_reference.py",
+              "criterion": "P1 and corollary 2: static sector demand loss and sign reversal; no dynamic spiral claimed.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            },
+            {
+              "ref": "tests/test_economic_automation_reference.py",
+              "criterion": "16 targeted local tests passed, including 192 scenario combinations; exact code/test blobs checked. Full integration and generalization pending.",
+              "date": "2026-11-30",
+              "reviewer": "Assistant — scoped primary-text review and local deterministic tests, not independent empirical qualification"
+            }
+          ]
         },
         "empirical_test": {
           "status": "PENDING",
