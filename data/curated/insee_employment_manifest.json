@@ -1,16 +1,16 @@
 {
-  "quarter_count": 50,
+  "quarter_count": 51,
   "sector_count": 10,
-  "data_rows": 500,
+  "data_rows": 510,
   "first_quarter": "2014-T1",
-  "last_quarter": "2026-T2",
+  "last_quarter": "2026-T3",
   "reported_arithmetic_anomalies": 0,
   "anomalies_sample": [],
   "primary_source_2026_T2_total_anchor_27021_1_thousands": {
-    "observed": 27021.1,
-    "matches_original_release": true
+    "observed": 27126.0,
+    "matches_original_release": false
   },
-  "raw_sha256": "a13c18d4fd17ff7684db8adb56e92642b31a345af529b46f68e8d0046e159a48",
+  "raw_sha256": "30936cd4c388aabfe2636376a1640f79e8dec8df0984143046730c5c58f7af86",
   "publisher": "Insee",
   "geography": "France hors Mayotte",
   "unit": "thousands of employees",
@@ -23,11 +23,11 @@
   "license": "Licence Ouverte / Open Licence 2.0 (Etalab)",
   "license_url": "https://www.insee.fr/fr/information/2008466?page=copyright.htm",
   "dataset_url": "https://www.insee.fr/fr/statistiques/2496914",
-  "publication_gate": "PASS_INSEE_DESCRIPTIVE_ONLY",
-  "observed_at_utc": "2026-11-24T08:59:05.039626+00:00",
+  "publication_gate": "BLOCKED_HISTORIC_VINTAGE_REVIEW",
+  "observed_at_utc": "2026-12-03T11:14:31.405569+00:00",
   "download_evidence": {
-    "sha256": "a13c18d4fd17ff7684db8adb56e92642b31a345af529b46f68e8d0046e159a48",
-    "bytes": 51977,
+    "sha256": "30936cd4c388aabfe2636376a1640f79e8dec8df0984143046730c5c58f7af86",
+    "bytes": 19143,
     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
     "url": "https://www.insee.fr/fr/statistiques/fichier/2496914/econ-gen-empl-salarie-trim.xlsx"
   }
