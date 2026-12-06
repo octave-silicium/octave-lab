@@ -12,3 +12,7 @@ Lire NETWORK-001 v1.1 et KPI-001 avant tout travail participatif. Réciprocité 
 
 ## POSTLAB-GAP-002 — complément obligatoire du 29/11/2026
 Lire docs/POSTLAB-GAP-002.md et governance/postlab_gap_002_v1.json en plus du suivi POSTLAB unifié (383 entrées, 297 historiques préservées). Avant/après chaque jalon : réconcilier tous les ajouts, rattachements M/SH/AC/LIM/POSTLAB, preuves, droits, formalisation, données, calibration, validation et réfutation; reçu exhaustif et reports motivés. Aucun nouveau moteur, aucun gate, V3e et PRODUCT-FIRST inchangés. Aucun DONE sans preuve. Les indicateurs restent candidats.
+
+
+## AI-WORKFLOW-001 — assistance agentique (06/12/2026)
+Lire docs/AI-WORKFLOW-001.md pour toute délégation ou sous-agent. L'assistance agentique ne change aucun gate, moteur, registre ni priorité V3e; paralléliser uniquement les travaux indépendants utiles. Mission explicite, preuve vérifiable, revue indépendante, limites et reçu POSTLAB. Pas d'auto-certification, de publication/collecte réelle, d'achat ou de transfert de données privées par défaut. Ne pas déposer d'archives privées dans ce dépôt public.
