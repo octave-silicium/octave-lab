@@ -22,3 +22,7 @@ Chaque développement doit débloquer un résultat, réduire une incertitude/ris
 
 ## Complément NETWORK v1.1 — 28/11/2026
 Réciprocité comme condition de valeur du chantier C : preuve de première contribution utile ET restitution utile N1, retour léger avant N2, rétention J30/J90 et gain marginal de connaissance avant extensions. N0 vérifie collecte, droits/sécurité, revue et proposition de valeur. N1–N5 conservent leurs identifiants historiques, ordre dépendant de preuves ; pas de portail, forum, orchestration d'agents distribués ou automatisation prématurés. Les analyses publiques peuvent amorcer le réseau sans collecte réelle ; V3e inchangé, B0/N0 préparatoires en parallèle. Voir NETWORK-001 et KPI-001.
+
+
+## Assistance agentique — 06/12/2026
+[AI-WORKFLOW-001](AI-WORKFLOW-001.md) est la déclinaison publique des méthodes de délégation validées. Elle s'applique aux travaux nécessaires au chemin critique; ni nouveau moteur ni nouvelle roadmap. Rôles à la demande, revue indépendante, traces et preuve; aucun agent autonome, service payant ou déploiement revendiqué. La priorité V3e et les dépendances N0/B0 restent inchangées.
