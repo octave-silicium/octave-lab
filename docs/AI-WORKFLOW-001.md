@@ -22,3 +22,7 @@ Chaque tâche consigne question, commit/versions, preuves, tests réellement ex�
 
 ## Compatibilité ARCH-002-ADAPTIVE-20261202
 La restriction « aucun nouveau moteur, couche ou gate » concerne ce seul chantier de délégation; elle ne révoque pas l'architecture adaptive. Tout futur composant scientifique reste soumis à BENCH/ADR et à la preuve de valeur matérielle, avec les obligations et gates historiques préservés. Branche de travail : integration/reconciliation-20261129, sans fusion ni publication de produit.
+
+
+## Matérialisation locale — catalogue public v1
+`governance/agent_workflow_catalog_v1.json` contient uniquement 12 rôles scientifiques OL, 10 skills OL et leurs deux dépendances transversales génériques CORE-02/CORE-05. Exécuter avec Python 3.11+ `python scripts/materialize_agent_workflow.py --check` puis, après revue, `python scripts/materialize_agent_workflow.py`. Le script produit 12 SKILL.md, 12 fiches et 12 profils TOML de sous-agents dans la copie locale, sans réseau ni lancement d'agents; le skill de dispatch natif préexistant est conservé. Ne jamais copier le catalogue privé complet. Les agents héritent des permissions du parent: aucune sécurité garantie par instructions seules. Ce chantier ne limite pas la portée de l'architecture adaptive, ne modifie aucun registre ni gate et ne vaut pas preuve scientifique. Compatibilité Codex et exécution de ce sous-ensemble public restent à confirmer.
