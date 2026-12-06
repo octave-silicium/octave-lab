@@ -1,0 +1,274 @@
+{
+  "version": "1.0",
+  "date": "2026-12-06",
+  "status": "DOCUMENTED_NOT_DEPLOYED",
+  "scope": "Public OCTAVE LAB scientific roles and their generic shared QA/code audit dependencies only",
+  "contract": {
+    "inputs": [
+      "question",
+      "context_of_use",
+      "allowed_data",
+      "scope",
+      "budget",
+      "acceptance_criteria"
+    ],
+    "outputs": [
+      "artifact",
+      "provenance",
+      "tests",
+      "limitations",
+      "reviewer",
+      "status",
+      "next_action"
+    ],
+    "defaults": [
+      "least privilege",
+      "no private archives",
+      "no empirical claim without evidence",
+      "independent review",
+      "respect POSTLAB and existing gates"
+    ]
+  },
+  "agents": [
+    {
+      "id": "OL-A01",
+      "name": "Scientific Researcher",
+      "mission": "Recherche scientifique approfondie",
+      "skills": [
+        "OL-01",
+        "OL-02"
+      ],
+      "status": "DOCUMENTED",
+      "permissions": "read-only by default; writes scoped by explicit task; no external publication/send/payment; independent review required for critical results"
+    },
+    {
+      "id": "OL-A02",
+      "name": "Evidence Analyst",
+      "mission": "Qualification preuves et benchmarks",
+      "skills": [
+        "OL-01",
+        "OL-05"
+      ],
+      "status": "DOCUMENTED",
+      "permissions": "read-only by default; writes scoped by explicit task; no external publication/send/payment; independent review required for critical results"
+    },
+    {
+      "id": "OL-A03",
+      "name": "Data Scout",
+      "mission": "Détection nouvelles sources",
+      "skills": [
+        "OL-02"
+      ],
+      "status": "DOCUMENTED",
+      "permissions": "read-only by default; writes scoped by explicit task; no external publication/send/payment; independent review required for critical results"
+    },
+    {
+      "id": "OL-A04",
+      "name": "Data Engineer",
+      "mission": "Collecte, transformation, historisation",
+      "skills": [
+        "OL-02",
+        "OL-03"
+      ],
+      "status": "DOCUMENTED",
+      "permissions": "read-only by default; writes scoped by explicit task; no external publication/send/payment; independent review required for critical results"
+    },
+    {
+      "id": "OL-A05",
+      "name": "Economist",
+      "mission": "Mécanismes économiques",
+      "skills": [
+        "OL-04"
+      ],
+      "status": "DOCUMENTED",
+      "permissions": "read-only by default; writes scoped by explicit task; no external publication/send/payment; independent review required for critical results"
+    },
+    {
+      "id": "OL-A06",
+      "name": "Econometrician",
+      "mission": "Statistiques et économétrie",
+      "skills": [
+        "OL-04",
+        "OL-06"
+      ],
+      "status": "DOCUMENTED",
+      "permissions": "read-only by default; writes scoped by explicit task; no external publication/send/payment; independent review required for critical results"
+    },
+    {
+      "id": "OL-A07",
+      "name": "Simulation Engineer",
+      "mission": "Construction simulateurs",
+      "skills": [
+        "OL-04",
+        "OL-06",
+        "CORE-02"
+      ],
+      "status": "DOCUMENTED",
+      "permissions": "read-only by default; writes scoped by explicit task; no external publication/send/payment; independent review required for critical results"
+    },
+    {
+      "id": "OL-A08",
+      "name": "Foresight Analyst",
+      "mission": "Prospective et scénarios",
+      "skills": [
+        "OL-06",
+        "OL-07"
+      ],
+      "status": "DOCUMENTED",
+      "permissions": "read-only by default; writes scoped by explicit task; no external publication/send/payment; independent review required for critical results"
+    },
+    {
+      "id": "OL-A09",
+      "name": "Sector Analyst",
+      "mission": "Investigations sectorielles",
+      "skills": [
+        "OL-08"
+      ],
+      "status": "DOCUMENTED",
+      "permissions": "read-only by default; writes scoped by explicit task; no external publication/send/payment; independent review required for critical results"
+    },
+    {
+      "id": "OL-A10",
+      "name": "Forecast Auditor",
+      "mission": "Évaluation des prévisions",
+      "skills": [
+        "OL-07",
+        "OL-09"
+      ],
+      "status": "DOCUMENTED",
+      "permissions": "read-only by default; writes scoped by explicit task; no external publication/send/payment; independent review required for critical results"
+    },
+    {
+      "id": "OL-A11",
+      "name": "Scientific Reviewer",
+      "mission": "Relecture indépendante",
+      "skills": [
+        "OL-09",
+        "CORE-05"
+      ],
+      "status": "DOCUMENTED",
+      "permissions": "read-only by default; writes scoped by explicit task; no external publication/send/payment; independent review required for critical results"
+    },
+    {
+      "id": "OL-A12",
+      "name": "Intelligence Editor",
+      "mission": "Rapports commercialisables",
+      "skills": [
+        "OL-08",
+        "OL-10"
+      ],
+      "status": "DOCUMENTED",
+      "permissions": "read-only by default; writes scoped by explicit task; no external publication/send/payment; independent review required for critical results"
+    }
+  ],
+  "skills": [
+    {
+      "id": "OL-01",
+      "name": "Scientific Due Diligence",
+      "inputs": "Question, publication, version, DOI",
+      "procedure": "Chercher publications originales; extraire méthode, résultats et limites; comparer sources indépendantes; qualifier biais et contradictions",
+      "output": "Dossier preuves et bibliographie",
+      "acceptance": "Chaque affirmation traçable; distinguer résultat et interprétation",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "OL-02",
+      "name": "Data Source Qualification",
+      "inputs": "Source candidate et usage",
+      "procedure": "Contrôler licence, couverture, population, unité, granularité, fréquence et ruptures; qualifier indépendance; statuer admissibilité par usage",
+      "output": "Fiche source et blocages",
+      "acceptance": "Droits et comparabilité explicitement contrôlés",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "OL-03",
+      "name": "Data Ingestion",
+      "inputs": "Source qualifiée et schéma",
+      "procedure": "Épingler version; préserver brut autorisé; normaliser; dédupliquer; contrôler schéma et unités; historiser empreintes",
+      "output": "Dataset, manifeste, diff et tests",
+      "acceptance": "Rejeu déterministe; aucune promotion si droits ou qualité insuffisants",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "OL-04",
+      "name": "Economic Mechanisms",
+      "inputs": "Mécanisme et contexte",
+      "procedure": "Formaliser variables, équations, hypothèses, causalité, interactions, seuils; identifier données et réfutation",
+      "output": "Contrat mécanisme et tests",
+      "acceptance": "Unités, domaines et preuve distincts; aucun effet empirique inventé",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "OL-05",
+      "name": "AI Capability Assessment",
+      "inputs": "Benchmark/démonstration et tâche",
+      "procedure": "Épingler modèle/date/protocole; qualifier coût, temps, conditions, contrôle humain, sélection et reproductibilité",
+      "output": "Fiche capacité et limites",
+      "acceptance": "Capacité ≠ adoption ≠ substitution",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "OL-06",
+      "name": "Scenario Modeling",
+      "inputs": "Question, données et modèle qualifiés",
+      "procedure": "Définir référence et trajectoires opposées; simuler, tester sensibilités et seuils; qualifier rétroactions et incertitudes",
+      "output": "Scénarios conditionnels reproductibles",
+      "acceptance": "Pas de probabilités arbitraires; hypothèses et plages tracées",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "OL-07",
+      "name": "Forecast Validation",
+      "inputs": "Prévision datée et observation",
+      "procedure": "Épingler prévision ex ante; définir métrique et horizon; confronter à observation disponible; documenter écart et révisions",
+      "output": "Registre de scoring",
+      "acceptance": "Aucune réécriture rétroactive; vintages conservés",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "OL-08",
+      "name": "Sector Intelligence",
+      "inputs": "Question décisionnelle et périmètre",
+      "procedure": "Qualifier besoins, séries et sources; trianguler; analyser mécanismes pertinents et alternatives; produire RESULT/PROSPECT",
+      "output": "Dossier sectoriel et preuves",
+      "acceptance": "18 sections ou limites motivées; aucune causalité non identifiée",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "OL-09",
+      "name": "Scientific Red Team",
+      "inputs": "Dossier à auditer",
+      "procedure": "Vérifier affirmations, hypothèses, données, code; chercher contre-exemples et scénarios opposés; séparer défaut critique et réserve",
+      "output": "Rapport contradictoire et corrections",
+      "acceptance": "Revue indépendante; pas d'auto-certification",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "OL-10",
+      "name": "Intelligence Publication",
+      "inputs": "Résultats validés et droits",
+      "procedure": "Séparer rapport privé et sortie publique; synthétiser sans extrapoler; vérifier citations, graphiques et données divulguées",
+      "output": "Rapport, synthèse et preuve",
+      "acceptance": "Approbation avant publication; cohérence RESULT/UX",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "CORE-02",
+      "name": "Code Audit",
+      "inputs": "Diff, exigences et environnement",
+      "procedure": "Inspecter code et dépendances; tests unitaires/intégration/régression; vérifier sécurité et reproductibilité",
+      "output": "Revue et preuves tests",
+      "acceptance": "Pas de PASS sans exécution",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "CORE-05",
+      "name": "Quality Assurance",
+      "inputs": "Livrable et critères",
+      "procedure": "Contrôler calculs, sources, tests, confidentialité, droits, cohérence; classer défauts; demander revue",
+      "output": "Reçu qualité et décision",
+      "acceptance": "Indépendance et blocage si défaut critique",
+      "status": "DOCUMENTED"
+    }
+  ]
+}
