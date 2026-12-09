@@ -1,0 +1,125 @@
+{
+  "id": "V3E-DRYLAB-GDPVAL-RLI-20261209",
+  "date": "2026-12-09",
+  "status": "SCOPED_PRIMARY_PROTOCOL_AND_AGGREGATE_MIRROR_REPLAY_NATIVE_BLOCKED",
+  "baseline_commit": "c4f834b3a67c2f6682596988988cc0f1675c3279",
+  "sources": [
+    {
+      "url": "https://arxiv.org/html/2510.04374",
+      "scope": "Selected primary HTML sections 2–5 and appendix A.2/A.4/A.6; no complete original binary acquired or full paper review claimed."
+    },
+    {
+      "url": "https://huggingface.co/datasets/openai/gdpval",
+      "scope": "V2 viewer and card; 220 displayed rows, 12 displayed fields, 44 occupations, 9 sectors; no full row replay."
+    },
+    {
+      "url": "https://arxiv.org/html/2510.26787v1",
+      "scope": "Selected primary HTML sections 3–5; published protocols and results; original PDF not recovered."
+    },
+    {
+      "url": "https://labs.scale.com/leaderboard/rli",
+      "scope": "Primary methodology page, original 230 private/10 public design; latest full leaderboard row-level extraction not verified."
+    },
+    {
+      "url": "https://huggingface.co/datasets/cais/rli-public-set/blob/main/metadata.csv",
+      "scope": "10 metadata rows transcribed from publisher browser display, short revision 54e7292; no source bytes or attached files acquired; declared public-set Apache-2.0, third-party rights open."
+    },
+    {
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "scope": "Fable 5.2 high-effort RLI 41.3% reported; linked system card access failed, exact denominator and run lineage not directly established."
+    }
+  ],
+  "gdpval": {
+    "full_tasks_declared": 1320,
+    "public_tasks_declared": 220,
+    "occupations": 44,
+    "sectors": 9,
+    "viewer_fields": 12,
+    "reported_onet_task_count": 208,
+    "reported_skill_count": 25,
+    "reported_work_activity_count": 26,
+    "auto_grader_excluded": 12,
+    "agreement_human": 0.708,
+    "agreement_human_auto": 0.657,
+    "agreement_definition": "ordinal 1-absolute score difference, not categorical accuracy; subset and valid-grading selection apply",
+    "prior_task_file_sha256": "f8422fab9b21d90c0ee5f0659842ab666d418cb8940842918f9f4b0df7ae0202",
+    "prior_card_sha256": "1597a46f191bffd916d8140be98edcd5700cc9abb8877f022c869cc470aee2c5",
+    "prior_footer_verified_rows": 220,
+    "source_revision": "11e7900cdcac61bc4daf59e65feb238acda98fbf",
+    "native_replay": false,
+    "task_table_download": "DNS failure from local runtime; encrypted original historical file not restored in this session.",
+    "mirror_rows": 11,
+    "mirror_distinct_versions": 11,
+    "mirror_latest_model_release": "2025-12-11",
+    "mirror_win_or_tie_invariant": "0 <= win <= win_or_tie <= 1 on all 11; tie and loss derived; no underlying denominator or evaluator-level outcomes."
+  },
+  "rli": {
+    "declared_projects": 240,
+    "private_protocol_n": 230,
+    "public_n": 10,
+    "domains": 23,
+    "total_usd_declared": 143991,
+    "public_metadata": {
+      "rows": 10,
+      "cost_sum_usd": 4995,
+      "hours_known": 8,
+      "hours_known_sum": 216,
+      "cost_matched_usd": 3390,
+      "missing_hours": 2,
+      "median_cost_usd": 150,
+      "median_known_hours": 18.5,
+      "raw_bytes_verified": false
+    },
+    "mirror_rows": 21,
+    "mirror_distinct_versions": 21,
+    "compatible_n230": 1,
+    "compatible_n240": 20,
+    "compatible_both": 1,
+    "compatible_neither": 1,
+    "tolerance_fraction": 0.00005,
+    "compatibility_not_observed_counts": true,
+    "top_mirror_score": 0.4125,
+    "top_compatible_n240_count": 99,
+    "top_publisher_rounded_score": 0.413,
+    "actual_n": null,
+    "public_full_size_declared": "624 MB",
+    "native_public_payload_acquired": false,
+    "private_payload_publicly_unavailable": true
+  },
+  "archive": {
+    "sha256": "0e30eb4c87a04c60d58979ddce2bd10ae14424c35e2dfc12eda034c436060b88",
+    "members": {
+      "gdpval_external_csv": "0421e702386009e334aa5608c970400f1a795d36c19126f715ae8bfcac71de4c",
+      "rli_external_csv": "3cd156affa66e09546dd297863ba90fc22c09a1dfa0769f5cf91281788a2b005",
+      "benchmark_metadata_csv": "6fad6e9ee680ff3715f7777253af196189708091aefe860d72ce3c4c17cde7db"
+    },
+    "both_benchmarks_constituents_eci": true
+  },
+  "economics": {
+    "gdpval_reference": "Appendix A.2.1: expected attempts plus review, fallback human completion, constant conditional success assumption; scope theoretical, not field estimate.",
+    "rli_reference": "Section 3.3: bundle cost reduction under ex-post cheapest successful method; no guarantee failures detectable or cheapest method known ex ante.",
+    "tests": "10 synthetic assertions including denominator arithmetic and p=0/1 and n=0 boundary cases, no independent test review.",
+    "target_parameters_changed": 0
+  },
+  "replay": {
+    "runs": 2,
+    "byte_identical": true,
+    "private_report_sha256": "0577c0d1e92aa228bf2f10d17f4e3b5bf0ccf568019d63a6e12256d1c3024cca",
+    "private_script_sha256": "a98a3c68c637b3abf17ec23fa3c0a9b028ef22b7315c6e8563def2cadb944b42",
+    "drive_provider_sha256_matches": 2,
+    "owner_only": true,
+    "prior_epoch_governance_ci": 48215397954,
+    "prior_epoch_governance_ci_status": "success"
+  },
+  "limitations": [
+    "Native GDPval task rows, attachment manifests and run-level evaluations not replayed; recover original pinned parquet and card, qualify terms and obtain versioned task-to-O*NET mapping and outcomes where authorized.",
+    "RLI public metadata browser transcription only; recover metadata and briefs, qualify attachments by material need, do not acquire restricted 230-project set by unauthorized means. Published aggregate denominators inconsistent with original protocol; reconcile before historical fitting.",
+    "No inference of French employment effects, job substitution, causal productivity, actual cost savings or workload shares. GDPval and RLI ECI constituents, not independent evidence.",
+    "No admission, calibration, new engine, operational G2 joins, public-facing release or merge. No full independent paper review or validation. Existing 140 unknown parameters and nine processes preserved."
+  ],
+  "continuity": {
+    "postlab_obligations": 383,
+    "roadmap_priority": "V3e/V4 unchanged",
+    "next": "Recover pinned GDPval parquet and RLI public metadata/briefs; qualify native tasks and primary scored configurations, then Anthropic Economic Index and Physical Lab, consolidate L01/L02 by materiality."
+  }
+}
