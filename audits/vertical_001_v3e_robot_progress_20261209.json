@@ -1,0 +1,191 @@
+{
+  "id": "V3E-PHYSICAL-PROGRESSION-20261209",
+  "date": "2026-12-09",
+  "status": "PUBLISHED_LATENT_SCORE_TREND_REPLAY_NOT_ADMITTED",
+  "baseline_commit": "2a91eec4916e07d032baadcc4e46d3158c245752",
+  "prior_ci": {
+    "id": 48227651832,
+    "status": "success"
+  },
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2611.37509",
+      "scope": "Primary full text through abstract page, sections 2.1–2.5, 3.2 and Appendices A–F selected tables and methods. HTML and project site direct requests blocked; no original binary or trial records."
+    },
+    {
+      "url": "https://www.withplayground.ai/research/benchmarking-accelerating-frontier",
+      "scope": "Primary indexed Dec 4 report, selected human pace and Operator Ladder methodology; direct open unavailable. No trial replay."
+    },
+    {
+      "url": "https://robocurve.org/rci/",
+      "scope": "Primary indexed October 15 article, 11 configurations of 9 models, no native export acquired."
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.18647",
+      "scope": "Primary abstract and project site, four-task data diversity study, not original full-text or data replay."
+    },
+    {
+      "url": "https://epoch.ai/publications/how-fast-could-robot-production-scale-up",
+      "scope": "April 22 production scenario and component constraints, separate from software capability, not independent BOM replay."
+    }
+  ],
+  "meta_analysis": {
+    "declared_trials": 395092,
+    "cases": 212,
+    "policies": 44,
+    "simulation_benchmarks": 4,
+    "settings": 6,
+    "table3_transcribed_rows": 44,
+    "policy_benchmark_pairs": 80,
+    "multi_benchmark_policies": 25,
+    "cross_arm_group_policies": 13,
+    "benchmark_policy_counts": {
+      "LIBERO": 21,
+      "SimplerEnv": 15,
+      "RoboTwin": 17,
+      "RoboDojo": 27
+    },
+    "model": "logit(expected score)=(mu+gamma-beta)/(400/ln(10)); fractional expected score odds, not binary success except binary trials; same family fine-tuned checkpoints linked, anchor-dependent context offset. No original Rasch fit or bootstrap.",
+    "published_slope_all": 171,
+    "published_slope_ci": [
+      116,
+      238
+    ],
+    "recalculated_slope_all": 169.68871739695024,
+    "recalculated_r2": 0.5439132892503336,
+    "published_r2": 0.55,
+    "recalculated_doubling_months": 8.515262542806392,
+    "point_fit_comparison": [
+      {
+        "cohort": "all",
+        "n": 44,
+        "published": 171,
+        "replay": 169.68871739695024
+      },
+      {
+        "cohort": "without RT-1",
+        "n": 43,
+        "published": 200,
+        "replay": 198.75379510576525
+      },
+      {
+        "cohort": "two-arm benchmarks",
+        "n": 30,
+        "published": 206,
+        "replay": 205.12831168831167
+      },
+      {
+        "cohort": "one-arm only",
+        "n": 14,
+        "published": 104,
+        "replay": 103.49581676038953
+      },
+      {
+        "cohort": "from 2024",
+        "n": 40,
+        "published": 231,
+        "replay": 228.18371243844427
+      },
+      {
+        "cohort": "before July 2026",
+        "n": 31,
+        "published": 113,
+        "replay": 112.47608695652174
+      }
+    ],
+    "recent_sensitivity": {
+      "since_june_n": 15,
+      "slope": 617.1891891891889,
+      "alternative_excluding_hy_vla_n": 14,
+      "alternative_slope": 613.463414634146,
+      "published_since_G05_n": 14,
+      "published_slope": 608,
+      "disposition": "Month granularity and within-month chronology unresolved; exclusion sensitivity not asserted as exact source cohort."
+    },
+    "published_trends": {
+      "all_policies_before": 107,
+      "all_policies_since": 608,
+      "record_setters_before": 69,
+      "record_setters_since": 727,
+      "benchmark_medians": 372,
+      "robodojo_best": 877,
+      "record_setters_since_n": 8,
+      "record_setters_since_ci": [
+        536,
+        1323
+      ],
+      "all_policies_since_ci": [
+        194,
+        1004
+      ],
+      "best_kink_bootstrap_share_anchored_pct": 48,
+      "best_kink_bootstrap_share_least_squares_pct": 58.6,
+      "disposition": "Recent acceleration evidence, not durable causal regime; only 12 records and no exact dates. No new forecast fitted."
+    },
+    "transformed": {
+      "doubling_elo_exact": 120.41199826559247,
+      "all_doubling_months_from_published_ci": [
+        6.071193189861805,
+        12.45641361368198
+      ],
+      "recent_records_doubling_months_from_ci": [
+        1.0921723198693194,
+        2.6957910059461
+      ],
+      "top_vs_RT1_factor": 17.78279410038923,
+      "median_difficulty_ratio_RoboDojo_LIBERO": 1161.4486138403427
+    },
+    "validation": {
+      "hidden_cases": 61,
+      "mae_task_model": 6.8,
+      "mae_aggregate_model": 6.4,
+      "mae_task_average": 11.9,
+      "task_model_relative_mae_reduction": 0.4285714285714286,
+      "one_source_LIBERO_to_RoboTwin_mae": 12.9,
+      "baseline": 10.1,
+      "max_observed_example_error_pp": 38.9,
+      "example": "OpenVLA-OFT LIBERO 97.2 observed vs 58.3 predicted",
+      "interpretation": "Aggregate model slightly better at predicting mean; task model supplies task-level difficulty, cross-arm transfer weaker. Hyperparameter selection on hidden benchmark test may limit independent out-of-sample interpretation. No validation in real workplaces."
+    }
+  },
+  "physical_freshness": {
+    "playground_report_date": "2026-12-04",
+    "reported_human_teleoperator_relative_pace": 0.3333333333333333,
+    "reported_recent_pace_doubling_months": 7,
+    "reported_prior_doubling_months": 23,
+    "real_benchmark_tasks": 458,
+    "novice_tier": 456,
+    "other_tiers": 2,
+    "scope": "same robot teleoperator, not unaided human or paid workplace output; benchmark-specific throughput within time limit; no parity date adopted",
+    "robocurve": "9 models/11 configurations, candidate for independent contextual comparison; exact all-runs records needed",
+    "lin": "40k+ demonstrations, 15k+ physical rollouts, diversity power law in single-task experiments, no general exponent"
+  },
+  "production": {
+    "epoch_date": "2026-04-22",
+    "estimated_2025_humanoids": 16000,
+    "estimated_2025_quadrupeds": 81000,
+    "estimated_2025_arms": 570000,
+    "estimated_reducer_ceiling_humanoids_per_year": 500000,
+    "assumption": "all relevant supply redirected; scenario not actual production constraint, underlying BOM not replayed",
+    "factory_latency": "separate capacity, qualification, supply chain and installation clocks; no adoption or labor estimate"
+  },
+  "replay": {
+    "scope": "44 published point estimates and month labels transcribed; six cohorts comparable to Table 11; additional sensitivity; published slope-to-odds and score conversions; two byte-identical complete executions, seven assertions after correcting initial too-narrow approximate 1200 ratio check. No source raw records or original model fit.",
+    "script_sha256": "c2cf56a750a25fb5fa3b86d2e0910e6eae39babe27a107ec9a2f72ab38804d24",
+    "report_sha256": "b56e67d0033cd574cdf3c253761079f7ae57d0a5b842548c193ad6db6933e9b0",
+    "private_drive_provider_hash_matches": 2,
+    "owner_only": true
+  },
+  "limits": [
+    "Rounded monthly transcription does not reproduce original date precision or latent model estimation. No full trial likelihood, uncertainty refit, new benchmark calibration or rights admission.",
+    "Do not conflate fractional expected score odds with probability of full completion, physical productivity, manufacturing capacity, adoption or employment. No direct comparison of 7-month pace doubling with Elo odds doubling.",
+    "No new engine, operational G2 mapping, target parameter, deployment, merge or publication."
+  ],
+  "continuity": {
+    "postlab_obligations": 383,
+    "unknown_target_fields": 140,
+    "reference_processes": 9,
+    "roadmap_priority": "V3e/V4 unchanged",
+    "next": "Field economics: reconcile installed costs, maintenance, paid human reference, accepted output and energy; qualify material original progression/physical data without arbitrary exhaustive gate, then L01/L02 consolidation."
+  }
+}
