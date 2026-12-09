@@ -1,0 +1,2713 @@
+{
+  "id": "V3E-PHYSICAL-EGO-TRANSFER-20261209",
+  "status": "REVIEWED",
+  "date": "2026-12-09",
+  "reviewer": "Assistant — scoped aggregate arithmetic replay and selected primary-source review, not independent review",
+  "scope": "Scoped aggregate arithmetic and selected primary human-to-robot transfer evidence, not native data, model replication, independent validation, admission, calibration, mapping, release or merge.",
+  "baseline_commit": "a905ea7a5125b16c028c8096ac4b2ad99618b015",
+  "next_milestone": "Qualify recent embodied progression and scaling studies by materiality, then field economics and L01/L02 consolidation.",
+  "dispositions": [
+    {
+      "id": "A1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH04",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-PH07",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO01",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A1-MO04",
+      "status": "PROGRESSED",
+      "reason": "EgoVerse recording budgets and SiMDex low-data comparison distinguish robot demonstration demand from total collection, compute and integration cost. EgoEngine historical task heterogeneity retained; DexEngine abstract describes simulation-generated training data, not physical productive throughput. No accepted-unit or target cost calibration.",
+      "next_action": "Qualify actual digital usage and invoice reconciliation, independent review/rework and error outcomes, paid labor avoidability, integration budgets and apply to G3.3 with category reconciliation; qualify robotic capital/maintenance and capacity. Complete calibration and independent validation. Contracting-reference helper added; qualify actual incentive regimes and avoid double counting transfer wages; independent proof/numerical review open. Robotic conditional cell contract implemented; obtain and qualify actual installed cost, maintenance, power by state, operating logs, quality and intervention payroll; apply to G3.3, calibrate and independently validate. Two primary texts recovered and scoped arithmetic checked; obtain source data/code and resolve dimensional/denominator issues before applying reliability or TCO parameters. Use 140-field acquisition disposition; prioritize NIST PLC/robot logs and exact source documentation, energy and matched labor/quality/cost measurements; keep target null until transfer qualified. Apply owner-approved freshness checks: distinguish collection, release, revision, acquisition, version and observation coverage; prioritize current native evidence, retain historic vintages, obtain MoRoOp and remaining target measurements without transfer. MoRoOp native July 2026 experimental replay available; obtain full descriptor, independently compare standard decoder/author toolkit, reconcile nominal/telemetry span, qualify rights and exact target equivalence; do not transfer job success, state time or charging flags to industrial costs. Full MoRoOp descriptor reconciled; retained-shift reliability conditional on exclusion, job versus assembly operation endpoint distinct, station waits simulated. Exact toolkit/standard decoder, rights and actual accepted-output and economic evidence remain open. Obtain exact Flynn 2025 industrial meter records and full descriptor, TED/DECP native lot records and revisions, site-specific tariffs, maintenance and matched human/accepted-output data; resolve documentary amount/denominator conflicts before using cost inputs. No implicit transfer or annualization. Apply owner-approved marginal information value and freshness strategy for both digital and physical sources; prioritize aligned human-robot demonstration/transfer evidence, independent benchmarks, real operating costs and native version metadata, then qualify and admit. No automatic transfer or promotion. Flynn exact archive restored and four-asset CSV replay complete; native ALL quality masks phase failures. Cross-check Parquet/CSV and full dataset, resolve meter topology and external digest, qualify rights and matched operational/quality/labor denominators before any target transfer. HubEgo native catalog gated or unavailable; obtain authorized catalog and full transfer studies; digital native release acquisition pending. Full Flynn CSV and Parquet footer replay reconciled; 217244 native-reliable ALL windows fail per-phase 80% sensitivity, topology boundaries unresolved. Complete native Parquet cell comparison, actual meter boundary and field denominators; preserve strict subsets and rights; do not infer missing energy or uptime. Obtain gated HubEgo catalog from owner, full EgoScale/EgoEngine papers and exact digital data. EgoScale and EgoEngine originals now acquired and reviewed; qualify native training and rollout records, normalization and trial denominators, data/code rights, matched field economic denominator; HubEgo catalog only after access and use rights confirmed. Do not treat zero generation cost as free. Qualify contemporaneous configuration-specific invoices, tokens, failed/retried attempts, active vs elapsed time, verification/rework and accepted output before target cost transfer. Extend existing cost contract only when material: include failures, retry correlation, review error/time, human fallback and fixed costs; no ex-post perfect-selection assumption for deployment; obtain matched field denominators. Qualify matched accepted outputs, cycle and active labor timing, reset/recovery, supervision, maintenance, installed cost and energy in native field setting before G3.3; no evaluator labor transfer. Keep error triage and decision reliability distinct; validate actual failed-run cost, accepted output, human supervision, elapsed/active time, installed costs and energy before transfer; no evaluator-to-production savings. Qualify paid acquisition/annotation, hardware/teleop and training compute, integration, quality, operating and supervision cost; no transfer from offline or synthetic demonstration throughput; continue field economics.",
+      "evidence": [
+        {
+          "ref": "audits/vertical_001_v3e_ego_transfer_20261209.json",
+          "criterion": "EgoVerse recording budgets and SiMDex low-data comparison distinguish robot demonstration demand from total collection, compute and integration cost. EgoEngine historical task heterogeneity retained; DexEngine abstract describes simulation-generated training data, not physical productive throughput. No accepted-unit or target cost calibration.",
+          "date": "2026-12-09",
+          "reviewer": "Assistant — scoped aggregate arithmetic replay and selected primary-source review, not independent review"
+        }
+      ]
+    },
+    {
+      "id": "A1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "Complete ESCO release, rights and domain semantics review; extend G2 native views and independent validation, retain exact pins and no automatic admission. Preserve release and rights review; complete independent semantic review, co-load O*NET and general CI, then source admission only if criteria are met.",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A1-DA08",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "Qualify provider usage rights and geographic selection; add further native metrics with denominator and scope, representative firm/task adoption and France crosswalk independently Use 140-field acquisition disposition; prioritize NIST PLC/robot logs and exact source documentation, energy and matched labor/quality/cost measurements; keep target null until transfer qualified. Apply owner-approved freshness checks: distinguish collection, release, revision, acquisition, version and observation coverage; prioritize current native evidence, retain historic vintages, obtain MoRoOp and remaining target measurements without transfer. Apply owner-approved marginal information value and freshness strategy for both digital and physical sources; prioritize aligned human-robot demonstration/transfer evidence, independent benchmarks, real operating costs and native version metadata, then qualify and admit. No automatic transfer or promotion. Restore exact AEI June native CSVs via authorized route and execute audit; qualify historical periods and revision effects, compare to France representative adoption sources; preserve suppression and aggregation restrictions. Native replay blocker lifted by exact owner originals. Qualify 30.2/31.0 semantic crosswalk, suppressed cells and full release comparisons; triangulate representative France adoption and actual field evidence before admission.",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A1-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH01",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO01",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A2-MO04",
+      "status": "PROGRESSED",
+      "reason": "EgoVerse reports negative transfer on Robot B bag-grocery and alignment-dependent scaling; SiMDex three composite task deltas -10/+21/+29.4 percentage points, fixed architecture and matched human sample counts. EgoScale printed formula becomes negative above ~2981 hours, unit inconsistency retained from Dec 2. No universal transfer function, model refit, or field eligibility.",
+      "next_action": "Qualify benchmark/task protocols and target context; acquire actual process quality, time, cost, permissions and field outcomes, expand contextual links and independent validation. Two primary texts recovered and scoped arithmetic checked; obtain source data/code and resolve dimensional/denominator issues before applying reliability or TCO parameters. Use 140-field acquisition disposition; prioritize NIST PLC/robot logs and exact source documentation, energy and matched labor/quality/cost measurements; keep target null until transfer qualified. Apply owner-approved freshness checks: distinguish collection, release, revision, acquisition, version and observation coverage; prioritize current native evidence, retain historic vintages, obtain MoRoOp and remaining target measurements without transfer. MoRoOp native July 2026 experimental replay available; obtain full descriptor, independently compare standard decoder/author toolkit, reconcile nominal/telemetry span, qualify rights and exact target equivalence; do not transfer job success, state time or charging flags to industrial costs. Full MoRoOp descriptor reconciled; retained-shift reliability conditional on exclusion, job versus assembly operation endpoint distinct, station waits simulated. Exact toolkit/standard decoder, rights and actual accepted-output and economic evidence remain open. Obtain exact Flynn 2025 industrial meter records and full descriptor, TED/DECP native lot records and revisions, site-specific tariffs, maintenance and matched human/accepted-output data; resolve documentary amount/denominator conflicts before using cost inputs. No implicit transfer or annualization. Apply owner-approved marginal information value and freshness strategy for both digital and physical sources; prioritize aligned human-robot demonstration/transfer evidence, independent benchmarks, real operating costs and native version metadata, then qualify and admit. No automatic transfer or promotion. Flynn exact archive restored and four-asset CSV replay complete; native ALL quality masks phase failures. Cross-check Parquet/CSV and full dataset, resolve meter topology and external digest, qualify rights and matched operational/quality/labor denominators before any target transfer. HubEgo native catalog gated or unavailable; obtain authorized catalog and full transfer studies; digital native release acquisition pending. Full Flynn CSV and Parquet footer replay reconciled; 217244 native-reliable ALL windows fail per-phase 80% sensitivity, topology boundaries unresolved. Complete native Parquet cell comparison, actual meter boundary and field denominators; preserve strict subsets and rights; do not infer missing energy or uptime. Obtain gated HubEgo catalog from owner, full EgoScale/EgoEngine papers and exact digital data. EgoScale and EgoEngine originals now acquired and reviewed; qualify native training and rollout records, normalization and trial denominators, data/code rights, matched field economic denominator; HubEgo catalog only after access and use rights confirmed. HubEgo catalog acquired and replayed; acquire native timed subtask and episode annotation tables, verify pinned upstream revision and standard reader parity, qualify source-to-task mappings and rights; no paid-hour or automation share inference. HubEgo timed subtasks and occurrences acquired, fully joined and replayed; acquire episode-level annotations.parquet, pin upstream revision, validate semantic labels and standard reader parity, qualify ambiguous/unmatched task mappings to existing L01/L02/E01; recorded duration is not paid labor or automation share. HubEgo fourth priority table annotations.parquet acquired and joined; all four priority files now archived. Qualify semantic label accuracy, exact upstream revision and standard reader parity; map to L01/L02/E01 preserving uncertainty; no productive utilization, automation or paid labor inference. Contextual HubEgo screening implemented offline and scoped-tested. Native O*NET 31.0 tables unavailable in environment; recover exact CSV archive and verify hashes, resolve unique native task IDs, independently validate semantic labels and context-specific evidence gaps, then wire reviewed links through existing G2/G3.3; no field transfer or scores. O*NET native ZIP recovered, four pins verified, 425 candidate links created; independently review semantic/context correspondence and native DWA coverage, qualify additional tables and ESCO/ROME without geography transfer, no field or economic inference. O*NET 45-table qualification and full native documentary paths replayed. Qualify per-domain measurement semantics, age, uncertainty and independent contextual validity; wire reviewed projections into existing G2 and qualify ESCO/ROME, Dry Lab and robotics; no inferred task-level ratings or scores. G2 native O*NET indexed view and local dispatch verified; qualify HTTP/UI, context relations, additional reference queries, source-specific and independent semantic review, performance, ESCO/ROME/Dry Lab/robotics; no inferred task-level ratings or scores. Keep TH1.1 historical and TH2/MCI separate; qualify native time and score points, fit with exact publisher weights/regularization/bootstrap only after protocol and data review; continue Epoch AI, GDPval, RLI and independent current evidence. Resolve ECI sample-summary mismatch and declared versus realized benchmarks, obtain native source lineage, distinguish configurations and observation time, validate context-specific capability-action links; no economic parameter transfer. Resolve RLI denominator and actual observation dates, distinguish GDPval win/tie, rubric and auto-grader, compare source-specific configurations, verify native contextual action links; no transfer without independent review. Qualify task/action/criterion mapping to L02 with contextual and independent review, preserve native rubric weights and nulls, avoid French workload or cost transfer; continue Anthropic Economic Index and Physical Lab. Qualify exact 30.2-to-31.0 crosswalk and contextual evidence, separate provider usage, classifier autonomy and capability; preserve unobserved outcomes and duration; continue Physical Lab after native AEI audit. Retain AEI native version, classifier and geographic limits; qualify contextual evidence and separate autonomy labels from successful task outcomes; proceed Physical Lab and L01/L02 consolidation without economic transfer. Separate simulation and physical embodiments, partial score and binary completion, version and verified tracks; qualify cross-benchmark model with exact data and contextual transfer, no field effect inference. Retain preference versus full-completion distinction, site dependence, evaluator bias, benchmark version and human review; qualify human-to-robot transfer and current progression, then L01/L02 consolidation. Retain transfer-negative cases, morphology, action representation, domain alignment, task coverage and dataset dependencies; qualify current progress and cross-benchmark comparability before consolidation.",
+      "evidence": [
+        {
+          "ref": "audits/vertical_001_v3e_ego_transfer_20261209.json",
+          "criterion": "EgoVerse reports negative transfer on Robot B bag-grocery and alignment-dependent scaling; SiMDex three composite task deltas -10/+21/+29.4 percentage points, fixed architecture and matched human sample counts. EgoScale printed formula becomes negative above ~2981 hours, unit inconsistency retained from Dec 2. No universal transfer function, model refit, or field eligibility.",
+          "date": "2026-12-09",
+          "reviewer": "Assistant — scoped aggregate arithmetic replay and selected primary-source review, not independent review"
+        }
+      ]
+    },
+    {
+      "id": "A2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-DA04",
+      "status": "PROGRESSED",
+      "reason": "EgoVerse v2 Tables II, III, VI, VIII–XI transcribed and replayed; 1360 human hours/78506 episodes, 2083 robot demonstrations/23.97 hours. 42 of 43 budget checks reconcile; conditional Table IX nonclosure 360 versus 480 minutes, actual allocation matrix absent. SiMDex Table 1 replay; no raw trial or training data acquired.",
+      "next_action": "dataset_identification Recover exact TH2 figure JSON and original run-level data when published/authorized; verify raw data rights, source-specific task and score semantics, compare independent replay and benchmark alternatives before admission. Qualify every material benchmark protocol, units, origin and third-party rights; obtain exact historical files and full source version IDs when needed; resolve blank/ambiguous native joins and continue GDPval, RLI and TH2 source qualification before admission. Recover pinned GDPval V2 parquet and card; RLI public metadata and briefs at pinned source revision; verify producer rights and evaluated set/denominators; qualify primary configurations and per-task outcomes when authorized. Verify standard reader parity and attachment rights/version hashes; qualify native crosswalk, model-specific outcomes and RLI evaluation denominators; preserve prior limitations before admission. Acquire exact RoboDojo Verified source protocol, current score artifacts and native trial data where authorized, confirm scope and rights; qualify RoboArena outcome-only and other contemporary physical trials, then consolidate L01/L02. Acquire outcome-only RoboArena projection with source identity and permissions, original Zero PDF and individual run logs if available; reconcile release counts, token aggregates and current tracks, preserve original data. Acquire exact EgoVerse allocation and training/rollout records, SiMDex native logs and current dataset manifests where authorized; resolve unit/denominator and provenance limits; qualify recent embodied progression meta-analysis.",
+      "evidence": [
+        {
+          "ref": "audits/vertical_001_v3e_ego_transfer_20261209.json",
+          "criterion": "EgoVerse v2 Tables II, III, VI, VIII–XI transcribed and replayed; 1360 human hours/78506 episodes, 2083 robot demonstrations/23.97 hours. 42 of 43 budget checks reconcile; conditional Table IX nonclosure 360 versus 480 minutes, actual allocation matrix absent. SiMDex Table 1 replay; no raw trial or training data acquired.",
+          "date": "2026-12-09",
+          "reviewer": "Assistant — scoped aggregate arithmetic replay and selected primary-source review, not independent review"
+        }
+      ]
+    },
+    {
+      "id": "A2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU02",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "A3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B1-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-PH06",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B3-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO03",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "B4-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-MO05",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-DA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-MO05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C2-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH01",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-DA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "C3-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH07",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-PH09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D1-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "Obtain primary observed mobility and transition evidence; compare directed native ROME suggestions, qualification-dependent FAP and constraints, estimate actual transitions only with validated denominators. Obtain primary observed mobility and transition evidence; compare directed native suggestions, qualification-dependent FAP and constraints, estimate only with validated denominators.",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-MO03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-DA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "D2-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "PB01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB04",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB15",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB16",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB17",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB18",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB19",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB20",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB21",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB22",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB23",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB24",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "PB25",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "EX01",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX02",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX04",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "EX05",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "Expand beyond first process and relative fifth path order; validate against observed firm and sector evidence, feedbacks and actual economic orders under PROSPECT-001; no numerical transmission established.",
+      "evidence": []
+    },
+    {
+      "id": "A1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "A2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "A3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "B4",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "C3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "D1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "D2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "HA01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "Exact Bastani/Cachon 6 April 2026 original recovered and scoped replay completed. Qualify boundary/continuous effort independent review, HDSR replication materials, actual field detection, costs and incentives; obtain separate longitudinal evidence on skill degradation. No cognitive atrophy inferred.",
+      "evidence": []
+    },
+    {
+      "id": "HA07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "HA14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "S1",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S2",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S3",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S4",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S5",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "S6",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH06",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH08",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH13",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH14",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH15",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH16",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH17",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH18",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH19",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH20",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH21",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH22",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH23",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH24",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH25",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH26",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH27",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH28",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH29",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH30",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH31",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH32",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH33",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH34",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH35",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH36",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH37",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH38",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH39",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH40",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH41",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH42",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH43",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH44",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH45",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH46",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH47",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH48",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH49",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH50",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH51",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH52",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH53",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-PH54",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU04",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU09",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU10",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU11",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-OU12",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "specification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP01",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-LP06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_references",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR01",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR04",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "original_publication_selection",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-SR06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "dataset_identification",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX01",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX02",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX03",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX04",
+      "status": "REVIEWED_OPEN",
+      "reason": "Scoped aggregate evidence does not establish this mechanism or calibrated target; retain requirements.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX05",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX06",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX07",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "coverage_review",
+      "evidence": []
+    },
+    {
+      "id": "GAP02-AX08",
+      "status": "OUT_OF_SCOPE",
+      "reason": "No substantive evidence change in this tranche; retain existing proof requirements, dependencies and next action.",
+      "next_action": "coverage_review",
+      "evidence": []
+    }
+  ]
+}
