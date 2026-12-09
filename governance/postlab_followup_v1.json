@@ -824,7 +824,7 @@
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
       "status": "OPEN",
-      "next_action": "Complete ESCO release, rights and domain semantics review; extend G2 native views and independent validation, retain exact pins and no automatic admission.",
+      "next_action": "Complete ESCO release, rights and domain semantics review; extend G2 native views and independent validation, retain exact pins and no automatic admission. Preserve release and rights review; complete independent semantic review, co-load O*NET and general CI, then source admission only if criteria are met.",
       "steps": {
         "dataset_identification": {
           "status": "PENDING",
@@ -860,6 +860,12 @@
               "criterion": "ESCO FR/EN exact historical pins restored, all 37 CSV files and delta inspected; 3039 occupation URIs, 13939 skill/knowledge URIs, 126051 native links; 16 bilingual key/metadata comparisons exact, one self link and omitted trailing hierarchy fields retained; no semantic admission or field transfer.",
               "date": "2026-12-09",
               "reviewer": "Assistant — native reference audit, not independent review"
+            },
+            {
+              "ref": "audits/vertical_001_v3e_g2_native_relations_20261209.json",
+              "criterion": "ESCO native hierarchy, skill-skill links and revision events reconciled with pinned read-only G2 v0.4; 60,570 bilingual relation locators and 163,559 delta payloads exact. Optional CLI and loopback routes tested; documentary quality only.",
+              "date": "2026-12-09",
+              "reviewer": "Assistant — scoped technical review; no independent scientific review"
             }
           ]
         },
@@ -8696,7 +8702,7 @@
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
       "status": "OPEN",
-      "next_action": "Obtain primary observed mobility and transition evidence; compare directed native ROME suggestions, qualification-dependent FAP and constraints, estimate actual transitions only with validated denominators.",
+      "next_action": "Obtain primary observed mobility and transition evidence; compare directed native ROME suggestions, qualification-dependent FAP and constraints, estimate actual transitions only with validated denominators. Obtain primary observed mobility and transition evidence; compare directed native suggestions, qualification-dependent FAP and constraints, estimate only with validated denominators.",
       "steps": {
         "original_references": {
           "status": "PENDING",
@@ -8715,7 +8721,14 @@
         },
         "formalization": {
           "status": "PENDING",
-          "evidence": []
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_g2_native_relations_20261209.json",
+              "criterion": "ROME 18,601 directed mobility links, source ranks and identities reconciled; CLI native navigation tested with conditional FAP context. No observed transition rates, costs, durations or empirical validation.",
+              "date": "2026-12-09",
+              "reviewer": "Assistant — scoped technical review; no independent scientific review"
+            }
+          ]
         },
         "empirical_test": {
           "status": "PENDING",

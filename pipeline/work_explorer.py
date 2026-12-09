@@ -12,11 +12,13 @@ def read_pinned(path,sha):
     return raw
 
 class WorkExplorer:
-    def __init__(self,onet=None,rome=None,esco=None,ratings=None,technology=None,native_context=None,fap_matrices=None,onet_dimensions=None):
+    def __init__(self,onet=None,rome=None,esco=None,ratings=None,technology=None,native_context=None,fap_matrices=None,onet_dimensions=None,native_relations=None):
         self.onet=onet;self.rome=rome;self.esco=esco;self.ratings=ratings;self.lock=threading.RLock()
         if technology is not None and technology.graph is not onet:raise ValueError("TECHNOLOGY_GRAPH_MISMATCH")
         self.technology=technology
         self.native_context=native_context
+        if native_relations is not None and (native_relations.lot is not esco or native_relations.rome is not rome or native_relations.native_context is not native_context):raise ValueError("NATIVE_RELATIONS_GRAPH_MISMATCH")
+        self.native_relations=native_relations
         self.fap_matrices=fap_matrices
         if onet_dimensions is not None and (onet is None or onet_dimensions.graph is not onet):raise ValueError("DIMENSION_GRAPH_MISMATCH")
         self.onet_dimensions=onet_dimensions
@@ -75,13 +77,16 @@ class WorkExplorer:
             return {"source":source,"id":id,"label":title,"description":desc,"total":len(rows),"rows":rows[offset:offset+limit],"next_offset":offset+limit if offset+limit<len(rows) else None,"provenance":provenance,"evidence":"REFERENCE_DESCRIPTION_ONLY","actions":[],"impact_estimates":[],"publication":"BLOCK_PUBLICATION"}
     def dispatch(self,path,q):
         if path=="/api/work/sources" and not q:
-            with self.lock:return {"sources":self.sources(),**({"technology_available":True} if self.technology is not None else {}),**({"native_context_available":True} if self.native_context is not None else {}),**({"fap_matrices_available":True} if self.fap_matrices is not None else {}),**({"onet_dimensions_available":True} if self.onet_dimensions is not None else {})}
+            with self.lock:return {"sources":self.sources(),**({"technology_available":True} if self.technology is not None else {}),**({"native_context_available":True} if self.native_context is not None else {}),**({"fap_matrices_available":True} if self.fap_matrices is not None else {}),**({"onet_dimensions_available":True} if self.onet_dimensions is not None else {}),**({"native_relations_available":True} if self.native_relations is not None else {})}
         if path in {"/api/work/profile","/api/work/reverse"} and q.get("view") in {"dimensions","task-dimensions"}:
             if self.onet_dimensions is None:raise ValueError("ONET_DIMENSIONS_UNAVAILABLE")
             with self.lock:return self.onet_dimensions.dispatch(path,q)
         if path.startswith("/api/work/fap-matrix/"):
             if self.fap_matrices is None:raise ValueError("MATRIX_UNAVAILABLE")
             with self.lock:return self.fap_matrices.dispatch(path,q)
+        if path.startswith("/api/work/native-relations/"):
+            if self.native_relations is None:raise ValueError("NATIVE_RELATIONS_UNAVAILABLE")
+            with self.lock:return self.native_relations.dispatch(path,q)
         if path.startswith("/api/work/native-context/"):
             if self.native_context is None:raise ValueError("NATIVE_CONTEXT_UNAVAILABLE")
             with self.lock:return self.native_context.dispatch(path,q)

@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-09",
+  "status": "SCOPED_CLI_MAIN_REAL_G2_TESTED",
+  "scope": "Optional native ROME and ESCO relation view, exact documentary reconciliation, no calibration or source admission",
+  "baseline_commit": "9fec97f4ecf72023b994bebea2bee252d9ab91f3",
+  "baseline_blobs": {
+    "pipeline/work_explorer.py": "ea2cf3b1d31215e687fc604a654f023518b496df",
+    "pipeline/explorer.py": "95c3fa6ceda7a56bada1ff4e36979c1dc917d0fa"
+  },
+  "code_blobs": {
+    "pipeline/native_projection.py": "26f098b942d90ea887cbd1240f68747c5ff2b393",
+    "pipeline/native_source_adapter.py": "a446a6c99c30f6e4aaf8c23745f419215679aef2",
+    "pipeline/native_relation_view.py": "459047605c1292463d69883d5963dd06e1c7ab8d",
+    "pipeline/work_explorer.py": "0e8b48bcc746c0ca76fdbe027a3dae2b1f0c29d7",
+    "pipeline/explorer.py": "f52b0b5bb9b65921eb0c47cb00b2d1d779df308e",
+    "tests/test_native_projection.py": "1245ecf9b11376f3bd9122e7a245c2bd2e9d3b93",
+    "tests/test_native_source_adapter.py": "3f1ca1bf843f2709b6f91b1070f053686295314f",
+    "tests/test_native_relation_startup.py": "67f9f5ec1049f1e6043dd31a3923085be9e64eec"
+  },
+  "local_fixture_tests": 31,
+  "prior_scoped_real_reconciliation": {
+    "checks": {
+      "ESCO_identity_rows_bilingual": "PASS",
+      "FAP_conditional_rows": "PASS",
+      "ROME_context_occupation_identity": "PASS",
+      "actual_explorer_native_route": "PASS",
+      "actual_explorer_sources": "PASS",
+      "all_1923_rome_profiles_rank_order": "PASS",
+      "all_ESco_existing_edges_and_rows": "PASS",
+      "all_delta_payloads_and_locators": "PASS",
+      "all_edge_bidirectional_index_roundtrip": "PASS",
+      "bounded_proof_pagination": "PASS",
+      "handler_source_fingerprint": "PASS",
+      "historical_noncurrent_uri": "PASS",
+      "legacy_esco_profile_unchanged": "PASS",
+      "legacy_native_context_unchanged": "PASS",
+      "legacy_rome_profile_unchanged": "PASS",
+      "loopback_cache_and_security": "PASS",
+      "loopback_cross_origin_403": "PASS",
+      "loopback_delta_200": "PASS",
+      "loopback_duplicate_parameter_400": "PASS",
+      "loopback_invalid_query_400": "PASS",
+      "loopback_legacy_200": "PASS",
+      "loopback_real_mobility": "PASS",
+      "loopback_wrong_host_403": "PASS",
+      "mismatched_instance_refused": "PASS",
+      "negative_queries": "PASS",
+      "one_way_mobility_direction": "PASS",
+      "optional_feature_fail_closed": "PASS",
+      "quarantine_preserved": "PASS",
+      "rome_141163_legacy_links": "PASS",
+      "rome_hierarchy_labels_available": "PASS",
+      "rome_mobility_graph_keys_and_locators": "PASS",
+      "snapshot_unchanged": "PASS",
+      "source_counts": "PASS"
+    },
+    "elapsed_seconds": 8.897,
+    "limits": {
+      "actual_work_explorer_dispatch": true,
+      "browser_ui": false,
+      "full_repository_ci": false,
+      "http_loopback": true,
+      "onet_not_loaded": true,
+      "public_release": false,
+      "scientific_validation": false,
+      "source_admission": false
+    },
+    "peak_rss_kib": 908192,
+    "projection": {
+      "counts": {
+        "OCCUPATION_BROADER": 3648,
+        "ROME_BROADER": 20204,
+        "ROME_MOBILITY": 18601,
+        "SKILL_BROADER": 20819,
+        "SKILL_ESSENTIAL": 189,
+        "SKILL_OPTIONAL": 5629
+      },
+      "empirical_validation": false,
+      "nodes": 40370,
+      "publication": "BLOCK_PUBLICATION",
+      "quarantined_edges": 1,
+      "queryable_edges": 69089,
+      "revisions": 163559,
+      "source_edges": 69090
+    },
+    "publication": "BLOCK_PUBLICATION",
+    "reconciliation": {
+      "delta_raw_rows_equal": 163559,
+      "esco_bilingual_edge_proofs": 60570,
+      "esco_core_identities": 16978,
+      "esco_group_identities": 1259,
+      "evidence": "EXACT_DOCUMENTARY_RECONCILIATION_ONLY",
+      "native_context": {
+        "esco_language_rows": 6078,
+        "fap_rows": 5320,
+        "snapshot_sha256": "6dcb624b8938e58feab132a92770ab4937eb2b2eb780bb85673a014fdfc0935a"
+      },
+      "publication": "BLOCK_PUBLICATION",
+      "rome_occupation_identities": 1923,
+      "snapshot_sha256": "6dcb624b8938e58feab132a92770ab4937eb2b2eb780bb85673a014fdfc0935a"
+    },
+    "rome_label_ambiguities": 0,
+    "status": "NATIVE_SNAPSHOT_RECONCILED_AND_VIEW_LOCALLY_TESTED_NOT_PRODUCTION"
+  },
+  "real_cli": {
+    "status": "SCOPED_CLI_MAIN_REAL_G2_TESTED",
+    "checks": {
+      "sources_False": "PASS",
+      "real_cli_no_optin_refused": "PASS",
+      "sources_True": "PASS",
+      "real_cli_audit": "PASS",
+      "real_cli_no_store": "PASS",
+      "real_cli_mobility": "PASS",
+      "real_cli_proof": "PASS",
+      "real_cli_revision": "PASS",
+      "real_cli_cross_site_refused": "PASS",
+      "real_cli_invalid_limit_refused": "PASS",
+      "legacy_profiles_and_context_identical": "PASS",
+      "snapshot_unmodified": "PASS"
+    },
+    "timings_seconds": {
+      "disabled": 4.657,
+      "enabled": 9.399
+    },
+    "limits": {
+      "unrelated_economic_reader_and_external_acquisition_stubbed": true,
+      "onet_not_loaded": true,
+      "full_repo_ci": false,
+      "browser": false,
+      "publication_authorized": false
+    }
+  },
+  "limits": {
+    "independent_review": false,
+    "full_repository_ci": false,
+    "onet_coload": false,
+    "ui": false,
+    "production": false,
+    "empirical_validation": false,
+    "admission": false,
+    "publication_authorized": false,
+    "new_engine": false
+  },
+  "obligations_preserved": 383,
+  "unknown_target_inputs_unchanged": 140,
+  "processes_unchanged": 9
+}

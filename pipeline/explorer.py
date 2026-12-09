@@ -134,7 +134,12 @@ def main():
             d=m["onet_dimensions"]
             if not isinstance(d,dict) or set(d)!={"path","sha256"}:raise ValueError("DIMENSION_MANIFEST")
             onet_dimensions=DimensionView.from_archive(onet,d["path"],d["sha256"])
-        work=WorkExplorer(onet,rome,esco,ratings,technology=technology,native_context=native_context,fap_matrices=fap_matrices,onet_dimensions=onet_dimensions)
+        native_relations=None
+        if "native_relations" in m:
+            if rome is None or esco is None or native_context is None:raise ValueError("NATIVE_RELATIONS_REQUIRE_ROME_ESCO_CONTEXT")
+            from .native_relation_view import NativeRelationView
+            native_relations=NativeRelationView.from_manifest(m["native_relations"],esco,native_context,rome)
+        work=WorkExplorer(onet,rome,esco,ratings,technology=technology,native_context=native_context,fap_matrices=fap_matrices,onet_dimensions=onet_dimensions,native_relations=native_relations)
     server=ThreadingHTTPServer(("127.0.0.1",args.port),make_handler(explorer,private,work))
     print(f"Octave Lab local : http://127.0.0.1:{server.server_port} | prêt en {time.perf_counter()-t:.2f}s",flush=True)
     try:
