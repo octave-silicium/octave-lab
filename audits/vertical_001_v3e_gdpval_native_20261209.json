@@ -1,0 +1,99 @@
+{
+  "id": "V3E-DRYLAB-GDPVAL-NATIVE-20261209",
+  "date": "2026-12-09",
+  "status": "SCOPED_NATIVE_STRUCTURAL_REPLAY_GDPVAL_RLI_TRANSCRIPTION",
+  "baseline_commit": "968d130b1e93bb2d405233e9410f7ba8eff5364a",
+  "source": {
+    "gdpval": "https://huggingface.co/datasets/openai/gdpval/resolve/11e7900cdcac61bc4daf59e65feb238acda98fbf/data/train-00000-of-00001.parquet",
+    "bytes": 1913489,
+    "sha256": "f8422fab9b21d90c0ee5f0659842ab666d418cb8940842918f9f4b0df7ae0202",
+    "matches_historical_pin": true,
+    "provenance": "Owner-supplied original matching historical pinned digest; no independent new download.",
+    "rli": "https://huggingface.co/datasets/cais/rli-public-set/blob/main/metadata.csv",
+    "rli_provenance": "Owner pasted producer display; reconstructed UTF-8 CSV, not exact producer file.",
+    "rli_transcription_sha256": "5ebf02a13f1e043d65074a97ed7bc592af22abe9b0a49ba281b906f7ce988b73"
+  },
+  "gdpval": {
+    "rows": 220,
+    "row_groups": 1,
+    "fields": 12,
+    "unique_task_ids": 220,
+    "occupations": 44,
+    "tasks_per_occupation": 5,
+    "sectors": 9,
+    "sector_distribution": {
+      "retail_trade": 20,
+      "other_eight_sectors_each": 25
+    },
+    "top_level_nulls": 0,
+    "reference_paths": 261,
+    "deliverable_paths": 248,
+    "reference_tasks": 125,
+    "deliverable_tasks": 185,
+    "both_file_lists_empty": 16,
+    "triplet_path_url_uri_count_or_suffix_mismatches": 0,
+    "rubrics": {
+      "items": 10453,
+      "unique_ids": 10453,
+      "positive": 10359,
+      "negative": 94,
+      "author_type_human": 10453,
+      "min_median_max_items": [
+        14,
+        47,
+        137
+      ],
+      "required_null": 10453,
+      "read_only_null": 10453,
+      "form_content_absent": 2417,
+      "form_content_null": 8036,
+      "pretty_marker_count_mismatches": 0,
+      "pretty_exact_canonical_string_matches": 155
+    },
+    "prompt_chars_min_median_max": [
+      617,
+      2023.5,
+      6618
+    ],
+    "no_task_level_model_outcomes": true,
+    "no_native_onet_ids": true
+  },
+  "rli": {
+    "rows": 10,
+    "unique_ids": 10,
+    "total_usd": 4995,
+    "median_usd": 150,
+    "known_hours": 8,
+    "unknown_hours": 2,
+    "total_known_hours": 216,
+    "median_known_hours": 18.5,
+    "matched_cost_usd": 3390,
+    "original_binary_verified": false
+  },
+  "replay": {
+    "method": "Narrow local Thrift Compact, Snappy, dictionary and nested-list decoder; all columns and 220 row records; no PyArrow/Fastparquet/DuckDB/Polars available; independent standard reader parity pending.",
+    "complete_replays": 2,
+    "byte_identical_reports": true,
+    "report_sha256": "b1588caf8651dcf3c2e82a8a0108da7ccb3d5699e9b6f2c15643005b67114a67",
+    "script_sha256": "02b941f56fbae0272a0adeeb66f78612f7e4cb702882b872ac432b26668eb978",
+    "private_objects": 4,
+    "drive_provider_sha256_matches": 4,
+    "owner_only": true,
+    "previous_governance_ci": 48216284411,
+    "previous_governance_ci_status": "success"
+  },
+  "limits": [
+    "File references are not downloaded attachments; current URLs contain mutable main revision, attachment hashes and rights remain open. Empty lists are not observed failures or proof of absent deliverables.",
+    "Preserve native rubric weights, negative criteria, tag semantics and null required flags; do not infer mandatory status or probabilities. Count reconciliation does not establish semantic equivalence of textual and JSON rubric.",
+    "Public GDPval tasks are balanced by occupation, not representative of French labor or workload; native crosswalk, model-specific results, observation dates and evaluator-level outcomes remain open.",
+    "RLI reconstructed metadata is not the producer byte original, private 230-project evaluations unavailable; previous denominator compatibility issue remains unresolved.",
+    "No source admission, canonical catalog rebuild, G2 mapping, calibration, change of obligation status, merge or publication."
+  ],
+  "continuity": {
+    "postlab_obligations": 383,
+    "unknown_target_fields": 140,
+    "reference_processes": 9,
+    "roadmap_priority": "V3e/V4 unchanged",
+    "next": "Anthropic Economic Index and Physical Lab in planned order; preserve remaining GDPval/RLI protocol, attachments, rights, crosswalk and denominator blockers before admission; consolidate L01/L02."
+  }
+}
