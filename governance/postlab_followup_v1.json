@@ -824,15 +824,29 @@
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
       "status": "OPEN",
-      "next_action": "dataset_identification",
+      "next_action": "Complete ESCO release, rights and domain semantics review; extend G2 native views and independent validation, retain exact pins and no automatic admission.",
       "steps": {
         "dataset_identification": {
           "status": "PENDING",
-          "evidence": []
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_esco_rome_20261209.json",
+              "criterion": "ESCO FR/EN exact historical pins restored, all 37 CSV files and delta inspected; 3039 occupation URIs, 13939 skill/knowledge URIs, 126051 native links; 16 bilingual key/metadata comparisons exact, one self link and omitted trailing hierarchy fields retained; no semantic admission or field transfer.",
+              "date": "2026-12-09",
+              "reviewer": "Assistant — native reference audit, not independent review"
+            }
+          ]
         },
         "access_acquisition": {
           "status": "PENDING",
-          "evidence": []
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_esco_rome_20261209.json",
+              "criterion": "ESCO FR/EN exact historical pins restored, all 37 CSV files and delta inspected; 3039 occupation URIs, 13939 skill/knowledge URIs, 126051 native links; 16 bilingual key/metadata comparisons exact, one self link and omitted trailing hierarchy fields retained; no semantic admission or field transfer.",
+              "date": "2026-12-09",
+              "reviewer": "Assistant — native reference audit, not independent review"
+            }
+          ]
         },
         "rights_qualification": {
           "status": "PENDING",
@@ -840,7 +854,14 @@
         },
         "quality_qualification": {
           "status": "PENDING",
-          "evidence": []
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_esco_rome_20261209.json",
+              "criterion": "ESCO FR/EN exact historical pins restored, all 37 CSV files and delta inspected; 3039 occupation URIs, 13939 skill/knowledge URIs, 126051 native links; 16 bilingual key/metadata comparisons exact, one self link and omitted trailing hierarchy fields retained; no semantic admission or field transfer.",
+              "date": "2026-12-09",
+              "reviewer": "Assistant — native reference audit, not independent review"
+            }
+          ]
         },
         "admission": {
           "status": "PENDING",
@@ -8675,11 +8696,18 @@
       ],
       "review_trigger": "NEXT_MILESTONE_PRE_AND_POST; V3e relevance only; execute when material or scheduled in target stage",
       "status": "OPEN",
-      "next_action": "original_references",
+      "next_action": "Obtain primary observed mobility and transition evidence; compare directed native ROME suggestions, qualification-dependent FAP and constraints, estimate actual transitions only with validated denominators.",
       "steps": {
         "original_references": {
           "status": "PENDING",
-          "evidence": []
+          "evidence": [
+            {
+              "ref": "audits/vertical_001_v3e_esco_rome_20261209.json",
+              "criterion": "ROME v462 native directed mobility references replayed: 18601 edges, 2436 with inverse, no duplicates or orphan endpoints; conditional FAP reference exact, 5320 rows, 19230 current-code candidate paths; not observed mobility or transition probabilities, costs, or calibration.",
+              "date": "2026-12-09",
+              "reviewer": "Assistant — native reference audit, not independent review"
+            }
+          ]
         },
         "scientific_review": {
           "status": "PENDING",
