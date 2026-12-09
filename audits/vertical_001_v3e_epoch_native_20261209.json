@@ -1,0 +1,137 @@
+{
+  "id": "V3E-DRYLAB-EPOCH-NATIVE-20261209",
+  "date": "2026-12-09",
+  "status": "SCOPED_STRUCTURAL_AND_RELATIONAL_REPLAY_NOT_ADMITTED",
+  "baseline_commit": "e2ff3214b6ab622620292fd586c48963e91ca459",
+  "originals": {
+    "provenance": "Owner supplied public-source downloads; official benchmark page reports update 2026-12-08; no upstream byte comparison. Preserve historical pins.",
+    "models": {
+      "bytes": 6969706,
+      "sha256": "01d66e5505aa1ce0c350ca25ce4c7c95047905a6d117da283d154bb40380b920",
+      "historical_pin_match": false
+    },
+    "benchmarks": {
+      "bytes": 2361623,
+      "sha256": "0e30eb4c87a04c60d58979ddce2bd10ae14424c35e2dfc12eda034c436060b88",
+      "historical_pin_match": false
+    }
+  },
+  "catalog": {
+    "rows": 3735,
+    "fields": 58,
+    "malformed_widths": 0,
+    "exact_duplicate_rows": 0,
+    "distinct_display_names": 3733,
+    "duplicate_display_name_values": 2,
+    "latest_publication": "2026-12-04",
+    "latest_modified_utc": "2026-12-08T21:42:46Z",
+    "training_compute_nonempty": 1430,
+    "training_cost_nonempty": 225,
+    "posttraining_compute_nonempty": 4,
+    "confidence": {
+      "confident": 1750,
+      "likely": 580,
+      "speculative": 196,
+      "unknown": 1013,
+      "blank": 196
+    }
+  },
+  "archive": {
+    "members": 92,
+    "csv_tables": 90,
+    "csv_rows": 12438,
+    "crc_verified": true,
+    "malformed_widths": 0,
+    "duplicate_exact_rows": 11,
+    "duplicate_location": "model_metadata.csv",
+    "result_tables": 85,
+    "result_rows": 7723,
+    "external_named_tables": 67,
+    "external_named_rows": 5842,
+    "non_external_named_tables": 18,
+    "non_external_named_rows": 1881,
+    "model_metadata_rows": 1299,
+    "benchmark_metadata_rows": 92,
+    "unique_text_match_candidates": 7295,
+    "ambiguous_matches": 2,
+    "blank_model_version_rows": 426,
+    "rows_in_tables_without_native_id_field": 1300,
+    "unmapped_result_tables": 27,
+    "declared_source_files": 58,
+    "declared_files_missing": 0,
+    "declared_score_columns_missing": 0,
+    "model_metadata_blank_versions": 15,
+    "model_metadata_nonblank_distinct_versions": 1283,
+    "model_metadata_groups": 606,
+    "catalog_exact_name_group_matches": 431
+  },
+  "eci": {
+    "declared_benchmarks": 58,
+    "realized_benchmarks": 57,
+    "absent_declared_benchmark": "SuperGLUE",
+    "models": 264,
+    "processed_pairs": 3003,
+    "matrix_density": 0.19956140350877194,
+    "all_models_four_intermediate_scores": true,
+    "processed_missing_source_field": 1368,
+    "complete_intervals": 262,
+    "interval_order_violations": 0,
+    "sample_count": 500,
+    "interval_level": 0.9,
+    "capability_shape": [
+      500,
+      264
+    ],
+    "difficulty_shape": [
+      500,
+      57
+    ],
+    "slope_shape": [
+      500,
+      57
+    ],
+    "finite_arrays": true,
+    "anchors": [
+      130,
+      150
+    ],
+    "max_sample_mean_abs_difference": 0.5800415114380968,
+    "max_sample_median_abs_difference": 1.8798558981050348,
+    "max_empirical_quantile_abs_differences": [
+      2.2253232181053235,
+      1.3498213885778938
+    ],
+    "both_bounds_reproduced_within_0_01": 0,
+    "refit": false,
+    "interpretation": "Finite exported sample quantiles do not exactly reproduce publisher intervals; preserve both, investigate sampling/summary method; no claim of publisher error."
+  },
+  "replay": {
+    "base_fixture_assertions": 13,
+    "real_complete_replays": 2,
+    "byte_identical": true,
+    "full_private_report_sha256": "f124787c5afda741979a03d29676231e43c5e1252a904e3192764f4eafabd886",
+    "private_replay_bundle_sha256": "5f1208d859a93562206e8c9227916cc3f46ccd325ef03081db6ce09e67a0714d",
+    "private_archive_objects": 4,
+    "drive_provider_sha256_matches": 4,
+    "owner_only": true,
+    "canonical_vault_catalog_rebuild": false,
+    "independent_review": false
+  },
+  "rights": "Native README and official https://epoch.ai/benchmarks/use-this-data state CC BY 4.0 for Epoch data; third-party sources retain their original terms. No per-table redistribution clearance. No raw payload or private locator in GitHub.",
+  "limits": [
+    "Textual version matches are candidate relations, not verified identity or equivalence. Preserve 426 blanks, 2 ambiguous and 11 exact duplicates; no imputation or deletion.",
+    "85 tables of results are heterogeneous aggregate observations, not independent trials. 67 external-named tables require original source rights and protocol review.",
+    "Do not equate release date with evaluation date, training cost with inference cost, or ECI with occupational eligibility. Preserve uncertainty and benchmark lineage (METR, GDPval, RLI).",
+    "Historical exact requalification remains open; new snapshot is not the old snapshot. No upstream byte identity confirmed.",
+    "No scientific admission, model calibration, public-facing release, merge, or new engine. L01/L02 operational mapping and full governance/CI verification remain open."
+  ],
+  "continuity": {
+    "postlab_obligations": 383,
+    "unknown_target_fields": 140,
+    "reference_processes": 9,
+    "roadmap_priority": "V3e/V4 unchanged",
+    "prior_metr_governance_ci": 48212881647,
+    "prior_metr_governance_ci_status": "success",
+    "next": "GDPval and RLI primary protocols/data; then Anthropic and Physical Lab; consolidate L01/L02 by materiality; resolve Epoch per-table protocols, native IDs, ECI sample summary and rights."
+  }
+}
