@@ -1,0 +1,126 @@
+{
+  "id": "V3E-DRYLAB-AEI-20261209",
+  "date": "2026-12-09",
+  "status": "DOCUMENTARY_AND_HISTORICAL_PIN_RECONCILIATION_NATIVE_REPLAY_BLOCKED",
+  "baseline_commit": "96f91581c45561583e504e2f7f2f18e6026988c0",
+  "sources": [
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/README.md",
+      "scope": "Six dated releases and separate labor market impacts series; data CC BY, code MIT per README."
+    },
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/release_2026_06_26/data_documentation.md",
+      "scope": "June release documentation, ten columns, four categories, 53 documented metric names incl. 32 artifacts; geographic grain, suppression, units. Latest monthly public release identified, April-May 2026 observations."
+    },
+    {
+      "url": "https://www.anthropic.com/research/economic-index-june-2026-report",
+      "scope": "Primary HTML report selected sections and footnotes; no causal claims."
+    },
+    {
+      "url": "https://cdn.sanity.io/files/4zrzovbb/website/03ed1410f74a65ae4cc2a27120d0875e1e569535.pdf",
+      "scope": "15-page appendix, selected text and visual checks pp.1-2; no full binary acquired."
+    },
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/release_2026_06_26/data/aei_1p_api_2026-06-26.csv",
+      "scope": "Publisher Xet pointer SHA256 matches historical pin."
+    },
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/release_2026_06_26/data/aei_claude_ai_2026-06-26.csv",
+      "scope": "Publisher Xet pointer SHA256 matches historical pin."
+    }
+  ],
+  "historical": {
+    "api": {
+      "sha256": "62197f003e001945ad130c2f26f5e07f3fda45ff41644df91444b04fd524a19f",
+      "rows": 491705,
+      "leaf_rows": 218485,
+      "matched": 218332,
+      "task_ids": 2427,
+      "linked_task_ids": 2425,
+      "occupations": 604
+    },
+    "claude": {
+      "sha256": "f974b358bce0e5a8417510c61da4342234cd0de9d9d0b62acf4c6dbcf8ec7b68",
+      "rows": 1636573,
+      "global_leaf_rows": 261013,
+      "global_matched": 260758,
+      "france_leaf_rows": 1331,
+      "france_matched": 1328,
+      "france_linked_task_ids": 775,
+      "france_occupations": 353,
+      "france_leaf_metrics": [
+        "pct"
+      ]
+    },
+    "combined_rows": 2128278,
+    "prior_audits": [
+      "audits/l01_acquisition_20261201.json",
+      "audits/l01_capability_second_20261201.json"
+    ],
+    "publisher_pins_match_historical": true,
+    "new_native_rows_replayed": 0
+  },
+  "methodology": {
+    "source_onet": "30.2",
+    "target_onet": "31.0",
+    "sample": "Fixed hourly sample; former reports one-week windows. DWA-first classification, randomized choice among highest-confidence tasks, changed request taxonomy and longer context.",
+    "dimensions": [
+      "overall",
+      "onet",
+      "request",
+      "soc_occupation"
+    ],
+    "fields": 10,
+    "documented_metrics": 53,
+    "artifact_labels": 32,
+    "months": [
+      "2026-04",
+      "2026-05"
+    ],
+    "api_geography": "global only, excludes Claude Code",
+    "claude_scope": "consumer Free/Pro/Max chat and Cowork",
+    "country_detailed": "pct only; broader categories and overall may have additional metrics",
+    "suppression": "missing row not zero",
+    "native_crosswalk_validation": "Exact ID/text historical join is a candidate correspondence, not validation of classifier or proof of unchanged meaning between 30.2/31.0.",
+    "rights": "CC BY data, MIT code per publisher README; preserve attribution and scope."
+  },
+  "interpretation": {
+    "artifact": "Dominant output label does not demonstrate completeness, accepted delivery, economic value, or user occupation.",
+    "autonomy": "Classifier ordinal 1–5, not probability of success or independent task completion.",
+    "duration": "Estimated human-only hours vs assisted minutes, not observed paid time; no automatic productivity transfer.",
+    "collaboration": "Automation label describes interaction pattern, not eliminated labor.",
+    "marginals": "Do not combine independent published marginals into unobserved joint distributions.",
+    "survey": "Approx 9700 linked respondents; self-report and user selection, not population survey or causal evidence.",
+    "longitudinal": "Six releases with schema/sampling/classifier/model breaks; retain periods and versions, qualify comparability first."
+  },
+  "replay": {
+    "local_ciphertext_bytes": 16290817,
+    "local_ciphertext_sha256": "341ea7e4eab7b7e726ff068d30c0540a9e62b672f0693941e4da327a8b2cda8e",
+    "cms_der_parse": true,
+    "decryption": false,
+    "plaintext_available": false,
+    "download_attempt": "DNS failed on Hugging Face documentation URL in local runtime; public pointers readable via web.",
+    "synthetic_checks": 16,
+    "fixture_runs": 2,
+    "fixture_outputs_identical": true,
+    "script_sha256": "655404628d351926c6179213308c8ddaa54c6aeef0b86b3722d51af3e5ed8326",
+    "report_sha256": "37b0925f49bdd67215aea63d4c3dac8a1ab66e81b5dc559a3e2105639f79475f",
+    "drive_provider_sha256_matches": 2,
+    "owner_only": true,
+    "previous_governance_ci": 48218114404,
+    "previous_governance_ci_status": "success"
+  },
+  "limits": [
+    "No new native replay or actual completeness/uniqueness/metric coverage claims; exact two source CSVs needed for audit.",
+    "No verified 30.2 to 31.0 version crosswalk, semantic classification review, or actual field evidence.",
+    "No France-specific detailed duration/autonomy, no worker adoption or employment inference; no full historical releases or separate labor impacts study qualified in this tranche.",
+    "No admission, new engine, target calibration, operational new G2 mapping, merge or publication."
+  ],
+  "continuity": {
+    "postlab_obligations": 383,
+    "unknown_target_fields": 140,
+    "reference_processes": 9,
+    "roadmap_priority": "V3e/V4 unchanged",
+    "next": "Restore exact two source CSVs via authorized route and execute offline audit, qualify version crosswalk, geographic granularities and historical releases by materiality; then Physical Lab and L01/L02 consolidation."
+  }
+}
