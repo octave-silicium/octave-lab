@@ -1,0 +1,208 @@
+{
+  "id": "V3E-PHYSICAL-EGO-TRANSFER-20261209",
+  "date": "2026-12-09",
+  "status": "SCOPED_PUBLISHED_AGGREGATE_REPLAY_NOT_ADMITTED",
+  "baseline_commit": "a905ea7a5125b16c028c8096ac4b2ad99618b015",
+  "prior": {
+    "audit": "audits/vertical_001_v3e_ego_transfer_20261202.json",
+    "previous_governance_ci": 48226573430,
+    "previous_ci_status": "success",
+    "original_pdfs_restored_this_turn": false
+  },
+  "sources": [
+    {
+      "url": "https://arxiv.org/html/2602.16710v1",
+      "scope": "EgoScale sections 2.2, 3.3–3.5; earlier equation mismatch checked again, no new model fit."
+    },
+    {
+      "url": "https://egoengine.github.io/",
+      "scope": "Primary project description and qualitative results; full HTML unavailable; quantitative comparison from prior audited PDF, not independent source re-read."
+    },
+    {
+      "url": "https://arxiv.org/html/2604.07607v2",
+      "scope": "EgoVerse v2 July 7, sections III–V and Appendix VIII-C/H/J/K; numeric tables II, III, VI, VIII–XI transcribed; no raw data or full independent review."
+    },
+    {
+      "url": "https://egoverse.ai/",
+      "scope": "Undated project-site inventory displayed 4003h, approximately 80k episodes, 1965 tasks, 240 scenes, 2087 demonstrators; not a verified December snapshot."
+    },
+    {
+      "url": "https://arxiv.org/html/2608.04196",
+      "scope": "SiMDex v1 August 4 sections 4.2–4.4 and 6; Table 1 aggregate arithmetic, no individual trials or raw training data."
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.33579",
+      "scope": "DexEngine November 25 abstract only, physical and simulation training data generation; full source not acquired."
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.13610",
+      "scope": "Ego2Robot survey abstract identified November 10; full text not accessed."
+    }
+  ],
+  "egoscale": {
+    "pretraining_human_hours": 20854,
+    "midtrain_human_hours": 50,
+    "midtrain_robot_hours": 4,
+    "completion_bounds": [
+      [
+        1000,
+        0.3
+      ],
+      [
+        20000,
+        0.71
+      ]
+    ],
+    "one_shot_robot_demos_per_object": 1,
+    "aligned_human_demos_per_object": 100,
+    "one_shot_outcomes": [
+      0.88,
+      0.55
+    ],
+    "printed_formula": "L=0.024-0.003 ln(D), D specified as hours",
+    "literal_zero_hours": 2980.9579870417283,
+    "literal_loss_at_20000": -0.00571046265760838,
+    "disposition": "Previously flagged unit inconsistency; do not silently substitute thousands of hours, refit or extrapolate."
+  },
+  "egoverse": {
+    "release": "v2 2026-07-07",
+    "table_II_hours": 1360,
+    "table_II_episodes": 78506,
+    "task_count_sum_not_unique": 1949,
+    "table_III_hours_covered": 891,
+    "table_III_printed_pct_sum": 65.6,
+    "unlisted_hours_arithmetic": 469,
+    "undated_website_hours": 4003,
+    "website_to_paper_hours_ratio": 2.9433823529411764,
+    "ratio_not_growth_rate": true,
+    "table_VI": {
+      "nonempty_cells": 10,
+      "demonstrations": 2083,
+      "recording_hours": 23.97,
+      "platforms": [
+        {
+          "name": "A",
+          "demos": 1060,
+          "hours": 12.6
+        },
+        {
+          "name": "B",
+          "demos": 533,
+          "hours": 5.37
+        },
+        {
+          "name": "C",
+          "demos": 490,
+          "hours": 6
+        }
+      ]
+    },
+    "training_budget_checks": {
+      "tables_VIII_IX_X": {
+        "checked": 18,
+        "within_rounding": 17,
+        "nonclosure": 1
+      },
+      "table_XI": {
+        "checked": 25,
+        "within_rounding": 25
+      },
+      "table_IX_case": {
+        "scenes": 8,
+        "demonstrators": 12,
+        "printed_minutes_per_pair": 3.75,
+        "implied_full_factorial_minutes": 360,
+        "declared_minutes": 480,
+        "conditional_difference_minutes": 120,
+        "rounding_bound_minutes": 0.48
+      },
+      "disposition": "Full-factorial interpretation conditional; actual allocation matrix needed. No claim of author error, corrected budget, or data scarcity result from this discrepancy."
+    },
+    "transfer": "Human-robot alignment anchors diversity scaling; negative transfer observed for Robot B bag-grocery; authors hypothesize mismatch in strategy. Controlled diversity uses offline Avg-MSE; mixed outcomes, no robot rollout proof. Normalized points and full completion differ by task."
+  },
+  "simdex": {
+    "task_composite_score_percent": [
+      {
+        "task": "drill",
+        "random": 64.5,
+        "mined": 54.5,
+        "delta_pp": -10
+      },
+      {
+        "task": "flick_wheel",
+        "random": 24.5,
+        "mined": 45.5,
+        "delta_pp": 21
+      },
+      {
+        "task": "pick_place",
+        "random": 54,
+        "mined": 83.4,
+        "delta_pp": 29.4
+      }
+    ],
+    "macro_random": 47.666666666666664,
+    "macro_mined": 61.13333333333333,
+    "macro_delta_pp": 13.466666666666669,
+    "published_rounded_delta_pp": 13.4,
+    "disposition": "Printed macro endpoints round to 47.7 and 61.1; direct subtraction 13.4. Average printed task deltas rounds to 13.5, consistent with independently rounded aggregates, not discrepancy beyond precision.",
+    "human_pool_frame_samples": 32034551,
+    "mined_samples_approx": 1490000,
+    "mined_fraction_approx": 0.046512279819373774,
+    "robot_training_hours_approx": 12.4,
+    "reported_low_robot_budget_comparison_hours": [
+      6,
+      25
+    ],
+    "metric": "Task-specific subtask composite score normalized by maximum, not complete-task binary probability.",
+    "limit": "Three tasks in one assembly scenario, same architecture and human sample counts; no field collection cost, no individual trials, no causal generalized deployment estimate."
+  },
+  "egoengine_historical": {
+    "source": "audits/vertical_001_v3e_ego_transfer_20261202.json",
+    "teleop_scores": [
+      0.8,
+      0.8,
+      0.7,
+      0.25
+    ],
+    "synthetic_scores": [
+      0.4,
+      0.35,
+      0.7,
+      0.6
+    ],
+    "macro_difference_pp": -12.5,
+    "new_native_replay": false,
+    "interpretation": "No real robot training demos for this pipeline; engineered workcell and physical evaluation still required. Visual/action branch distinction, synthetic data generation throughput not productive throughput."
+  },
+  "freshness": {
+    "dexengine": {
+      "publication": "2026-11-25",
+      "reported_trajectories": 65000,
+      "reported_trajectory_hours": 116,
+      "reported_episodes": 325000,
+      "reported_episode_hours": 578,
+      "source_scope": "abstract, simulation-generated data not unique human hours or physical deployments; no replay"
+    },
+    "survey": "arXiv:2611.13610 abstract, four learning paradigms identified; no full review"
+  },
+  "replay": {
+    "scope": "Manual published numerical transcription and historical EgoEngine aggregate reference, two identical arithmetic executions, ten assertions passed each run; no native logs, new source binary acquisition or independent transcription.",
+    "script_sha256": "e87c09311cf7c7d96979edc106af43eebf85e33280e3eb28f2415af0b8d154c6",
+    "report_sha256": "a38cc80cf6e6dcda34d36d7e6dd19ae875432b4593ed4427cfe6927a3cb9d73f",
+    "drive_provider_sha_matches": 2,
+    "owner_only": true
+  },
+  "limits": [
+    "No new source original binaries, individual trial logs, training data, model training, classifier or policy replication; historical EgoEngine PDF not restored.",
+    "No common effect size across offline loss, normalized progress and binary outcomes; shared datasets/authors and evaluation conditions preclude presumed independence.",
+    "No actual cost per skill or per accepted unit, source admission, target calibration, new engine, operational G2 mapping, merge or publication."
+  ],
+  "continuity": {
+    "postlab_obligations": 383,
+    "unknown_target_fields": 140,
+    "reference_processes": 9,
+    "roadmap_priority": "V3e/V4 unchanged",
+    "next": "Qualify current progression and scaling studies including November embodied benchmark meta-analysis and DexEngine by materiality; resolve source unit and allocation discrepancies, then field economics and L01/L02 consolidation without arbitrary exhaustive gate."
+  }
+}
