@@ -1,0 +1,184 @@
+{
+  "id": "V3E-PHYSICAL-ROBODOJO-20261209",
+  "date": "2026-12-09",
+  "status": "SCOPED_HISTORICAL_PUBLISHED_TABLE_REPLAY_AND_FRESHNESS_REVIEW_NOT_ADMITTED",
+  "baseline_commit": "1e5625afe040e3244810ebe0a2790a5ff14f1f51",
+  "prior_evidence": {
+    "references": [
+      "audits/vertical_001_v3e_hubego_catalog_20261202.json",
+      "audits/vertical_001_v3e_hubego_steps_20261202.json",
+      "audits/vertical_001_v3e_hubego_annotations_20261202.json",
+      "audits/vertical_001_v3e_moroop_replay_20261202.json",
+      "audits/vertical_001_v3e_moroop_descriptor_20261202.json",
+      "audits/vertical_001_v3e_flynn_full_20261202.json",
+      "audits/l01_capability_second_20261201.json",
+      "audits/vertical_001_v3e_onet_native_hubego_20261202.json"
+    ],
+    "new_native_replay_of_prior_robot_sources": false,
+    "prior_aei_governance_ci": 48221536643,
+    "prior_ci_status": "success"
+  },
+  "sources": [
+    {
+      "url": "https://arxiv.org/html/2607.04434v3",
+      "scope": "Primary HTML v3 dated 8 July 2026; selected protocol sections 3, 5.2, 6.3.2, 6.4 and Tables 2,5,6. Original PDF open failed; no binary archival or full independent review."
+    },
+    {
+      "url": "https://github.com/RoboDojo-Benchmark/RoboDojo",
+      "scope": "Official README indexed December 9: RoboDojo Verified update December 1, short commit 7289160, earlier September single-frame/RGB correction; MIT code license, not a blanket data license."
+    },
+    {
+      "url": "https://robodojo-benchmark.com/report/simulation-lessons",
+      "scope": "Primary indexed report December 1; review of 54 scoring rules and reward-only ablation; direct page open blocked. No full report or code diff review."
+    },
+    {
+      "url": "https://robodojo-benchmark.com/leaderboard/protocol?lang=en",
+      "scope": "Primary indexed text: current verification and separate rule-deviation labels; direct content limited."
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37509",
+      "scope": "Selected primary text Sections 2,3 and Appendix C; simulation-only cross-benchmark fractional expected-score Rasch testlet model; no underlying data or fit replicated."
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.28411",
+      "scope": "Primary abstract November 20, ScaleEvals; full HTML unavailable; no native rollout or cost evidence acquired."
+    },
+    {
+      "url": "https://robo-arena.github.io/",
+      "scope": "Benchmark live through December per producer; no new native outcomes acquired."
+    },
+    {
+      "url": "https://robochallenge.ai/benchmark_detail/zero",
+      "scope": "Indexed official page last update November 20; no new native outcomes acquired."
+    }
+  ],
+  "robodojo": {
+    "publication": "arXiv:2607.04434v3",
+    "snapshot": "2026-07-03",
+    "sim_tasks": 42,
+    "sim_trials_per_policy": 2100,
+    "sim_dimensions": 5,
+    "sim_training_trajectories": 3500,
+    "real_tasks": 18,
+    "real_embodiments": 3,
+    "real_training_trajectories": 1800,
+    "real_trials_per_task": 10,
+    "real_trials_per_policy": 180,
+    "real_policy_count": 10,
+    "task_cells": 180,
+    "implied_ai_trials": 1800,
+    "implied_ai_successes": 67,
+    "zero_success_cells": 150,
+    "positive_partial_score_zero_success_cells": 43,
+    "all_policy_zero_success_tasks": 6,
+    "published_aggregate_pairs_checked": 40,
+    "aggregate_rounding_discrepancies": 0,
+    "max_score_difference": 0.05,
+    "max_success_rate_difference_pp": 0.044444444444444446,
+    "embodiment_successes": [
+      {
+        "platform": "ARX X5",
+        "successes": 17,
+        "trials": 600
+      },
+      {
+        "platform": "Piper",
+        "successes": 48,
+        "trials": 600
+      },
+      {
+        "platform": "Piper X",
+        "successes": 2,
+        "trials": 600
+      }
+    ],
+    "policy_success_counts": [
+      23,
+      13,
+      8,
+      7,
+      6,
+      3,
+      3,
+      3,
+      1,
+      0
+    ],
+    "timing": {
+      "source": "Table 5, pi0.5 evaluation wall time includes reset, inference and execution",
+      "tasks": 18,
+      "trials": 180,
+      "recalculated_minutes": 202,
+      "published_minutes": 202,
+      "mean_seconds_per_attempt": 67.33333333333333,
+      "min_seconds_per_attempt_task_mean": 34.2,
+      "max_seconds_per_attempt_task_mean": 144,
+      "median_task_mean_seconds": 61.8,
+      "task_label_difference": {
+        "table2": "insert_charger",
+        "table5": "connect_charger"
+      },
+      "timing_outcome_cohorts_jointly_verified": false
+    },
+    "repeatability": {
+      "policies": 3,
+      "rounds": 3,
+      "max_overall_sr_sd_pp": 1.3,
+      "max_task_sr_sd_pp": 23.1
+    },
+    "limitations": "Simulation and real-world tasks are explicitly not paired, physical results from fine-tuned policies and standardized resets, historical cohort. Human expert reference excluded from reconstructed AI denominator. No field reliability, no cost per accepted unit, no current frontier rate."
+  },
+  "freshness": {
+    "robodojo_verified": "2026-12-01",
+    "code_short_commit_reported": "7289160",
+    "current_leaderboard_access": "indexed primary excerpts, direct open inaccessible; no current native leaderboard snapshot acquired",
+    "versioning_required": true,
+    "meta_analysis": {
+      "arxiv": "2611.37509",
+      "publication": "2026-11-27",
+      "scope": "four simulation benchmarks; mixed binary and fractional outcomes",
+      "reported_trials": 395092,
+      "reported_test_cases": 212,
+      "reported_policies": 44,
+      "benchmarks": 4,
+      "linked_policies": 25,
+      "heldout_policy_benchmark_pairs": 61,
+      "mean_score_error_points": 6.8,
+      "task_average_error_points": 11.9,
+      "aggregate_model_error_points": 6.4,
+      "reported_average_doubling_months": 8.5,
+      "model": "Rasch testlet, policy capability plus setting offset minus task difficulty on Elo scale; odds of expected partial score, not universal binary success.",
+      "not_replicated": true
+    },
+    "scaleevals": {
+      "arxiv": "2611.28411",
+      "publication": "2026-11-20",
+      "scope": "abstract only, evaluation rather than industrial production",
+      "reported_physical_rollouts_lower_bound": 3000,
+      "reported_net_rollouts_per_station_hour": 23,
+      "reported_active_evaluation_labor_reduction_pct": 98,
+      "reported_grader_agreement_pct": 90.7,
+      "not_replicated": true
+    }
+  },
+  "replay": {
+    "scope": "Manual transcription of published numeric aggregate cells and timing rows; Python decimal arithmetic; two identical complete runs; no new independent transcription, native trial logs or hardware execution.",
+    "script_sha256": "b031f29128865b57ba215ab5968b30f4f75a85e02e736ac66469ae740842a78b",
+    "report_sha256": "8441bbb8a269b1256550cf426be9cdda3cbbca4687aad790de60e03d3f1bd25b",
+    "private_objects": 2,
+    "provider_sha_matches": 2,
+    "owner_only": true
+  },
+  "limits": [
+    "Source bytes and exact current leaderboard/harness logs not recovered; code MIT does not establish rights for datasets and media.",
+    "Do not pool historical physical, current simulation, pairwise preferences, partial scores, binary outcomes or engineering field measurements.",
+    "No independent review, no new native industrial or human-reference cost/time evidence, no calibration or source admission, no new G2 mapping, no release or merge."
+  ],
+  "continuity": {
+    "postlab_obligations": 383,
+    "unknown_target_fields": 140,
+    "reference_processes": 9,
+    "roadmap_priority": "V3e/V4 unchanged",
+    "next": "Qualify current RoboDojo Verified native scores/protocols and meta-analysis originals/data where available; prioritize RoboArena outcome-only and other contemporary physical trials, human-to-robot transfer and matched field economics, then consolidate L01/L02 by materiality."
+  }
+}
