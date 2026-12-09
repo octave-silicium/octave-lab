@@ -1,0 +1,197 @@
+{
+  "id": "V3E-DRYLAB-AEI-NATIVE-20261209",
+  "date": "2026-12-09",
+  "status": "SCOPED_NATIVE_STRUCTURAL_REPLAY_COMPLETE_NOT_ADMITTED",
+  "baseline_commit": "74e56fefe2f629ace96bf3ec6ce9a84e11bdf361",
+  "source": {
+    "documentation": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/release_2026_06_26/data_documentation.md",
+    "report": "https://www.anthropic.com/research/economic-index-june-2026-report",
+    "provenance": "Owner-supplied ZIP with both original CSVs; CRC all members passed; both member SHA256 equal historical pins; ZIP is a new preservation container, not the historical encrypted archive.",
+    "zip_sha256": "bb333c1c1efed57aa763eeb3e85c30dfc850270878e43b2fe76cd1ad6c2f7610",
+    "claude_ai": {
+      "bytes": 219174671,
+      "sha256": "f974b358bce0e5a8417510c61da4342234cd0de9d9d0b62acf4c6dbcf8ec7b68",
+      "rows": 1636573,
+      "metrics": 53,
+      "global_rows": 554941,
+      "country_rows": 673272,
+      "subregion_rows": 408360,
+      "countries": 121,
+      "subregions": 652
+    },
+    "api": {
+      "bytes": 77282477,
+      "sha256": "62197f003e001945ad130c2f26f5e07f3fda45ff41644df91444b04fd524a19f",
+      "rows": 491705,
+      "metrics": 53,
+      "global_rows": 491705
+    },
+    "periods": [
+      "2026-04",
+      "2026-05"
+    ],
+    "license": "CC BY per publisher data documentation; preserve attribution."
+  },
+  "native": {
+    "total_rows": 2128278,
+    "fields": 10,
+    "malformed_rows": 0,
+    "duplicate_candidate_keys": 0,
+    "conflicting_candidate_keys": 0,
+    "undocumented_metrics": 0,
+    "nonfinite_values": 0,
+    "invalid_missing_values": 0,
+    "percentage_out_of_range": 0,
+    "autonomy_out_of_range": 0,
+    "unexpected_periods": 0,
+    "other_grain_flags": 0,
+    "scope_discrepancies": {
+      "metric": "usage_per_capita_index",
+      "rows": 4,
+      "claude_csv_lines": [
+        101142,
+        113455
+      ],
+      "api_csv_lines": [
+        3834,
+        248977
+      ],
+      "geo": "GLOBAL",
+      "all_values": 1,
+      "disposition": "Retain as native global reference rows, documentation says countries and US states only; no new empirical per-capita measurement or deletion. Original diagnostic preserved."
+    },
+    "pct_groups": {
+      "claude_ai": {
+        "groups": 11732,
+        "below_rounding_closure": 11717,
+        "within_rounding_bound": 15,
+        "above_rounding_closure": 0
+      },
+      "api": {
+        "groups": 18,
+        "below_rounding_closure": 18,
+        "within_rounding_bound": 0,
+        "above_rounding_closure": 0
+      },
+      "disposition": "Diagnostic only, not a validity criterion; suppression and classification hierarchy can prevent closure. Do not normalize missing mass or interpret absence as zero."
+    }
+  },
+  "france": {
+    "rows": 12210,
+    "april": 5868,
+    "may": 6342,
+    "onet_tasks": {
+      "rows": 1331,
+      "distinct": 777,
+      "april": 587,
+      "may": 744,
+      "shared": 554,
+      "april_only": 33,
+      "may_only": 190,
+      "metrics": [
+        "pct"
+      ]
+    },
+    "by_category_and_level": {
+      "onet_3": 3111,
+      "soc_occupation_1": 2244,
+      "request_2": 2040,
+      "onet_0": 1331,
+      "request_0": 1320,
+      "soc_occupation_0": 859,
+      "onet_1": 611,
+      "request_1": 339,
+      "onet_2": 251,
+      "overall_0": 104
+    },
+    "subregion_rows": {
+      "FR-ARA": 1967,
+      "FR-BFC": 537,
+      "FR-BRE": 707,
+      "FR-CVL": 530,
+      "FR-GES": 1082,
+      "FR-HDF": 1054,
+      "FR-IDF": 3962,
+      "FR-NAQ": 1207,
+      "FR-NC": 51,
+      "FR-NOR": 680,
+      "FR-OCC": 1277,
+      "FR-PAC": 1577,
+      "FR-PDL": 788,
+      "FR-PF": 102
+    },
+    "overall_selected": {
+      "april": {
+        "usage_pct": 3.64,
+        "usage_per_capita_index": 3.87,
+        "work_pct": 39.27,
+        "automation_pct": 45.89,
+        "autonomy_mean": 2.69
+      },
+      "may": {
+        "usage_pct": 3.95,
+        "usage_per_capita_index": 3.97,
+        "work_pct": 34.23,
+        "automation_pct": 45.6,
+        "autonomy_mean": 2.68
+      }
+    }
+  },
+  "channels": {
+    "global_claude": {
+      "april": {
+        "work_pct": 45.53,
+        "automation_pct": 48.98,
+        "autonomy_mean": 2.72
+      },
+      "may": {
+        "work_pct": 43.36,
+        "automation_pct": 48.62,
+        "autonomy_mean": 2.74
+      }
+    },
+    "global_api": {
+      "april": {
+        "work_pct": 82.19,
+        "automation_pct": 93.66,
+        "autonomy_mean": 2.27
+      },
+      "may": {
+        "work_pct": 84.03,
+        "automation_pct": 94.22,
+        "autonomy_mean": 2.24
+      }
+    },
+    "interpretation": "Provider classification marginals, not adoption, displacement or successful autonomous completion. Cross-channel comparison is descriptive only."
+  },
+  "replay": {
+    "synthetic_checks": 16,
+    "complete_replays_per_file": 2,
+    "identical_reports": true,
+    "dimensions_replays": 2,
+    "dimensions_reports_identical": true,
+    "claude_report_sha256": "db50eb813baa4e987b19cb55ac205aeb41d138e9ddd963de923807c1ac40f599",
+    "api_report_sha256": "60e03d7c9f1e502eec9a1f89cc4b9c7648a49507ba76685a81887204492414bf",
+    "dimensions_report_sha256": "414d4c4f04a32a02eb58922e69c3be1ff0f99d0bbc25c1895d3bdfa089af7730",
+    "dimensions_script_sha256": "3a208cf80ea3e89367fe596395a56b6c5266b34c9be19e0588cd29d1725e051d",
+    "replay_bundle_sha256": "aee7ecd5a848e7bd3745f3d7e5dd4ad190fa19cfbea407f72b4170e96958ba5b",
+    "private_drive_objects": 2,
+    "provider_sha_matches": 2,
+    "owner_only": true,
+    "previous_governance_ci": 48219609157,
+    "previous_governance_ci_status": "success"
+  },
+  "limits": [
+    "No new O*NET source-to-target crosswalk replay in this tranche; 30.2 to 31.0 semantic version qualification remains open; earlier exact ID/text links are historical.",
+    "Missing cells unpublished, not zero. Coverage counts not usage volumes, geographic adoption or representative workers. France detailed tasks pct only; no country-task autonomy or duration.",
+    "Time variables are classifier estimates in hours and minutes, not measured labor time; no ratio-of-means causal productivity claim. No independent review, joint distribution inference, field calibration, historical full release reconciliation or canonical catalog rebuild.",
+    "No source admission, new engine, operational G2 implementation, merge or publication."
+  ],
+  "continuity": {
+    "postlab_obligations": 383,
+    "unknown_target_fields": 140,
+    "reference_processes": 9,
+    "roadmap_priority": "V3e/V4 unchanged",
+    "next": "Physical Lab, then L01/L02 consolidation; retain AEI version crosswalk, suppressed mass, classification, field and historical comparability limitations."
+  }
+}
