@@ -156,5 +156,18 @@
     "error": "ModuleNotFoundError: No module named 'openpyxl'; pre-existing process portfolio/value chain tests",
     "postlab_step": "skipped",
     "remediation": "Reuse repository-pinned openpyxl==3.1.5 in both existing full-regression workflows. No new workflow or change of gate. Recheck full regression on remediation commit."
+  },
+  "ci_second_attempt": {
+    "head": "a59eacd22506e2890baf51db56428ac9a40620f8",
+    "run_id": 48207276300,
+    "job_id": 147974241002,
+    "conclusion": "failure",
+    "tests_discovered": 1140,
+    "errors": 3,
+    "skipped": 54,
+    "all_new_31_tests_passed": true,
+    "error": "ModuleNotFoundError: No module named 'numpy' via existing audit_tes_a38 import after openpyxl install",
+    "postlab_step": "skipped",
+    "remediation": "Reviewed complete import chain of three affected modules; add existing repository pin numpy==2.2.6 alongside openpyxl==3.1.5 in both full-regression workflows. Same pins already used by acquire-tes-a38 and acquire-tee. No scientific or architectural changes."
   }
 }

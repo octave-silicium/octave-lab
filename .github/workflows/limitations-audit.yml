@@ -77,9 +77,9 @@ jobs:
         run: |
           python -m unittest discover -s tests -p test_architecture_boundaries.py -v
           python -m tools.architecture_guard --ref HEAD --output architecture-guard.json
-      - name: Install pinned workbook dependency for combined regression
+      - name: Install pinned workbook and numerical dependencies for combined regression
         if: github.ref == 'refs/heads/integration/reconciliation-20261129'
-        run: python -m pip install openpyxl==3.1.5
+        run: python -m pip install openpyxl==3.1.5 numpy==2.2.6
       - name: Combined regression on reconciliation branch
         if: github.ref == 'refs/heads/integration/reconciliation-20261129'
         run: python -m unittest discover -s tests -v
