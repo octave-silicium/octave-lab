@@ -143,5 +143,18 @@
   },
   "obligations_preserved": 383,
   "unknown_target_inputs_unchanged": 140,
-  "processes_unchanged": 9
+  "processes_unchanged": 9,
+  "ci_first_attempt": {
+    "head": "caa3de2bedce659df9e3368f574e3c088a76cb57",
+    "run_id": 48206675293,
+    "job_id": 147972206117,
+    "conclusion": "failure",
+    "tests_discovered": 1140,
+    "errors": 3,
+    "skipped": 54,
+    "all_new_31_tests_passed": true,
+    "error": "ModuleNotFoundError: No module named 'openpyxl'; pre-existing process portfolio/value chain tests",
+    "postlab_step": "skipped",
+    "remediation": "Reuse repository-pinned openpyxl==3.1.5 in both existing full-regression workflows. No new workflow or change of gate. Recheck full regression on remediation commit."
+  }
 }
