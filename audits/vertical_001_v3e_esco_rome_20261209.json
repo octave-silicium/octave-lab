@@ -1,0 +1,114 @@
+{
+  "id": "V3E-ESCO-ROME-NATIVE-20261209",
+  "date": "2026-12-09",
+  "status": "NATIVE_TABLES_AND_RELATION_DIAGNOSTICS_REPLAYED_NOT_ADMITTED",
+  "baseline_commit": "2b4ea9fd897c59e88c96721ebb76e357131da0ec",
+  "manifest": "audits/esco_rome_native_manifest_20261209.json",
+  "source": {
+    "archives": 4,
+    "archive_crc_pass": 4,
+    "historical_pins_matched": [
+      "rome",
+      "esco_fr",
+      "esco_en",
+      "fap_rome"
+    ],
+    "delta_pin": "observed in this tranche; no independent historical comparison",
+    "scope": "ESCO classification FR/EN and delta; ROME v462 CSV and Dares ROME × qualification → FAP; no local API, ROME JSON or other ESCO languages replay",
+    "documentation": [
+      "https://esco.ec.europa.eu/en/structure-esco-downloadable-datasets",
+      "https://esco.ec.europa.eu/fr/use-esco/download",
+      "https://www.francetravail.org/opendata/repertoire-operationnel-des-meti.html?type=article"
+    ],
+    "rights": "Attribution European Commission ESCO, France Travail ROME, Dares FAP; publication blocked, operation-specific rights qualification remains open"
+  },
+  "summary": {
+    "csv_tables": 67,
+    "rows": 970591,
+    "rome_rows": 443935,
+    "esco_fr_rows": 181535,
+    "esco_en_rows": 181562,
+    "delta_rows": 163559,
+    "fap_rows": 5320,
+    "rome": {
+      "occupations": 1923,
+      "parents": 532,
+      "appellations": 14330,
+      "competences": 20088,
+      "macro_competences": 506,
+      "knowledge": 15699,
+      "contexts": 194,
+      "used_items": 32432,
+      "links": 141163,
+      "occupation_item_pairs": 124910,
+      "main_flags": 22031,
+      "unspecified_flags": 102879,
+      "mobility_directed": 18601,
+      "mobility_directed_with_inverse": 2436,
+      "conditional_fap_paths": 19230
+    },
+    "esco": {
+      "occupations": 3039,
+      "skills_and_knowledge_uris": 13939,
+      "occupation_skill_edges": 126051,
+      "essential": 67600,
+      "optional": 58451,
+      "occupation_hierarchy_edges": 3648,
+      "skill_hierarchy_edges": 20819,
+      "skill_skill_edges": 5818,
+      "self_links": 1,
+      "bilingual_comparisons": 16,
+      "delta_uris": 14163
+    }
+  },
+  "anomalies": {
+    "rome_csv_strict_error": "arborescence_thematique physical line 170, permissive inventory only",
+    "rome_blank_records": 65,
+    "rome_naf_encoding": "cp1252 fallback",
+    "fap_encoding": "cp1252 fallback",
+    "esco_hierarchy_short_rows_per_language": 188,
+    "omitted_code_for_nonempty_uri": 0,
+    "esco_en_max_field": 651494,
+    "esco_en_only_table": "conceptSchemes",
+    "esco_skill_skill_self_record_ordinal": 4588,
+    "esco_missing_skill_type_rows": 5
+  },
+  "implementation": {
+    "script": "scripts/euro_native_audit.py",
+    "script_blob": "f8729401431e4473a4de1045e75e0e26e1ea0de1",
+    "test": "scripts/test_euro_native_audit.py",
+    "test_blob": "3985f3456049f6979ddddb85848f49d1807087c0",
+    "manifest_blob": "ad4eee211d446f352a07e7c3994e898c700ac079",
+    "tests": 5,
+    "repeat_identical": true,
+    "elapsed_seconds": [
+      7.97,
+      8.26
+    ],
+    "peak_rss_kib": [
+      1126476,
+      1126460
+    ],
+    "audit_sha256": "86805e839be57753a84aeff135a896d6a5fb1c7a3d7d1760886cebbd06f7b70d",
+    "bundle_sha256": "75adde32f44ea4278c349e7621fda095cb858cc07c39e6fcd3fe23dc326187bf",
+    "markdown_sha256": "545f0830c0513637a001e016df1283935e6102b4e44e2b885fe5b5be54e2129a",
+    "drive_readback_exact": true
+  },
+  "architecture": "Extend existing G2 native views and directed mobility/typed relations without merging native identities. Compare future specialized model only on decision value and real transition evidence; no new engine in this tranche.",
+  "limits": {
+    "obligations": 383,
+    "target_unknown": 140,
+    "processes": 9,
+    "source_methodology_full": false,
+    "independent_semantic_review": false,
+    "g2_integration": false,
+    "http_ui": false,
+    "full_ci": false,
+    "crosswalk_equivalence": false,
+    "employment_weights": null,
+    "target_calibration": false,
+    "publication_authorized": false,
+    "merge": false,
+    "deployment": false
+  }
+}
