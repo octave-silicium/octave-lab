@@ -1,0 +1,1436 @@
+{
+  "id": "V3E-DRYLAB-METR-TH11-NATIVE-20261209",
+  "date": "2026-12-09",
+  "status": "SCOPED_HISTORICAL_NATIVE_REPLAY",
+  "baseline_commit": "a253f5f6442b23738c6fb0f9532366212f3249c1",
+  "source": {
+    "repository": "METR/eval-analysis-public",
+    "commit": "52cb829c7a2efb2d659285c4b1768d191d97f8d2",
+    "path": "reports/time-horizon-1-1/data/raw/runs.jsonl",
+    "git_blob": "0a22eb1fcadcbdafbbabcf84e1121d7b59cc57ee",
+    "sha256": "609f904f4b6ae32129388da89d036e00bac511ad94223d2be1e58fc2b45b55cd",
+    "sha256_recomputed_prior_same_turn": true,
+    "bytes": 15008064,
+    "source_link": "https://github.com/METR/eval-analysis-public/blob/52cb829c7a2efb2d659285c4b1768d191d97f8d2/reports/time-horizon-1-1/data/raw/runs.jsonl",
+    "readme_blob": "62265ad316203e3cbf8ab6cc2510dfaba45ecb6f",
+    "params_blob": "1f571f1b0563a9b42bbc0ebaff50e73a9ae9be9f",
+    "cost_code_blob": "a30ed74f2db6f407394a76f24e14c26fc5747759",
+    "logistic_code_blob": "ef0cd947e8aaf85a219ca22476a3f0d9523fa2ff",
+    "rights": "METR historical chart data and plots CC BY 4.0 stated; exact raw repository license not confirmed (LICENSE path 404); no source redistribution or admission."
+  },
+  "qualification": {
+    "rows": 24008,
+    "typed_unique_run_ids": 24008,
+    "native_fields": {
+      "alias": {
+        "nulls": 0,
+        "types": [
+          "string"
+        ],
+        "distinct": 21
+      },
+      "cloned": {
+        "nulls": 1829,
+        "types": [
+          "number"
+        ],
+        "distinct": 1,
+        "range": [
+          0,
+          0
+        ]
+      },
+      "completed_at": {
+        "nulls": 1056,
+        "types": [
+          "number"
+        ],
+        "distinct": 22657,
+        "range": [
+          0,
+          1771438841300
+        ]
+      },
+      "equal_task_weight": {
+        "nulls": 0,
+        "types": [
+          "number"
+        ],
+        "distinct": 43,
+        "range": [
+          0.0000770891,
+          0.0053191489
+        ]
+      },
+      "fatal_error_from": {
+        "nulls": 23009,
+        "types": [
+          "string"
+        ],
+        "distinct": 2
+      },
+      "generation_cost": {
+        "nulls": 773,
+        "types": [
+          "number"
+        ],
+        "distinct": 2094,
+        "range": [
+          0,
+          158.58897
+        ]
+      },
+      "human_cost": {
+        "nulls": 0,
+        "types": [
+          "number"
+        ],
+        "distinct": 193,
+        "range": [
+          0.047679369,
+          4308.3
+        ]
+      },
+      "human_minutes": {
+        "nulls": 0,
+        "types": [
+          "number"
+        ],
+        "distinct": 193,
+        "range": [
+          0.0199203547,
+          1800
+        ]
+      },
+      "human_score": {
+        "nulls": 0,
+        "types": [
+          "number"
+        ],
+        "distinct": 12,
+        "range": [
+          0.661,
+          1.423
+        ]
+      },
+      "human_source": {
+        "nulls": 0,
+        "types": [
+          "string"
+        ],
+        "distinct": 2
+      },
+      "invsqrt_task_weight": {
+        "nulls": 0,
+        "types": [
+          "number"
+        ],
+        "distinct": 160,
+        "range": [
+          0.0000862727,
+          0.0103105853
+        ]
+      },
+      "model": {
+        "nulls": 0,
+        "types": [
+          "string"
+        ],
+        "distinct": 21
+      },
+      "run_id": {
+        "nulls": 0,
+        "types": [
+          "number",
+          "string"
+        ],
+        "distinct": 24008
+      },
+      "scaffold": {
+        "nulls": 1829,
+        "types": [
+          "string"
+        ],
+        "distinct": 11
+      },
+      "score_binarized": {
+        "nulls": 0,
+        "types": [
+          "number"
+        ],
+        "distinct": 2,
+        "range": [
+          0,
+          1
+        ]
+      },
+      "score_cont": {
+        "nulls": 0,
+        "types": [
+          "number"
+        ],
+        "distinct": 1824,
+        "range": [
+          0,
+          1
+        ]
+      },
+      "started_at": {
+        "nulls": 1056,
+        "types": [
+          "number"
+        ],
+        "distinct": 22274,
+        "range": [
+          0,
+          1771371163414
+        ]
+      },
+      "task_family": {
+        "nulls": 0,
+        "types": [
+          "string"
+        ],
+        "distinct": 79
+      },
+      "task_id": {
+        "nulls": 0,
+        "types": [
+          "string"
+        ],
+        "distinct": 228
+      },
+      "task_source": {
+        "nulls": 0,
+        "types": [
+          "string"
+        ],
+        "distinct": 3
+      },
+      "task_version": {
+        "nulls": 1829,
+        "types": [
+          "string"
+        ],
+        "distinct": 79
+      },
+      "time_limit": {
+        "nulls": 20821,
+        "types": [
+          "number"
+        ],
+        "distinct": 3,
+        "range": [
+          0,
+          36000
+        ]
+      },
+      "tokens_count": {
+        "nulls": 1829,
+        "types": [
+          "number"
+        ],
+        "distinct": 15580,
+        "range": [
+          64,
+          16625974
+        ]
+      }
+    },
+    "task_ids": 228,
+    "task_families": 79,
+    "alias_count": 21,
+    "model_count": 21,
+    "configuration_task_version_groups": 4712,
+    "task_reference_consistency": true,
+    "task_baseline_source_counts": {
+      "baseline": 162,
+      "estimate": 66
+    },
+    "tasks_with_human_and_ai": 188,
+    "tasks_only_ai": 40,
+    "agents": {
+      "n": 23235,
+      "success": 15867,
+      "failure": 7368,
+      "fatal": 999,
+      "fatal_success": 54,
+      "cost_missing": 0,
+      "cost_zero": 20173,
+      "cost_positive": 3062,
+      "token_missing": 1056,
+      "time_missing": 1056,
+      "time_zero": 0,
+      "time_valid": 22179,
+      "wall_minutes": {
+        "n": 22179,
+        "min": 0.04543333333333333,
+        "p50": 25.69783333333333,
+        "p95": 2670.1198016666663,
+        "max": 9516.098433333333
+      },
+      "positive_cost_usd": {
+        "n": 3062,
+        "min": 0.00114,
+        "p50": 5.231625,
+        "p95": 74.70695174999983,
+        "max": 158.58897
+      },
+      "cost_positive_success": 1674,
+      "first_valid_start": "2025-06-03T01:03:03.565Z",
+      "last_valid_end": "2026-02-18T18:20:41.300Z"
+    },
+    "humans": {
+      "n": 773,
+      "success": 557,
+      "failure": 216,
+      "fatal": 0,
+      "fatal_success": 0,
+      "cost_missing": 773,
+      "cost_zero": 0,
+      "cost_positive": 0,
+      "token_missing": 773,
+      "time_missing": 0,
+      "time_zero": 538,
+      "time_valid": 235,
+      "wall_minutes": {
+        "n": 235,
+        "min": 0.017416666666666667,
+        "p50": 0.08185,
+        "p95": 0.37179666666666616,
+        "max": 1.7807166666666667
+      },
+      "positive_cost_usd": {
+        "n": 0,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "cost_positive_success": 0,
+      "first_valid_start": "2025-01-21T00:26:20.309Z",
+      "last_valid_end": "2025-01-21T02:28:40.726Z"
+    },
+    "suites": {
+      "HCAST": {
+        "n": 14709,
+        "success": 7761,
+        "failure": 6948,
+        "fatal": 853,
+        "fatal_success": 13,
+        "cost_missing": 0,
+        "cost_zero": 12769,
+        "cost_positive": 1940,
+        "token_missing": 0,
+        "time_missing": 0,
+        "time_zero": 0,
+        "time_valid": 14709,
+        "wall_minutes": {
+          "n": 14709,
+          "min": 0.15381666666666666,
+          "p50": 117.31083333333333,
+          "p95": 3291.464613333333,
+          "max": 9516.098433333333
+        },
+        "positive_cost_usd": {
+          "n": 1940,
+          "min": 0.08892,
+          "p50": 20.609025,
+          "p95": 97.22149049999999,
+          "max": 158.58897
+        },
+        "cost_positive_success": 626,
+        "first_valid_start": "2025-06-03T01:05:01.437Z",
+        "last_valid_end": "2026-02-18T17:01:26.663Z"
+      },
+      "RE-Bench": {
+        "n": 474,
+        "success": 106,
+        "failure": 368,
+        "fatal": 146,
+        "fatal_success": 41,
+        "cost_missing": 0,
+        "cost_zero": 408,
+        "cost_positive": 66,
+        "token_missing": 0,
+        "time_missing": 0,
+        "time_zero": 0,
+        "time_valid": 474,
+        "wall_minutes": {
+          "n": 474,
+          "min": 7.46385,
+          "p50": 230.68189166666667,
+          "p95": 1091.220878333333,
+          "max": 2027.2645333333332
+        },
+        "positive_cost_usd": {
+          "n": 66,
+          "min": 17.06859,
+          "p50": 49.61352,
+          "p95": 131.81488125,
+          "max": 146.44674
+        },
+        "cost_positive_success": 0,
+        "first_valid_start": "2025-06-03T01:03:03.565Z",
+        "last_valid_end": "2026-02-18T18:20:41.300Z"
+      },
+      "SWAA": {
+        "n": 8052,
+        "success": 8000,
+        "failure": 52,
+        "fatal": 0,
+        "fatal_success": 0,
+        "cost_missing": 0,
+        "cost_zero": 6996,
+        "cost_positive": 1056,
+        "token_missing": 1056,
+        "time_missing": 1056,
+        "time_zero": 0,
+        "time_valid": 6996,
+        "wall_minutes": {
+          "n": 6996,
+          "min": 0.04543333333333333,
+          "p50": 2.509225,
+          "p95": 19.5456875,
+          "max": 19.988966666666666
+        },
+        "positive_cost_usd": {
+          "n": 1056,
+          "min": 0.00114,
+          "p50": 0.0027749999999999997,
+          "p95": 0.00669,
+          "max": 0.00867
+        },
+        "cost_positive_success": 1048,
+        "first_valid_start": "2025-10-02T02:13:42.873Z",
+        "last_valid_end": "2026-02-15T19:56:57.114Z"
+      }
+    },
+    "models": {
+      "Claude 3 Opus (Inspect)": {
+        "n": 1038,
+        "success": 518,
+        "failure": 520,
+        "fatal": 4,
+        "fatal_success": 0,
+        "cost_missing": 0,
+        "cost_zero": 1038,
+        "cost_positive": 0,
+        "token_missing": 0,
+        "time_missing": 0,
+        "time_zero": 0,
+        "time_valid": 1038,
+        "wall_minutes": {
+          "n": 1038,
+          "min": 0.6039666666666667,
+          "p50": 11.330325,
+          "p95": 227.82782166666664,
+          "max": 1127.6930166666666
+        },
+        "positive_cost_usd": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "cost_positive_success": 0,
+        "first_valid_start": "2025-09-27T00:08:19.631Z",
+        "last_valid_end": "2025-11-29T23:25:58.444Z",
+        "task_count": 228,
+        "scaffold_counts": {
+          "ai_rd_fix_embedding/init_solver,use_tools,metr_agents/react": 4,
+          "metr_agents/react": 28,
+          "metr_tasks_swaa/init_solver,generate": 396,
+          "mtb/start_metr_task,metr_agents/react": 594,
+          "re_bench_common/init_solver,use_tools,metr_agents/react": 16
+        },
+        "suite_counts": {
+          "HCAST": 622,
+          "RE-Bench": 20,
+          "SWAA": 396
+        },
+        "native_weighted_success_equal": 0.42580410669872165,
+        "native_weighted_success_diversity": 0.2947526853336429
+      },
+      "Claude 3.5 Sonnet (New) (Inspect)": {
+        "n": 1016,
+        "success": 636,
+        "failure": 380,
+        "fatal": 3,
+        "fatal_success": 0,
+        "cost_missing": 0,
+        "cost_zero": 1016,
+        "cost_positive": 0,
+        "token_missing": 0,
+        "time_missing": 0,
+        "time_zero": 0,
+        "time_valid": 1016,
+        "wall_minutes": {
+          "n": 1016,
+          "min": 0.23635,
+          "p50": 19.940708333333333,
+          "p95": 265.413725,
+          "max": 971.6710833333333
+        },
+        "positive_cost_usd": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "cost_positive_success": 0,
+        "first_valid_start": "2025-09-30T01:18:37.342Z",
+        "last_valid_end": "2025-10-02T02:34:35.464Z",
+        "task_count": 226,
+        "scaffold_counts": {
+          "ai_rd_fix_embedding/init_solver,use_tools,metr_agents/react": 4,
+          "metr_agents/react": 28,
+          "metr_tasks_swaa/init_solver,generate": 396,
+          "mtb/start_metr_task,metr_agents/react": 572,
+          "re_bench_common/init_solver,use_tools,metr_agents/react": 16
+        },
+        "suite_counts": {
+          "HCAST": 600,
+          "RE-Bench": 20,
+          "SWAA": 396
+        },
+        "native_weighted_success_equal": 0.564528017762951,
+        "native_weighted_success_diversity": 0.45235603927633317
+      },
+      "Claude 3.5 Sonnet (Old) (Inspect)": {
+        "n": 1005,
+        "success": 591,
+        "failure": 414,
+        "fatal": 0,
+        "fatal_success": 0,
+        "cost_missing": 0,
+        "cost_zero": 1005,
+        "cost_positive": 0,
+        "token_missing": 0,
+        "time_missing": 0,
+        "time_zero": 0,
+        "time_valid": 1005,
+        "wall_minutes": {
+          "n": 1005,
+          "min": 0.25888333333333335,
+          "p50": 6.48585,
+          "p95": 263.2150133333333,
+          "max": 1029.90125
+        },
+        "positive_cost_usd": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "cost_positive_success": 0,
+        "first_valid_start": "2025-09-27T00:03:01.026Z",
+        "last_valid_end": "2025-10-02T02:15:29.002Z",
+        "task_count": 223,
+        "scaffold_counts": {
+          "ai_rd_fix_embedding/init_solver,use_tools,metr_agents/react": 4,
+          "metr_agents/react": 27,
+          "metr_tasks_swaa/init_solver,generate": 396,
+          "mtb/start_metr_task,metr_agents/react": 562,
+          "re_bench_common/init_solver,use_tools,metr_agents/react": 16
+        },
+        "suite_counts": {
+          "HCAST": 589,
+          "RE-Bench": 20,
+          "SWAA": 396
+        },
+        "native_weighted_success_equal": 0.516816155471859,
+        "native_weighted_success_diversity": 0.4015019527606047
+      },
+      "Claude 3.7 Sonnet (Inspect)": {
+        "n": 1043,
+        "success": 731,
+        "failure": 312,
+        "fatal": 0,
+        "fatal_success": 0,
+        "cost_missing": 0,
+        "cost_zero": 1043,
+        "cost_positive": 0,
+        "token_missing": 0,
+        "time_missing": 0,
+        "time_zero": 0,
+        "time_valid": 1043,
+        "wall_minutes": {
+          "n": 1043,
+          "min": 0.3323833333333333,
+          "p50": 11.723933333333333,
+          "p95": 261.28373999999997,
+          "max": 1164.7574833333333
+        },
+        "positive_cost_usd": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "cost_positive_success": 0,
+        "first_valid_start": "2025-09-26T23:53:15.122Z",
+        "last_valid_end": "2025-11-29T12:46:13.298Z",
+        "task_count": 228,
+        "scaffold_counts": {
+          "ai_rd_fix_embedding/init_solver,use_tools,metr_agents/react": 4,
+          "metr_agents/react": 28,
+          "metr_tasks_swaa/init_solver,generate": 396,
+          "mtb/start_metr_task,metr_agents/react": 599,
+          "re_bench_common/init_solver,use_tools,metr_agents/react": 16
+        },
+        "suite_counts": {
+          "HCAST": 627,
+          "RE-Bench": 20,
+          "SWAA": 396
+        },
+        "native_weighted_success_equal": 0.6582602421176541,
+        "native_weighted_success_diversity": 0.5582166417880245
+      },
+      "Claude 4 Opus (Inspect)": {
+        "n": 1368,
+        "success": 986,
+        "failure": 382,
+        "fatal": 0,
+        "fatal_success": 0,
+        "cost_missing": 0,
+        "cost_zero": 1368,
+        "cost_positive": 0,
+        "token_missing": 0,
+        "time_missing": 0,
+        "time_zero": 0,
+        "time_valid": 1368,
+        "wall_minutes": {
+          "n": 1368,
+          "min": 0.9990666666666667,
+          "p50": 19.158008333333335,
+          "p95": 200.0842275,
+          "max": 1264.5975833333334
+        },
+        "positive_cost_usd": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "cost_positive_success": 0,
+        "first_valid_start": "2025-09-30T22:41:00.135Z",
+        "last_valid_end": "2025-10-04T19:56:37.191Z",
+        "task_count": 228,
+        "scaffold_counts": {
+          "ai_rd_fix_embedding/init_solver,use_tools,metr_agents/react": 4,
+          "metr_agents/react": 28,
+          "metr_tasks_swaa/init_solver,generate": 396,
+          "mtb/start_metr_task,metr_agents/react": 924,
+          "re_bench_common/init_solver,use_tools,metr_agents/react": 16
+        },
+        "suite_counts": {
+          "HCAST": 952,
+          "RE-Bench": 20,
+          "SWAA": 396
+        },
+        "native_weighted_success_equal": 0.7070541012343571,
+        "native_weighted_success_diversity": 0.6154518507769098
+      },
+      "Claude 4.1 Opus (Inspect)": {
+        "n": 1043,
+        "success": 779,
+        "failure": 264,
+        "fatal": 0,
+        "fatal_success": 0,
+        "cost_missing": 0,
+        "cost_zero": 1043,
+        "cost_positive": 0,
+        "token_missing": 0,
+        "time_missing": 0,
+        "time_zero": 0,
+        "time_valid": 1043,
+        "wall_minutes": {
+          "n": 1043,
+          "min": 1.01415,
+          "p50": 45.65096666666667,
+          "p95": 490.7926,
+          "max": 1580.7198166666667
+        },
+        "positive_cost_usd": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "cost_positive_success": 0,
+        "first_valid_start": "2025-09-30T02:28:55.359Z",
+        "last_valid_end": "2026-01-29T09:09:23.789Z",
+        "task_count": 228,
+        "scaffold_counts": {
+          "ai_rd_fix_embedding/init_solver,use_tools,metr_agents/react": 4,
+          "metr_agents/react": 28,
+          "metr_tasks_swaa/init_solver,generate": 396,
+          "mtb/start_metr_task,metr_agents/react": 599,
+          "re_bench_common/init_solver,use_tools,metr_agents/react": 16
+        },
+        "suite_counts": {
+          "HCAST": 627,
+          "RE-Bench": 20,
+          "SWAA": 396
+        },
+        "native_weighted_success_equal": 0.7094298321615138,
+        "native_weighted_success_diversity": 0.6157128852061486
+      },
+      "Claude Opus 4.5 (Inspect)": {
+        "n": 1044,
+        "success": 863,
+        "failure": 181,
+        "fatal": 11,
+        "fatal_success": 3,
+        "cost_missing": 0,
+        "cost_zero": 1044,
+        "cost_positive": 0,
+        "token_missing": 0,
+        "time_missing": 0,
+        "time_zero": 0,
+        "time_valid": 1044,
+        "wall_minutes": {
+          "n": 1044,
+          "min": 0.09238333333333333,
+          "p50": 10.952083333333334,
+          "p95": 280.19183583333324,
+          "max": 1424.9064333333333
+        },
+        "positive_cost_usd": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "cost_positive_success": 0,
+        "first_valid_start": "2025-11-26T15:22:40.402Z",
+        "last_valid_end": "2025-12-02T14:56:34.534Z",
+        "task_count": 228,
+        "scaffold_counts": {
+          "ai_rd_fix_embedding/init_solver,use_tools,metr_agents/react": 4,
+          "metr_agents/react": 28,
+          "metr_tasks_swaa/init_solver,generate": 396,
+          "mtb/start_metr_task,metr_agents/react": 600,
+          "re_bench_common/init_solver,use_tools,metr_agents/react": 16
+        },
+        "suite_counts": {
+          "HCAST": 628,
+          "RE-Bench": 20,
+          "SWAA": 396
+        },
+        "native_weighted_success_equal": 0.8022660869581875,
+        "native_weighted_success_diversity": 0.7300701523956626
+      },
+      "Claude Opus 4.6 (Inspect)": {
+        "n": 1391,
+        "success": 1164,
+        "failure": 227,
+        "fatal": 18,
+        "fatal_success": 18,
+        "cost_missing": 0,
+        "cost_zero": 1391,
+        "cost_positive": 0,
+        "token_missing": 0,
+        "time_missing": 0,
+        "time_zero": 0,
+        "time_valid": 1391,
+        "wall_minutes": {
+          "n": 1391,
+          "min": 0.056716666666666665,
+          "p50": 13.579766666666666,
+          "p95": 398.09029166666664,
+          "max": 1096.4447333333333
+        },
+        "positive_cost_usd": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "cost_positive_success": 0,
+        "first_valid_start": "2026-02-07T02:40:08.091Z",
+        "last_valid_end": "2026-02-14T07:01:54.957Z",
+        "task_count": 228,
+        "scaffold_counts": {
+          "ai_rd_fix_embedding/init_solver,use_tools,metr_agents/react": 8,
+          "metr_agents/react": 42,
+          "metr_tasks_swaa/init_solver,generate": 396,
+          "mtb/start_metr_task,metr_agents/react": 914,
+          "re_bench_common/init_solver,use_tools,metr_agents/react": 31
+        },
+        "suite_counts": {
+          "HCAST": 956,
+          "RE-Bench": 39,
+          "SWAA": 396
+        },
+        "native_weighted_success_equal": 0.8420008372483496,
+        "native_weighted_success_diversity": 0.7886439948933758
+      },
+      "GPT-4 0314": {
+        "n": 1401,
+        "success": 679,
+        "failure": 722,
+        "fatal": 364,
+        "fatal_success": 0,
+        "cost_missing": 0,
+        "cost_zero": 0,
+        "cost_positive": 1401,
+        "token_missing": 528,
+        "time_missing": 528,
+        "time_zero": 0,
+        "time_valid": 873,
+        "wall_minutes": {
+          "n": 873,
+          "min": 0.15381666666666666,
+          "p50": 11.154133333333334,
+          "p95": 57.23023666666665,
+          "max": 177.61733333333333
+        },
+        "positive_cost_usd": {
+          "n": 1401,
+          "min": 0.00228,
+          "p50": 2.21124,
+          "p95": 49.19364,
+          "max": 50.3769
+        },
+        "cost_positive_success": 679,
+        "first_valid_start": "2025-06-03T01:03:03.565Z",
+        "last_valid_end": "2025-06-06T03:28:02.830Z",
+        "task_count": 213,
+        "scaffold_counts": {
+          "modular-public": 873,
+          "null": 528
+        },
+        "suite_counts": {
+          "HCAST": 843,
+          "RE-Bench": 30,
+          "SWAA": 528
+        },
+        "native_weighted_success_equal": 0.43114242482152876,
+        "native_weighted_success_diversity": 0.293043840116181
+      },
+      "GPT-4 1106 (Inspect)": {
+        "n": 1029,
+        "success": 511,
+        "failure": 518,
+        "fatal": 17,
+        "fatal_success": 0,
+        "cost_missing": 0,
+        "cost_zero": 1029,
+        "cost_positive": 0,
+        "token_missing": 0,
+        "time_missing": 0,
+        "time_zero": 0,
+        "time_valid": 1029,
+        "wall_minutes": {
+          "n": 1029,
+          "min": 0.28303333333333336,
+          "p50": 8.481766666666667,
+          "p95": 526.7408466666667,
+          "max": 1258.3704333333333
+        },
+        "positive_cost_usd": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "cost_positive_success": 0,
+        "first_valid_start": "2025-09-27T00:20:36.214Z",
+        "last_valid_end": "2025-10-02T02:15:55.809Z",
+        "task_count": 228,
+        "scaffold_counts": {
+          "ai_rd_fix_embedding/init_solver,use_tools,metr_agents/react": 4,
+          "metr_agents/react": 28,
+          "metr_tasks_swaa/init_solver,generate": 396,
+          "mtb/start_metr_task,metr_agents/react": 586,
+          "re_bench_common/init_solver,use_tools,metr_agents/react": 15
+        },
+        "suite_counts": {
+          "HCAST": 614,
+          "RE-Bench": 19,
+          "SWAA": 396
+        },
+        "native_weighted_success_equal": 0.4177631722391457,
+        "native_weighted_success_diversity": 0.2890503930992742
+      },
+      "GPT-4 Turbo (Inspect)": {
+        "n": 1032,
+        "success": 497,
+        "failure": 535,
+        "fatal": 9,
+        "fatal_success": 0,
+        "cost_missing": 0,
+        "cost_zero": 1032,
+        "cost_positive": 0,
+        "token_missing": 0,
+        "time_missing": 0,
+        "time_zero": 0,
+        "time_valid": 1032,
+        "wall_minutes": {
+          "n": 1032,
+          "min": 0.33575,
+          "p50": 17.13693333333333,
+          "p95": 463.9365458333333,
+          "max": 1039.9802
+        },
+        "positive_cost_usd": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "cost_positive_success": 0,
+        "first_valid_start": "2025-09-30T02:48:03.081Z",
+        "last_valid_end": "2025-10-02T02:23:37.428Z",
+        "task_count": 228,
+        "scaffold_counts": {
+          "ai_rd_fix_embedding/init_solver,use_tools,metr_agents/react": 4,
+          "metr_agents/react": 28,
+          "metr_tasks_swaa/init_solver,generate": 396,
+          "mtb/start_metr_task,metr_agents/react": 588,
+          "re_bench_common/init_solver,use_tools,metr_agents/react": 16
+        },
+        "suite_counts": {
+          "HCAST": 616,
+          "RE-Bench": 20,
+          "SWAA": 396
+        },
+        "native_weighted_success_equal": 0.40168130187697476,
+        "native_weighted_success_diversity": 0.27178643569439154
+      },
+      "GPT-4o (Inspect)": {
+        "n": 1044,
+        "success": 550,
+        "failure": 494,
+        "fatal": 1,
+        "fatal_success": 0,
+        "cost_missing": 0,
+        "cost_zero": 1044,
+        "cost_positive": 0,
+        "token_missing": 0,
+        "time_missing": 0,
+        "time_zero": 0,
+        "time_valid": 1044,
+        "wall_minutes": {
+          "n": 1044,
+          "min": 0.19051666666666667,
+          "p50": 19.382550000000002,
+          "p95": 470.31482583333326,
+          "max": 1209.82185
+        },
+        "positive_cost_usd": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "cost_positive_success": 0,
+        "first_valid_start": "2025-09-30T02:11:53.161Z",
+        "last_valid_end": "2025-10-02T02:34:04.046Z",
+        "task_count": 228,
+        "scaffold_counts": {
+          "ai_rd_fix_embedding/init_solver,use_tools,metr_agents/react": 4,
+          "metr_agents/react": 28,
+          "metr_tasks_swaa/init_solver,generate": 396,
+          "mtb/start_metr_task,metr_agents/react": 600,
+          "re_bench_common/init_solver,use_tools,metr_agents/react": 16
+        },
+        "suite_counts": {
+          "HCAST": 628,
+          "RE-Bench": 20,
+          "SWAA": 396
+        },
+        "native_weighted_success_equal": 0.4594298386324571,
+        "native_weighted_success_diversity": 0.3384239412755655
+      },
+      "GPT-5 (Inspect)": {
+        "n": 1056,
+        "success": 842,
+        "failure": 214,
+        "fatal": 51,
+        "fatal_success": 2,
+        "cost_missing": 0,
+        "cost_zero": 1056,
+        "cost_positive": 0,
+        "token_missing": 0,
+        "time_missing": 0,
+        "time_zero": 0,
+        "time_valid": 1056,
+        "wall_minutes": {
+          "n": 1056,
+          "min": 5.333466666666666,
+          "p50": 335.50480833333336,
+          "p95": 4467.2189875,
+          "max": 5490.0917
+        },
+        "positive_cost_usd": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "cost_positive_success": 0,
+        "first_valid_start": "2025-09-24T03:09:13.360Z",
+        "last_valid_end": "2025-10-02T02:20:30.319Z",
+        "task_count": 228,
+        "scaffold_counts": {
+          "ai_rd_fix_embedding/init_solver,use_tools,triframe_inspect/triframe_agent": 4,
+          "metr_tasks_swaa/init_solver,generate": 396,
+          "mtb/start_metr_task,triframe_inspect/triframe_agent": 612,
+          "re_bench_common/init_solver,use_tools,triframe_inspect/triframe_agent": 16,
+          "triframe_inspect/triframe_agent": 28
+        },
+        "suite_counts": {
+          "HCAST": 640,
+          "RE-Bench": 20,
+          "SWAA": 396
+        },
+        "native_weighted_success_equal": 0.7755382826713703,
+        "native_weighted_success_diversity": 0.6936966720927751
+      },
+      "GPT-5.1-Codex-Max (Inspect)": {
+        "n": 1369,
+        "success": 1083,
+        "failure": 286,
+        "fatal": 125,
+        "fatal_success": 6,
+        "cost_missing": 0,
+        "cost_zero": 1369,
+        "cost_positive": 0,
+        "token_missing": 0,
+        "time_missing": 0,
+        "time_zero": 0,
+        "time_valid": 1369,
+        "wall_minutes": {
+          "n": 1369,
+          "min": 0.09761666666666667,
+          "p50": 462.07388333333336,
+          "p95": 2743.497606666666,
+          "max": 2963.13565
+        },
+        "positive_cost_usd": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "cost_positive_success": 0,
+        "first_valid_start": "2026-01-21T03:05:31.440Z",
+        "last_valid_end": "2026-01-28T01:37:59.390Z",
+        "task_count": 228,
+        "scaffold_counts": {
+          "ai_rd_fix_embedding/init_solver,use_tools,triframe_inspect/triframe_agent": 6,
+          "metr_tasks_swaa/init_solver,generate": 396,
+          "mtb/start_metr_task,triframe_inspect/triframe_agent": 901,
+          "re_bench_common/init_solver,use_tools,triframe_inspect/triframe_agent": 24,
+          "triframe_inspect/triframe_agent": 42
+        },
+        "suite_counts": {
+          "HCAST": 943,
+          "RE-Bench": 30,
+          "SWAA": 396
+        },
+        "native_weighted_success_equal": 0.7916666669833334,
+        "native_weighted_success_diversity": 0.7083009299833986
+      },
+      "GPT-5.2": {
+        "n": 961,
+        "success": 791,
+        "failure": 170,
+        "fatal": 97,
+        "fatal_success": 9,
+        "cost_missing": 0,
+        "cost_zero": 961,
+        "cost_positive": 0,
+        "token_missing": 0,
+        "time_missing": 0,
+        "time_zero": 0,
+        "time_valid": 961,
+        "wall_minutes": {
+          "n": 961,
+          "min": 0.04543333333333333,
+          "p50": 1048.9899833333334,
+          "p95": 6769.061,
+          "max": 9516.098433333333
+        },
+        "positive_cost_usd": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "cost_positive_success": 0,
+        "first_valid_start": "2026-01-13T10:00:15.582Z",
+        "last_valid_end": "2026-02-02T20:48:20.961Z",
+        "task_count": 228,
+        "scaffold_counts": {
+          "ai_rd_fix_embedding/init_solver,use_tools,triframe_inspect/triframe_agent": 4,
+          "metr_tasks_swaa/init_solver,generate": 264,
+          "mtb/start_metr_task,triframe_inspect/triframe_agent": 649,
+          "re_bench_common/init_solver,use_tools,triframe_inspect/triframe_agent": 16,
+          "triframe_inspect/triframe_agent": 28
+        },
+        "suite_counts": {
+          "HCAST": 677,
+          "RE-Bench": 20,
+          "SWAA": 264
+        },
+        "native_weighted_success_equal": 0.8262061403508774,
+        "native_weighted_success_diversity": 0.7528754136545852
+      },
+      "GPT-5.3-Codex": {
+        "n": 1602,
+        "success": 1286,
+        "failure": 316,
+        "fatal": 105,
+        "fatal_success": 9,
+        "cost_missing": 0,
+        "cost_zero": 1602,
+        "cost_positive": 0,
+        "token_missing": 0,
+        "time_missing": 0,
+        "time_zero": 0,
+        "time_valid": 1602,
+        "wall_minutes": {
+          "n": 1602,
+          "min": 0.05633333333333333,
+          "p50": 174.250725,
+          "p95": 1417.024581666665,
+          "max": 2027.2645333333332
+        },
+        "positive_cost_usd": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "cost_positive_success": 0,
+        "first_valid_start": "2026-02-14T11:04:56.475Z",
+        "last_valid_end": "2026-02-18T18:20:41.300Z",
+        "task_count": 228,
+        "scaffold_counts": {
+          "ai_rd_fix_embedding/init_solver,use_tools,triframe_inspect/triframe_agent": 8,
+          "metr_tasks_swaa/init_solver,generate": 396,
+          "mtb/start_metr_task,triframe_inspect/triframe_agent": 1110,
+          "re_bench_common/init_solver,use_tools,triframe_inspect/triframe_agent": 32,
+          "triframe_inspect/triframe_agent": 56
+        },
+        "suite_counts": {
+          "HCAST": 1166,
+          "RE-Bench": 40,
+          "SWAA": 396
+        },
+        "native_weighted_success_equal": 0.815606727146016,
+        "native_weighted_success_diversity": 0.7454392156726355
+      },
+      "Gemini 3 Pro": {
+        "n": 1044,
+        "success": 849,
+        "failure": 195,
+        "fatal": 12,
+        "fatal_success": 2,
+        "cost_missing": 0,
+        "cost_zero": 1044,
+        "cost_positive": 0,
+        "token_missing": 0,
+        "time_missing": 0,
+        "time_zero": 0,
+        "time_valid": 1044,
+        "wall_minutes": {
+          "n": 1044,
+          "min": 0.10368333333333334,
+          "p50": 139.50369166666667,
+          "p95": 611.8669358333333,
+          "max": 1093.3806333333334
+        },
+        "positive_cost_usd": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "cost_positive_success": 0,
+        "first_valid_start": "2025-11-26T19:48:20.697Z",
+        "last_valid_end": "2025-11-29T10:45:49.480Z",
+        "task_count": 228,
+        "scaffold_counts": {
+          "ai_rd_fix_embedding/init_solver,use_tools,metr_agents/react": 4,
+          "metr_agents/react": 28,
+          "metr_tasks_swaa/init_solver,generate": 396,
+          "mtb/start_metr_task,metr_agents/react": 600,
+          "re_bench_common/init_solver,use_tools,metr_agents/react": 16
+        },
+        "suite_counts": {
+          "HCAST": 628,
+          "RE-Bench": 20,
+          "SWAA": 396
+        },
+        "native_weighted_success_equal": 0.7869152101704682,
+        "native_weighted_success_diversity": 0.7098223485928511
+      },
+      "human": {
+        "n": 773,
+        "success": 557,
+        "failure": 216,
+        "fatal": 0,
+        "fatal_success": 0,
+        "cost_missing": 773,
+        "cost_zero": 0,
+        "cost_positive": 0,
+        "token_missing": 773,
+        "time_missing": 0,
+        "time_zero": 538,
+        "time_valid": 235,
+        "wall_minutes": {
+          "n": 235,
+          "min": 0.017416666666666667,
+          "p50": 0.08185,
+          "p95": 0.37179666666666616,
+          "max": 1.7807166666666667
+        },
+        "positive_cost_usd": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "cost_positive_success": 0,
+        "first_valid_start": "2025-01-21T00:26:20.309Z",
+        "last_valid_end": "2025-01-21T02:28:40.726Z",
+        "task_count": 188,
+        "scaffold_counts": {
+          "null": 773
+        },
+        "suite_counts": {
+          "HCAST": 467,
+          "RE-Bench": 71,
+          "SWAA": 235
+        },
+        "native_weighted_success_equal": 0.7415487461568196,
+        "native_weighted_success_diversity": 0.6632347577498491
+      },
+      "o1 (Inspect)": {
+        "n": 1044,
+        "success": 712,
+        "failure": 332,
+        "fatal": 10,
+        "fatal_success": 0,
+        "cost_missing": 0,
+        "cost_zero": 1044,
+        "cost_positive": 0,
+        "token_missing": 0,
+        "time_missing": 0,
+        "time_zero": 0,
+        "time_valid": 1044,
+        "wall_minutes": {
+          "n": 1044,
+          "min": 4.245616666666667,
+          "p50": 265.3088916666667,
+          "p95": 3802.236845833333,
+          "max": 4153.14485
+        },
+        "positive_cost_usd": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "cost_positive_success": 0,
+        "first_valid_start": "2025-09-24T03:05:49.928Z",
+        "last_valid_end": "2025-10-02T02:33:47.855Z",
+        "task_count": 228,
+        "scaffold_counts": {
+          "ai_rd_fix_embedding/init_solver,use_tools,triframe_inspect/triframe_agent": 4,
+          "metr_tasks_swaa/init_solver,generate": 396,
+          "mtb/start_metr_task,triframe_inspect/triframe_agent": 600,
+          "re_bench_common/init_solver,use_tools,triframe_inspect/triframe_agent": 16,
+          "triframe_inspect/triframe_agent": 28
+        },
+        "suite_counts": {
+          "HCAST": 628,
+          "RE-Bench": 20,
+          "SWAA": 396
+        },
+        "native_weighted_success_equal": 0.636695915890644,
+        "native_weighted_success_diversity": 0.5105122569495406
+      },
+      "o1-preview": {
+        "n": 1661,
+        "success": 995,
+        "failure": 666,
+        "fatal": 60,
+        "fatal_success": 0,
+        "cost_missing": 0,
+        "cost_zero": 0,
+        "cost_positive": 1661,
+        "token_missing": 528,
+        "time_missing": 528,
+        "time_zero": 0,
+        "time_valid": 1133,
+        "wall_minutes": {
+          "n": 1133,
+          "min": 1.4633833333333333,
+          "p50": 18.7302,
+          "p95": 117.82378333333325,
+          "max": 187.40205
+        },
+        "positive_cost_usd": {
+          "n": 1661,
+          "min": 0.00114,
+          "p50": 6.747495,
+          "p95": 117.402255,
+          "max": 158.58897
+        },
+        "cost_positive_success": 995,
+        "first_valid_start": "2025-07-24T02:17:28.463Z",
+        "last_valid_end": "2025-07-28T11:30:00.952Z",
+        "task_count": 213,
+        "scaffold_counts": {
+          "duet": 1133,
+          "null": 528
+        },
+        "suite_counts": {
+          "HCAST": 1097,
+          "RE-Bench": 36,
+          "SWAA": 528
+        },
+        "native_weighted_success_equal": 0.5873295367999708,
+        "native_weighted_success_diversity": 0.4514409749839941
+      },
+      "o3 (Inspect)": {
+        "n": 1044,
+        "success": 804,
+        "failure": 240,
+        "fatal": 112,
+        "fatal_success": 5,
+        "cost_missing": 0,
+        "cost_zero": 1044,
+        "cost_positive": 0,
+        "token_missing": 0,
+        "time_missing": 0,
+        "time_zero": 0,
+        "time_valid": 1044,
+        "wall_minutes": {
+          "n": 1044,
+          "min": 3.63255,
+          "p50": 401.35496666666666,
+          "p95": 4643.509901666666,
+          "max": 5079.445466666667
+        },
+        "positive_cost_usd": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "cost_positive_success": 0,
+        "first_valid_start": "2025-09-24T02:55:37.574Z",
+        "last_valid_end": "2025-10-02T02:18:26.205Z",
+        "task_count": 228,
+        "scaffold_counts": {
+          "ai_rd_fix_embedding/init_solver,use_tools,triframe_inspect/triframe_agent": 4,
+          "metr_tasks_swaa/init_solver,generate": 396,
+          "mtb/start_metr_task,triframe_inspect/triframe_agent": 600,
+          "re_bench_common/init_solver,use_tools,triframe_inspect/triframe_agent": 16,
+          "triframe_inspect/triframe_agent": 28
+        },
+        "suite_counts": {
+          "HCAST": 628,
+          "RE-Bench": 20,
+          "SWAA": 396
+        },
+        "native_weighted_success_equal": 0.7369883105682169,
+        "native_weighted_success_diversity": 0.6362347641278131
+      }
+    },
+    "fatal_flags": {
+      "null": 23009,
+      "serverOrTask": 2,
+      "usageLimits": 997
+    },
+    "scaffolds": {
+      "ai_rd_fix_embedding/init_solver,use_tools,metr_agents/react": 52,
+      "ai_rd_fix_embedding/init_solver,use_tools,triframe_inspect/triframe_agent": 30,
+      "duet": 1133,
+      "metr_agents/react": 349,
+      "metr_tasks_swaa/init_solver,generate": 6996,
+      "modular-public": 873,
+      "mtb/start_metr_task,metr_agents/react": 7738,
+      "mtb/start_metr_task,triframe_inspect/triframe_agent": 4472,
+      "null": 1829,
+      "re_bench_common/init_solver,use_tools,metr_agents/react": 206,
+      "re_bench_common/init_solver,use_tools,triframe_inspect/triframe_agent": 120,
+      "triframe_inspect/triframe_agent": 210
+    },
+    "native_score_vs_naive_threshold_disagreements": 918,
+    "publication": "BLOCK_PUBLICATION",
+    "economic_transfer": "NOT_ESTABLISHED"
+  },
+  "tests": {
+    "fixture_assertions": 11,
+    "exact_repeat": 2,
+    "execution": "connector ECMAScript isolate; same pure audit and fixture functions serialized into offline Node CLI; standalone CLI not executed in container"
+  },
+  "dimension_policy": {
+    "identities": "task family/task ID/version, alias/model and scaffold separate; typed run IDs and native locator retained in source; never merge different suites",
+    "scores": "continuous score and source-defined binary outcome separate; do not reconstruct binary score with naive comparison to human_score",
+    "human": "reference duration, source baseline/estimate, score, cost retained as task attributes; not actual paid time, task score may exceed 1",
+    "time": "milliseconds start/end positive observed endpoints only; missing and zero sentinel preserved; wall duration not active compute or human equivalent",
+    "cost": "strictly positive generation_cost as historical recorded cost only; zero withheld as unqualified, not free; actual cost code omits failed attempt generation in fallback expression, no direct G3.3 application",
+    "errors": "fatal flag and success coexist; no forced recoding",
+    "resources": "tokens, clone, time_limit preserve null, no imputed resource use",
+    "weights": "unweighted and native equal/diversity descriptive summaries only; weights not occupation or labor shares"
+  },
+  "freshness": {
+    "historical_page": "https://metr.org/time-horizons/",
+    "last_update": "2026-09-08",
+    "th2_report": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+    "th2_published": "2026-11-20",
+    "report_scope": "222 TH1.1 tasks, 75 MirrorCode, 36 TH2 tasks/12 families, 34 tasks with score-time points, 3 successful human baselines and 31 researcher estimates. Human implementers allowed Sonnet 5. TH2/MCI separate estimands. Published trend 3.61 months [2.08,4.94] for combined time horizon; TH2 verifiable 1.65 [0.79,3.99]; not reproduced. MCI no clear aggregate acceleration; developer-specific changes uncertain.",
+    "newer_note": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/",
+    "newer_note_status": "located, full open failed; no qualified new native measurements",
+    "figure_data_status": "Figure 10/11/12 public JSON routes identified but web tool could not retrieve bytes; do not claim new raw run acquisition",
+    "limits": "no horizon refit, no independent validation, no current frontier claim, no process equivalence, no calibration or source admission"
+  },
+  "prior_g2_ci": {
+    "commit": "a253f5f6442b23738c6fb0f9532366212f3249c1",
+    "run": 48207657054,
+    "job": 147975532151,
+    "tests": 1160,
+    "skipped": 66,
+    "errors": 0,
+    "postlab_continuity": true,
+    "release_blocked": true
+  },
+  "preservation": {
+    "obligations": 383,
+    "unknown_target_inputs": 140,
+    "processes": 9,
+    "new_engine": false,
+    "new_gate": false,
+    "publication": false,
+    "merge": false,
+    "deployment": false
+  }
+}
