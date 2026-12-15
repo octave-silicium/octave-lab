@@ -1,15 +1,7 @@
 name: OCTAVE LAB | Collecte Insee emploi sectoriel
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'pipeline/ingest_insee.py'
-      - 'pipeline/semantic_audit.py'
-      - 'tests/test_ingest_insee.py'
-      - '.github/workflows/collect-insee.yml'
-  schedule:
-    - cron: '54 8 3 * *'  # Month day 3, UTC; source changes when publisher updates
+
 permissions:
   contents: write
 concurrency:
