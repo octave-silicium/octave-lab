@@ -1,15 +1,7 @@
 name: Collecte Indeed France
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'pipeline/run.py'
-      - 'pipeline/sources.json'
-      - 'tests/test_pipeline.py'
-      - '.github/workflows/collect-public-sector.yml'
   workflow_dispatch:
-  schedule:
-    - cron: '17 7 * * 2'  # Mardi UTC, selon disponibilite du fournisseur
+
 concurrency:
   group: octave-indeed-fr-ingestion
   cancel-in-progress: false
