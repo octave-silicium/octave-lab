@@ -1,14 +1,7 @@
 name: OCTAVE LAB | Qualification semantique lot 3
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'pipeline/semantic_audit.py'
-      - 'tests/test_semantic_audit.py'
-      - '.github/workflows/audit-semantics.yml'
-  schedule:
-    - cron: '41 8 19 * *'  # Every 19th day of the month, UTC
+
 permissions:
   contents: write
 concurrency:
