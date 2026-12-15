@@ -24,8 +24,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Regression tests
-        run: python -m unittest discover -s tests -v
+      - name: Data collector regression tests
+        run: python -m unittest discover -s tests -p test_data_observatory.py -v
       - name: Check registered sources
         run: |
           set -o pipefail
@@ -34,6 +34,9 @@ jobs:
           else
             python -m pipeline.data_observatory | tee data_observatory.json
           fi
+      - name: Full prototype regression tests (code changes only)
+        if: ${{ always() && github.event_name == 'push' }}
+        run: python -m unittest discover -s tests -v
       - uses: actions/upload-artifact@v4
         if: always()
         with:
