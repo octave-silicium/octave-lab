@@ -1,14 +1,7 @@
 name: OCTAVE LAB | PILOT-001 ICT sector evidence
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'pipeline/pilot_ict.py'
-      - 'tests/test_pilot_ict.py'
-      - '.github/workflows/pilot-ict.yml'
-  schedule:
-    - cron: '41 9 15 * *'
+
 permissions:
   contents: write
 concurrency:
