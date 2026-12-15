@@ -1,19 +1,7 @@
 name: OCTAVE LAB | Lot 2 emploi embauches
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'governance/source_rights.json'
-      - 'governance/series_events.json'
-      - 'pipeline/data_governance.py'
-      - 'tests/test_data_governance.py'
-      - 'pipeline/audit_lot2.py'
-      - 'pipeline/audit_lot2_sources.json'
-      - 'tests/test_audit_lot2.py'
-      - '.github/workflows/audit-lot2.yml'
-  schedule:
-    - cron: '43 8 12 * *'  # 12th of month, UTC. Audit only; not publication.
+
 permissions:
   contents: write
 concurrency:
